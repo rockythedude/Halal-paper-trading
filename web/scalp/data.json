@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 128004,
+  "ticks": 128033,
   "open_count": 1,
   "last_updated_london": "28 Nov 2026, 20:40 GMT",
-  "last_updated": "2026-11-28T20:40:08.581625+00:00",
+  "last_updated": "2026-11-28T20:40:32.781815+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 14345,
+  "traded": 14347,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 14345,
+    "traded": 14347,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "28 Nov 2026, 14:52 GMT",
-      "value": 0.0
-    },
     {
       "label": "28 Nov 2026, 14:52 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "28 Nov 2026, 20:40 GMT",
       "value": 0.0
+    },
+    {
+      "label": "28 Nov 2026, 20:40 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "28 Nov 2026, 20:40 GMT",
+      "hhmm": "20:40",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "20:40 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "message": "20:40 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 1 open, equity $0.00"
+    },
     {
       "ts": "28 Nov 2026, 20:39 GMT",
       "hhmm": "20:39",
@@ -2451,16 +2461,6 @@
       "message": "20:06 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "28 Nov 2026, 20:01 GMT",
-      "hhmm": "20:01",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "20:01 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "message": "20:01 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 1 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "38 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "53 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "38 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "53 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0002495415,
-      "current_price": 0.0002417,
+      "current_price": 0.0002469614025079089,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.031423630939142355,
+      "unrealized_pct": -0.01033935234055694,
       "hard_stop": 0.00023706442499999997,
       "trail_activate": 0.00025952316,
       "opened_at": "28 Nov 2026, 20:37 GMT",
@@ -576468,9 +576468,9 @@
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 128004,
+    "scanned": 128033,
     "killed": 0,
-    "traded": 14345
+    "traded": 14347
   },
   "events": [
     {
@@ -576606,9 +576606,9 @@
     {
       "symbol": "STEADY",
       "name": "STEADY",
-      "price": 0.0002417,
+      "price": 0.0002469614025079089,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -576703,6 +576703,26 @@
       "score": 2.41
     },
     {
+      "symbol": "MoonBoy",
+      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
+      "reason": "5m -3.6% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -3.646,
+      "vol_m5": 10914.0,
+      "score": -6.14
+    },
+    {
+      "symbol": "Artcoin",
+      "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
+      "link": "https://axiom.trade/meme/HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump?chain=sol",
+      "reason": "5m -18.8% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -18.771,
+      "vol_m5": 20729.0,
+      "score": -49.66
+    },
+    {
       "symbol": "MoonGirl",
       "mint": "F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump",
       "link": "https://axiom.trade/meme/F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump?chain=sol",
@@ -576721,6 +576741,16 @@
       "chg_m5": 2.54,
       "vol_m5": 15.0,
       "score": 0.64
+    },
+    {
+      "symbol": "CATE",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "link": "https://axiom.trade/meme/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump?chain=sol",
+      "reason": "5m volume $14 under $5k · 5m +0.3% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.284,
+      "vol_m5": 14.0,
+      "score": 0.21
     }
   ],
   "helius_status": "",
@@ -576728,7 +576758,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-11-28T20:40:08.581625+00:00",
+  "checked_at": "2026-11-28T20:40:32.781815+00:00",
   "checked_at_london": "28 Nov 2026, 20:40 GMT",
   "who_we_copy": null
 }
