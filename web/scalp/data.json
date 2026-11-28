@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.762033381813145,
-  "wins": 11003,
+  "win_rate": 0.7620663388961983,
+  "wins": 11005,
   "losses": 3436,
-  "closed_trades": 14439,
+  "closed_trades": 14441,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 128874,
-  "open_count": 3,
-  "last_updated_london": "28 Nov 2026, 23:04 GMT",
-  "last_updated": "2026-11-28T23:04:56.667820+00:00",
+  "open_count": 1,
+  "last_updated_london": "28 Nov 2026, 23:05 GMT",
+  "last_updated": "2026-11-28T23:05:36.784010+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "28 Nov 2026, 17:17 GMT",
-      "value": 0.0
-    },
     {
       "label": "28 Nov 2026, 17:17 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "28 Nov 2026, 23:04 GMT",
       "value": 0.0
+    },
+    {
+      "label": "28 Nov 2026, 23:05 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "28 Nov 2026, 23:05 GMT",
+      "hhmm": "23:05",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "23:05 RISK: SELL stop −5% $KarenBench",
+      "message": "23:05 RISK: SELL stop −5% $KarenBench",
+      "symbol": null,
+      "action": "SELL stop −5% $KarenBench"
+    },
+    {
+      "ts": "28 Nov 2026, 23:05 GMT",
+      "hhmm": "23:05",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "23:05 EXECUTOR: SELL trail 2.5% $Artcoin",
+      "message": "23:05 EXECUTOR: SELL trail 2.5% $Artcoin",
+      "symbol": null,
+      "action": "SELL trail 2.5% $Artcoin"
+    },
     {
       "ts": "28 Nov 2026, 23:04 GMT",
       "hhmm": "23:04",
@@ -2441,26 +2461,6 @@
       "message": "22:49 EXECUTOR: BUY 10% $KarenBench @ 0.000724705 — 5m +38.7% vol $101,936 buys 1241/sells 663",
       "symbol": null,
       "action": "BUY 10% $KarenBench @ 0.000724705 — 5m +38.7% vol $101,936 buys 1241/sells 663"
-    },
-    {
-      "ts": "28 Nov 2026, 22:48 GMT",
-      "hhmm": "22:48",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "22:48 EXECUTOR: BUY 10% $KarenBench @ 0.000168337 — 5m +4.0% vol $41,469 buys 795/sells 492",
-      "message": "22:48 EXECUTOR: BUY 10% $KarenBench @ 0.000168337 — 5m +4.0% vol $41,469 buys 795/sells 492",
-      "symbol": null,
-      "action": "BUY 10% $KarenBench @ 0.000168337 — 5m +4.0% vol $41,469 buys 795/sells 492"
-    },
-    {
-      "ts": "28 Nov 2026, 22:47 GMT",
-      "hhmm": "22:47",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "22:47 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "message": "22:47 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 1 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "54 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "38 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "54 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "38 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "3/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.002669888486924169,
-      "current_price": 0.0027366509448245443,
+      "current_price": 0.002797,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.025005710248703572,
+      "unrealized_pct": 0.04760929667975344,
       "hard_stop": 0.0025363940625779606,
       "trail_activate": 0.002776684026401136,
       "opened_at": "28 Nov 2026, 22:51 GMT",
@@ -2595,53 +2595,49 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol"
-    },
-    {
-      "symbol": "Artcoin",
-      "name": "Artcoin",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.00011754035007239237,
-      "current_price": 0.00012155122753585549,
-      "change_pct": null,
-      "price_source": "geckoterminal",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.034123409203672184,
-      "hard_stop": 0.00011166333256877275,
-      "trail_activate": 0.00012224196407528806,
-      "opened_at": "28 Nov 2026, 23:01 GMT",
-      "reason": "BUY 10% $Artcoin @ 0.00011754 — 5m +5.9% vol $6,008 buys 92/sells 78",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump?chain=sol"
-    },
-    {
-      "symbol": "KarenBench",
-      "name": "KarenBench",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0018733199999999997,
-      "current_price": 0.001864,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.004975124378109319,
-      "hard_stop": 0.0017796539999999997,
-      "trail_activate": 0.0019482527999999998,
-      "opened_at": "28 Nov 2026, 23:04 GMT",
-      "reason": "BUY 10% $KarenBench @ 0.00187332 — 5m +9.1% vol $148,146 buys 1132/sells 878",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f28883",
+      "time": "28 Nov 2026, 23:05 GMT",
+      "ts": "2026-11-28T23:05:12.746031+00:00",
+      "side": "sell",
+      "symbol": "KarenBench",
+      "name": "KarenBench",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00169946,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f28882",
+      "time": "28 Nov 2026, 23:05 GMT",
+      "ts": "2026-11-28T23:05:12.745952+00:00",
+      "side": "sell",
+      "symbol": "Artcoin",
+      "name": "Artcoin",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0001212905,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f28881",
       "time": "28 Nov 2026, 23:04 GMT",
@@ -580264,11 +580260,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 14439,
-    "win_rate": 0.762033381813145,
+    "closed_trades": 14441,
+    "win_rate": 0.7620663388961983,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 28881
+    "fills": 28883
   },
   "ok": true,
   "totals_cumulative": {
@@ -580410,21 +580406,7 @@
     {
       "symbol": "JOB",
       "name": "JOB",
-      "price": 0.0027366509448245443,
-      "change_pct": null,
-      "source": "geckoterminal"
-    },
-    {
-      "symbol": "Artcoin",
-      "name": "Artcoin",
-      "price": 0.00012155122753585549,
-      "change_pct": null,
-      "source": "geckoterminal"
-    },
-    {
-      "symbol": "KarenBench",
-      "name": "KarenBench",
-      "price": 0.001864,
+      "price": 0.002797,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -580476,8 +580458,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 67.19,
-      "return_pct": -0.32813580000000003,
+      "equity": 67.14,
+      "return_pct": -0.32860429999999996,
       "closed_trades": 777,
       "win_rate": 0.3410553410553411,
       "realized_pnl": -32.72
@@ -580496,8 +580478,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 14439,
-      "win_rate": 0.762033381813145,
+      "closed_trades": 14441,
+      "win_rate": 0.7620663388961983,
       "realized_pnl": -100.0
     }
   ],
@@ -580511,64 +580493,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "MoonBoy",
-      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
-      "reason": "5m -4.1% outside +1% to +40%",
+      "symbol": "KarenBench",
+      "mint": "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+      "link": "https://axiom.trade/meme/6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump?chain=sol",
+      "reason": "5m -2.3% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -4.058,
-      "vol_m5": 6978.0,
-      "score": -9.41
+      "chg_m5": -2.27,
+      "vol_m5": 173957.0,
+      "score": -4.67
     },
     {
-      "symbol": "JIMMY",
-      "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "link": "https://axiom.trade/meme/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump?chain=sol",
-      "reason": "5m volume $551 under $5k · buy/sell 9/13 under 1.05",
+      "symbol": "PumpMas",
+      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
+      "reason": "5m volume $7 under $5k · 5m +0.3% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 2.347,
-      "vol_m5": 551.0,
-      "score": 0.65
+      "chg_m5": 0.27,
+      "vol_m5": 7.0,
+      "score": 0.2
     },
     {
       "symbol": "STEADY",
       "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
       "link": "https://axiom.trade/meme/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT?chain=sol",
-      "reason": "5m volume $371 under $5k · buy/sell 4/9 under 1.05",
+      "reason": "5m volume $609 under $5k · 5m +0.4% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 2.649,
-      "vol_m5": 371.0,
-      "score": 0.29
-    },
-    {
-      "symbol": "Snowball",
-      "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
-      "link": "https://axiom.trade/meme/9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump?chain=sol",
-      "reason": "5m volume $755 under $5k · buy/sell 10/26 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.51,
-      "vol_m5": 755.0,
-      "score": 0.21
-    },
-    {
-      "symbol": "mihao",
-      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "link": "https://axiom.trade/meme/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?chain=sol",
-      "reason": "5m volume $1,155 under $5k · 5m -0.6% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -0.586,
-      "vol_m5": 1155.0,
-      "score": -0.23
+      "chg_m5": 0.37,
+      "vol_m5": 609.0,
+      "score": 0.11
     },
     {
       "symbol": "BRUH",
       "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
       "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $1,276 under $5k · 5m -0.5% outside +1% to +40%",
+      "reason": "5m volume $1,382 under $5k · 5m -0.1% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.51,
-      "vol_m5": 1276.0,
-      "score": -0.39
+      "chg_m5": -0.11,
+      "vol_m5": 1382.0,
+      "score": -0.1
+    },
+    {
+      "symbol": "ROCKET",
+      "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
+      "link": "https://axiom.trade/meme/6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump?chain=sol",
+      "reason": "5m volume $222 under $5k · 5m -0.9% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.87,
+      "vol_m5": 222.0,
+      "score": -0.86
+    },
+    {
+      "symbol": "BITCOINU",
+      "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
+      "link": "https://axiom.trade/meme/ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump?chain=sol",
+      "reason": "5m volume $3,836 under $5k · 5m -10.7% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -10.74,
+      "vol_m5": 3836.0,
+      "score": -12.85
     }
   ],
   "helius_status": "",
@@ -580576,7 +580558,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-11-28T23:04:56.667820+00:00",
-  "checked_at_london": "28 Nov 2026, 23:04 GMT",
+  "checked_at": "2026-11-28T23:05:36.784010+00:00",
+  "checked_at_london": "28 Nov 2026, 23:05 GMT",
   "who_we_copy": null
 }
