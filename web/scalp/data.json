@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 127511,
-  "open_count": 0,
+  "ticks": 127540,
+  "open_count": 1,
   "last_updated_london": "28 Nov 2026, 19:17 GMT",
-  "last_updated": "2026-11-28T19:17:18.000108+00:00",
+  "last_updated": "2026-11-28T19:17:42.025607+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 14310,
+  "traded": 14311,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 14310,
+    "traded": 14311,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "28 Nov 2026, 13:29 GMT",
-      "value": 0.0
-    },
     {
       "label": "28 Nov 2026, 13:29 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "28 Nov 2026, 19:17 GMT",
       "value": 0.0
+    },
+    {
+      "label": "28 Nov 2026, 19:17 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "28 Nov 2026, 19:17 GMT",
+      "hhmm": "19:17",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "19:17 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "message": "19:17 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 1 open, equity $0.00"
+    },
+    {
+      "ts": "28 Nov 2026, 19:17 GMT",
+      "hhmm": "19:17",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "19:17 EXECUTOR: BUY 10% $nelson @ 0.000175372 — 5m +15.3% vol $14,279 buys 195/sells 171",
+      "message": "19:17 EXECUTOR: BUY 10% $nelson @ 0.000175372 — 5m +15.3% vol $14,279 buys 195/sells 171",
+      "symbol": null,
+      "action": "BUY 10% $nelson @ 0.000175372 — 5m +15.3% vol $14,279 buys 195/sells 171"
+    },
     {
       "ts": "28 Nov 2026, 19:16 GMT",
       "hhmm": "19:16",
@@ -2441,26 +2461,6 @@
       "message": "18:53 RISK: SELL stop −5% $MoonBoy",
       "symbol": null,
       "action": "SELL stop −5% $MoonBoy"
-    },
-    {
-      "ts": "28 Nov 2026, 18:53 GMT",
-      "hhmm": "18:53",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "18:53 EXECUTOR: BUY 10% $JOB @ 0.0027625 — 5m +1.8% vol $5,080 buys 25/sells 17",
-      "message": "18:53 EXECUTOR: BUY 10% $JOB @ 0.0027625 — 5m +1.8% vol $5,080 buys 25/sells 17",
-      "symbol": null,
-      "action": "BUY 10% $JOB @ 0.0027625 — 5m +1.8% vol $5,080 buys 25/sells 17"
-    },
-    {
-      "ts": "28 Nov 2026, 18:53 GMT",
-      "hhmm": "18:53",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "18:53 EXECUTOR: BUY 10% $MoonBoy @ 0.00135428 — 5m +9.4% vol $5,286 buys 75/sells 56",
-      "message": "18:53 EXECUTOR: BUY 10% $MoonBoy @ 0.00135428 — 5m +9.4% vol $5,286 buys 75/sells 56",
-      "symbol": null,
-      "action": "BUY 10% $MoonBoy @ 0.00135428 — 5m +9.4% vol $5,286 buys 75/sells 56"
     }
   ],
   "agents": [
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "nelson",
+      "name": "nelson",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00017537249999999998,
+      "current_price": 0.0001745,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.00016660387499999998,
+      "trail_activate": 0.00018238739999999997,
+      "opened_at": "28 Nov 2026, 19:17 GMT",
+      "reason": "BUY 10% $nelson @ 0.000175372 — 5m +15.3% vol $14,279 buys 195/sells 171",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f28621",
+      "time": "28 Nov 2026, 19:17 GMT",
+      "ts": "2026-11-28T19:17:26.138794+00:00",
+      "side": "buy",
+      "symbol": "nelson",
+      "name": "nelson",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00017537249999999998,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f28620",
       "time": "28 Nov 2026, 19:16 GMT",
@@ -574980,14 +575023,14 @@
     "closed_trades": 14310,
     "win_rate": 0.7598881900768694,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 28620
+    "unrealized_pnl": 0.0,
+    "fills": 28621
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 127511,
+    "scanned": 127540,
     "killed": 0,
-    "traded": 14310
+    "traded": 14311
   },
   "events": [
     {
@@ -575119,7 +575162,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "nelson",
+      "name": "nelson",
+      "price": 0.0001745,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -575222,24 +575273,24 @@
       "score": 3.2
     },
     {
-      "symbol": "JOB",
-      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m volume $11 under $5k",
+      "symbol": "BITCOINU",
+      "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
+      "link": "https://axiom.trade/meme/ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump?chain=sol",
+      "reason": "5m volume $3,743 under $5k",
       "gates": 1,
-      "chg_m5": 1.38,
-      "vol_m5": 11.0,
-      "score": 0.69
+      "chg_m5": 1.41,
+      "vol_m5": 3743.0,
+      "score": 1.54
     },
     {
-      "symbol": "nelson",
-      "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
-      "link": "https://axiom.trade/meme/ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump?chain=sol",
-      "reason": "5m +0.5% outside +1% to +40%",
+      "symbol": "BRUH",
+      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
+      "reason": "5m volume $1,763 under $5k",
       "gates": 1,
-      "chg_m5": 0.47,
-      "vol_m5": 15226.0,
-      "score": 0.46
+      "chg_m5": 1.12,
+      "vol_m5": 1763.0,
+      "score": 0.47
     },
     {
       "symbol": "MoonBoy",
@@ -575252,14 +575303,14 @@
       "score": -23.17
     },
     {
-      "symbol": "nelson",
-      "mint": "GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump",
-      "link": "https://axiom.trade/meme/GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump?chain=sol",
-      "reason": "liquidity $17,852 under $25k · market cap $68,967 outside $100k–$100M",
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $531 under $5k · 5m +0.8% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 12.58,
-      "vol_m5": 11992.0,
-      "score": 25.17
+      "chg_m5": 0.76,
+      "vol_m5": 531.0,
+      "score": 0.32
     }
   ],
   "helius_status": "",
@@ -575267,7 +575318,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-11-28T19:17:18.000108+00:00",
+  "checked_at": "2026-11-28T19:17:42.025607+00:00",
   "checked_at_london": "28 Nov 2026, 19:17 GMT",
   "who_we_copy": null
 }
