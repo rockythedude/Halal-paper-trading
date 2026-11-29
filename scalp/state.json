@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "MoonDoge",
-      "name": "MoonDoge",
-      "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
-      "pair": "HoobuWJpmD5bLsMT48K81Zg8USYRmnaREbbKqaPua4kU",
-      "link": "https://axiom.trade/meme/DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/hoobuwjpmd5blsmt48k81zg8usyrmnarebbkqapua4ku",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.000429135,
-      "raw_price": 0.000427,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-11-29T07:41:32.817814+00:00",
-      "opened_at_london": "29 Nov 2026, 7:41 GMT",
-      "high_water": 0.0004349,
-      "trail_armed": false,
-      "last_price": 0.0004133,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $MoonDoge @ 0.000429135 \u2014 5m +7.8% vol $5,182 buys 204/sells 52",
-      "hard_stop": 0.00040767824999999995,
-      "take_profit": 0.0004634658,
-      "trail_activate": 0.0004463004,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.03689981008307397
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -219708,15 +219679,24 @@
       "closed_at": "2026-11-29T07:36:58.159650+00:00",
       "closed_at_london": "29 Nov 2026, 7:36 GMT",
       "opened_at": "2026-11-29T07:36:42.082524+00:00"
+    },
+    {
+      "symbol": "MoonDoge",
+      "name": "MoonDoge",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.000429135,
+      "exit_price": 0.000398,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $MoonDoge",
+      "closed_at": "2026-11-29T07:50:33.238858+00:00",
+      "closed_at_london": "29 Nov 2026, 7:50 GMT",
+      "opened_at": "2026-11-29T07:41:32.817814+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-29T02:01:51.228482+00:00",
-      "label": "29 Nov 2026, 2:01 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-11-29T02:02:15.296656+00:00",
       "label": "29 Nov 2026, 2:02 GMT",
@@ -222716,21 +222696,15 @@
       "label": "29 Nov 2026, 7:50 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-11-29T07:50:41.134843+00:00",
+      "label": "29 Nov 2026, 7:50 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-11-29T00:58:41.840280+00:00",
-      "london": "29 Nov 2026, 0:58 GMT",
-      "hhmm": "00:58",
-      "agent": "EXECUTOR",
-      "action": "BUY 10% $BTCButt @ 0.000442099 \u2014 5m +13.1% vol $9,597 buys 1083/sells 323",
-      "symbol": null,
-      "reason": "BUY 10% $BTCButt @ 0.000442099 \u2014 5m +13.1% vol $9,597 buys 1083/sells 323",
-      "line": "00:58 EXECUTOR: BUY 10% $BTCButt @ 0.000442099 \u2014 5m +13.1% vol $9,597 buys 1083/sells 323",
-      "tag": "EXECUTOR",
-      "message": "00:58 EXECUTOR: BUY 10% $BTCButt @ 0.000442099 \u2014 5m +13.1% vol $9,597 buys 1083/sells 323"
-    },
     {
       "ts": "2026-11-29T00:58:57.637717+00:00",
       "london": "29 Nov 2026, 0:58 GMT",
@@ -227518,6 +227492,18 @@
       "line": "07:48 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00",
       "tag": "LOGGER",
       "message": "07:48 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00"
+    },
+    {
+      "ts": "2026-11-29T07:50:33.238911+00:00",
+      "london": "29 Nov 2026, 7:50 GMT",
+      "hhmm": "07:50",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $MoonDoge",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $MoonDoge",
+      "line": "07:50 RISK: SELL stop \u22125% $MoonDoge",
+      "tag": "RISK",
+      "message": "07:50 RISK: SELL stop \u22125% $MoonDoge"
     }
   ],
   "agents": {
@@ -227590,8 +227576,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -227619,7 +227605,7 @@
     }
   },
   "ticks": 132006,
-  "last_updated": "2026-11-29T07:50:01.139736+00:00",
+  "last_updated": "2026-11-29T07:50:41.134740+00:00",
   "last_updated_london": "29 Nov 2026, 7:50 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -637720,12 +637706,26 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f29291"
+    },
+    {
+      "ts": "2026-11-29T07:50:33.238858+00:00",
+      "london": "29 Nov 2026, 7:50 GMT",
+      "side": "sell",
+      "symbol": "MoonDoge",
+      "name": "MoonDoge",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.000398,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f29292"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-11-29T07:50:01.139736+00:00",
+  "checked_at": "2026-11-29T07:50:41.134740+00:00",
   "checked_at_london": "29 Nov 2026, 7:50 GMT",
   "near_misses": [
     {
@@ -637749,16 +637749,6 @@
       "score": 1.18
     },
     {
-      "symbol": "XRP1000",
-      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
-      "reason": "liquidity $24,008 under $25k \u00b7 5m volume $664 under $5k",
-      "gates": 2,
-      "chg_m5": 4.22,
-      "vol_m5": 664.0,
-      "score": 4.9
-    },
-    {
       "symbol": "Snowball",
       "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
       "link": "https://axiom.trade/meme/9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump?chain=sol",
@@ -637769,24 +637759,34 @@
       "score": 3.26
     },
     {
+      "symbol": "XRP1000",
+      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
+      "reason": "liquidity $23,753 under $25k \u00b7 5m volume $931 under $5k",
+      "gates": 2,
+      "chg_m5": 2.15,
+      "vol_m5": 931.0,
+      "score": 3.13
+    },
+    {
       "symbol": "JOB",
       "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
       "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m volume $1,893 under $5k \u00b7 buy/sell 17/22 under 1.05",
+      "reason": "5m volume $1,798 under $5k \u00b7 buy/sell 15/21 under 1.05",
       "gates": 2,
-      "chg_m5": 1.693,
-      "vol_m5": 1893.0,
-      "score": 1.91
+      "chg_m5": 2.23,
+      "vol_m5": 1798.0,
+      "score": 2.22
     },
     {
-      "symbol": "Artcoin",
-      "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-      "link": "https://axiom.trade/meme/HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump?chain=sol",
-      "reason": "5m volume $1,181 under $5k \u00b7 5m +0.8% outside +1% to +40%",
+      "symbol": "BLOB",
+      "mint": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
+      "link": "https://axiom.trade/meme/8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump?chain=sol",
+      "reason": "5m volume $3,776 under $5k \u00b7 buy/sell 31/42 under 1.05",
       "gates": 2,
-      "chg_m5": 0.752,
-      "vol_m5": 1181.0,
-      "score": 0.68
+      "chg_m5": 1.21,
+      "vol_m5": 3776.0,
+      "score": 0.85
     }
   ]
 }
