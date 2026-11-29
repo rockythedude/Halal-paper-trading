@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.769735960327034,
-  "wins": 11486,
+  "win_rate": 0.7697668185473063,
+  "wins": 11488,
   "losses": 3436,
-  "closed_trades": 14922,
+  "closed_trades": 14924,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 136008,
-  "open_count": 4,
-  "last_updated_london": "29 Nov 2026, 19:02 GMT",
-  "last_updated": "2026-11-29T19:02:35.071469+00:00",
+  "open_count": 3,
+  "last_updated_london": "29 Nov 2026, 19:03 GMT",
+  "last_updated": "2026-11-29T19:03:40.404168+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "29 Nov 2026, 13:13 GMT",
-      "value": 0.0
-    },
     {
       "label": "29 Nov 2026, 13:14 GMT",
       "value": 0.0
@@ -2058,10 +2054,44 @@
     {
       "label": "29 Nov 2026, 19:02 GMT",
       "value": 0.0
+    },
+    {
+      "label": "29 Nov 2026, 19:03 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "29 Nov 2026, 19:03 GMT",
+      "hhmm": "19:03",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "19:03 EXECUTOR: BUY 10% $GROKTIMUS @ 0.000115474 — 5m +5.1% vol $30,139 buys 345/sells 281",
+      "message": "19:03 EXECUTOR: BUY 10% $GROKTIMUS @ 0.000115474 — 5m +5.1% vol $30,139 buys 345/sells 281",
+      "symbol": null,
+      "action": "BUY 10% $GROKTIMUS @ 0.000115474 — 5m +5.1% vol $30,139 buys 345/sells 281"
+    },
+    {
+      "ts": "29 Nov 2026, 19:03 GMT",
+      "hhmm": "19:03",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "19:03 RISK: SELL stop −5% $GROKTIMUS",
+      "message": "19:03 RISK: SELL stop −5% $GROKTIMUS",
+      "symbol": null,
+      "action": "SELL stop −5% $GROKTIMUS"
+    },
+    {
+      "ts": "29 Nov 2026, 19:03 GMT",
+      "hhmm": "19:03",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "19:03 RISK: SELL stop −5% $STEADY",
+      "message": "19:03 RISK: SELL stop −5% $STEADY",
+      "symbol": null,
+      "action": "SELL stop −5% $STEADY"
+    },
     {
       "ts": "29 Nov 2026, 19:02 GMT",
       "hhmm": "19:02",
@@ -2431,36 +2461,6 @@
       "message": "18:22 EXECUTOR: BUY 10% $PUMPCHAN @ 0.019307 — 5m +11.2% vol $32,205 buys 163/sells 150",
       "symbol": null,
       "action": "BUY 10% $PUMPCHAN @ 0.019307 — 5m +11.2% vol $32,205 buys 163/sells 150"
-    },
-    {
-      "ts": "29 Nov 2026, 18:20 GMT",
-      "hhmm": "18:20",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "18:20 RISK: SELL stop −5% $STEADY",
-      "message": "18:20 RISK: SELL stop −5% $STEADY",
-      "symbol": null,
-      "action": "SELL stop −5% $STEADY"
-    },
-    {
-      "ts": "29 Nov 2026, 18:18 GMT",
-      "hhmm": "18:18",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "18:18 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "message": "18:18 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "29 Nov 2026, 18:18 GMT",
-      "hhmm": "18:18",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "18:18 EXECUTOR: BUY 10% $STEADY @ 0.00064511 — 5m +10.9% vol $5,072 buys 44/sells 30",
-      "message": "18:18 EXECUTOR: BUY 10% $STEADY @ 0.00064511 — 5m +10.9% vol $5,072 buys 44/sells 30",
-      "symbol": null,
-      "action": "BUY 10% $STEADY @ 0.00064511 — 5m +10.9% vol $5,072 buys 44/sells 30"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "41 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "75 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "41 pairs · 1 passed liquidity, age, and 5m momentum",
+      "activity": "75 pairs · 1 passed liquidity, age, and 5m momentum",
       "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "4 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "4/6",
+      "activity": "3 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "3/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.004679718131684676,
-      "current_price": 0.004855,
+      "current_price": 0.0049860537812990635,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.03745564655455502,
+      "unrealized_pct": 0.06546027794714804,
       "hard_stop": 0.004445732225100443,
       "trail_activate": 0.004866906856952064,
       "opened_at": "29 Nov 2026, 18:51 GMT",
@@ -2597,28 +2597,6 @@
       "link": "https://axiom.trade/meme/6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump?chain=sol"
     },
     {
-      "symbol": "STEADY",
-      "name": "STEADY",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0006714127110758,
-      "current_price": 0.0006394,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.04767963213640425,
-      "hard_stop": 0.00063784207552201,
-      "trail_activate": 0.0006982692195188321,
-      "opened_at": "29 Nov 2026, 18:55 GMT",
-      "reason": "BUY 10% $STEADY @ 0.000671413 — 5m +2.6% vol $7,353 buys 47/sells 33",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT?chain=sol"
-    },
-    {
       "symbol": "GROKTIMUS",
       "name": "GROKTIMUS",
       "asset_class": "crypto",
@@ -2626,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.00013879049999999997,
-      "current_price": 0.0001321,
+      "current_price": 0.0001382,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.04820574895255769,
+      "unrealized_pct": -0.004254613968535104,
       "hard_stop": 0.00013185097499999996,
       "trail_activate": 0.00014434211999999998,
       "opened_at": "29 Nov 2026, 19:01 GMT",
@@ -2647,16 +2625,16 @@
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.000130248,
-      "current_price": 0.0001296,
+      "entry_price": 0.0001154745,
+      "current_price": 0.0001149,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.004975124378109319,
-      "hard_stop": 0.0001237356,
-      "trail_activate": 0.00013545792,
-      "opened_at": "29 Nov 2026, 19:02 GMT",
-      "reason": "BUY 10% $GROKTIMUS @ 0.000130248 — 5m +7.9% vol $35,810 buys 393/sells 307",
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.00010970077499999999,
+      "trail_activate": 0.00012009348,
+      "opened_at": "29 Nov 2026, 19:03 GMT",
+      "reason": "BUY 10% $GROKTIMUS @ 0.000115474 — 5m +5.1% vol $30,139 buys 345/sells 281",
       "score": null,
       "tag": "",
       "venue": "",
@@ -2664,6 +2642,66 @@
     }
   ],
   "fills": [
+    {
+      "id": "f29851",
+      "time": "29 Nov 2026, 19:03 GMT",
+      "ts": "2026-11-29T19:03:40.404115+00:00",
+      "side": "buy",
+      "symbol": "GROKTIMUS",
+      "name": "GROKTIMUS",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0001154745,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f29850",
+      "time": "29 Nov 2026, 19:03 GMT",
+      "ts": "2026-11-29T19:03:40.403734+00:00",
+      "side": "sell",
+      "symbol": "GROKTIMUS",
+      "name": "GROKTIMUS",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0001143255,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f29849",
+      "time": "29 Nov 2026, 19:03 GMT",
+      "ts": "2026-11-29T19:03:40.403645+00:00",
+      "side": "sell",
+      "symbol": "STEADY",
+      "name": "STEADY",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0006177963240207651,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f29848",
       "time": "29 Nov 2026, 19:02 GMT",
@@ -599626,11 +599664,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 14922,
-    "win_rate": 0.769735960327034,
+    "closed_trades": 14924,
+    "win_rate": 0.7697668185473063,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 29848
+    "fills": 29851
   },
   "ok": true,
   "totals_cumulative": {
@@ -599772,21 +599810,14 @@
     {
       "symbol": "KarenBench",
       "name": "KarenBench",
-      "price": 0.004855,
+      "price": 0.0049860537812990635,
       "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
-      "symbol": "STEADY",
-      "name": "STEADY",
-      "price": 0.0006394,
-      "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     },
     {
       "symbol": "GROKTIMUS",
       "name": "GROKTIMUS",
-      "price": 0.0001321,
+      "price": 0.0001382,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -599858,8 +599889,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 14922,
-      "win_rate": 0.769735960327034,
+      "closed_trades": 14924,
+      "win_rate": 0.7697668185473063,
       "realized_pnl": -100.0
     }
   ],
@@ -599873,64 +599904,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "WOJAK",
-      "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-      "link": "https://axiom.trade/meme/8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump?chain=sol",
-      "reason": "buy/sell 23/70 under 1.05",
-      "gates": 1,
-      "chg_m5": 9.94,
-      "vol_m5": 7216.0,
-      "score": 7.77
-    },
-    {
       "symbol": "MoonDoge",
       "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
       "link": "https://axiom.trade/meme/DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump?chain=sol",
-      "reason": "5m +0.5% outside +1% to +40%",
+      "reason": "5m volume $4,598 under $5k",
       "gates": 1,
-      "chg_m5": 0.48,
-      "vol_m5": 5411.0,
-      "score": 1.84
-    },
-    {
-      "symbol": "ROCKET",
-      "mint": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
-      "link": "https://axiom.trade/meme/6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump?chain=sol",
-      "reason": "5m -24.7% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -24.69,
-      "vol_m5": 5052.0,
-      "score": -78.07
-    },
-    {
-      "symbol": "TIND",
-      "mint": "7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump",
-      "link": "https://axiom.trade/meme/7sgu7H7zP2xt1AXqRzjcWMrZYvip3ML1fH7vhixDpump?chain=sol",
-      "reason": "5m volume $1 under $5k · buy/sell 1/1 under 1.05",
-      "gates": 2,
-      "chg_m5": 2.31,
-      "vol_m5": 1.0,
-      "score": 0.58
-    },
-    {
-      "symbol": "fsjal",
-      "mint": "28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump",
-      "link": "https://axiom.trade/meme/28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump?chain=sol",
-      "reason": "5m volume $59 under $5k · 5m -0.0% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -0.04,
-      "vol_m5": 59.0,
-      "score": -0.15
+      "chg_m5": 3.82,
+      "vol_m5": 4598.0,
+      "score": 12.56
     },
     {
       "symbol": "PumpMas",
       "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
       "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
-      "reason": "5m volume $140 under $5k · 5m -1.0% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -0.98,
+      "reason": "5m volume $140 under $5k",
+      "gates": 1,
+      "chg_m5": 1.19,
       "vol_m5": 140.0,
-      "score": -0.8
+      "score": 2.57
+    },
+    {
+      "symbol": "SPCX",
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "link": "https://axiom.trade/meme/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb?chain=sol",
+      "reason": "5m +0.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": 0.412,
+      "vol_m5": 5629.0,
+      "score": 0.12
+    },
+    {
+      "symbol": "inu",
+      "mint": "TQQudLoZJMMNijQVN49wumu8JL2irKi9zHzufqxaTPT",
+      "link": "https://axiom.trade/meme/TQQudLoZJMMNijQVN49wumu8JL2irKi9zHzufqxaTPT?chain=sol",
+      "reason": "market cap $21,391 outside $100k–$100M · age 1m under 10m",
+      "gates": 2,
+      "chg_m5": 5.262,
+      "vol_m5": 10918.0,
+      "score": 30.36
+    },
+    {
+      "symbol": "WOJAK",
+      "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+      "link": "https://axiom.trade/meme/8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump?chain=sol",
+      "reason": "5m volume $4,828 under $5k · buy/sell 23/37 under 1.05",
+      "gates": 2,
+      "chg_m5": 5.396,
+      "vol_m5": 4828.0,
+      "score": 4.99
+    },
+    {
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $694 under $5k · buy/sell 2/3 under 1.05",
+      "gates": 2,
+      "chg_m5": 1.31,
+      "vol_m5": 694.0,
+      "score": 0.83
     }
   ],
   "helius_status": "",
@@ -599938,7 +599969,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-11-29T19:02:35.071469+00:00",
-  "checked_at_london": "29 Nov 2026, 19:02 GMT",
+  "checked_at": "2026-11-29T19:03:40.404168+00:00",
+  "checked_at_london": "29 Nov 2026, 19:03 GMT",
   "who_we_copy": null
 }
