@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "MemeGuys",
-      "name": "MemeGuys",
-      "mint": "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump",
-      "pair": "9XC2RS9CDpFxJn7g528bC7RR6Nhe6n5VoW4ZejWzhuii",
-      "link": "https://axiom.trade/meme/5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/9xc2rs9cdpfxjn7g528bc7rr6nhe6n5vow4zejwzhuii",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0008913345,
-      "raw_price": 0.0008869,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-11-29T11:19:22.201753+00:00",
-      "opened_at_london": "29 Nov 2026, 11:19 GMT",
-      "high_water": 0.0008981,
-      "trail_armed": false,
-      "last_price": 0.0008756,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $MemeGuys @ 0.000891334 \u2014 5m +1.7% vol $6,597 buys 765/sells 424",
-      "hard_stop": 0.0008467677749999999,
-      "take_profit": 0.00096264126,
-      "trail_activate": 0.0009269878800000001,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.017652744283992106
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -220218,15 +220189,24 @@
       "closed_at": "2026-11-29T11:19:22.200938+00:00",
       "closed_at_london": "29 Nov 2026, 11:19 GMT",
       "opened_at": "2026-11-29T11:10:56.370469+00:00"
+    },
+    {
+      "symbol": "MemeGuys",
+      "name": "MemeGuys",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0008913345,
+      "exit_price": 0.0008231635,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $MemeGuys",
+      "closed_at": "2026-11-29T11:22:18.131990+00:00",
+      "closed_at_london": "29 Nov 2026, 11:22 GMT",
+      "opened_at": "2026-11-29T11:19:22.201753+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-29T05:33:21.064690+00:00",
-      "label": "29 Nov 2026, 5:33 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-11-29T05:34:01.079619+00:00",
       "label": "29 Nov 2026, 5:34 GMT",
@@ -223226,21 +223206,15 @@
       "label": "29 Nov 2026, 11:22 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-11-29T11:22:42.116765+00:00",
+      "label": "29 Nov 2026, 11:22 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-11-29T02:50:51.649905+00:00",
-      "london": "29 Nov 2026, 2:50 GMT",
-      "hhmm": "02:50",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 0 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 0 open, equity $0.00",
-      "line": "02:50 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "02:50 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
-    },
     {
       "ts": "2026-11-29T02:53:30.181893+00:00",
       "london": "29 Nov 2026, 2:53 GMT",
@@ -228028,6 +228002,18 @@
       "line": "11:19 EXECUTOR: BUY 10% $MemeGuys @ 0.000891334 \u2014 5m +1.7% vol $6,597 buys 765/sells 424",
       "tag": "EXECUTOR",
       "message": "11:19 EXECUTOR: BUY 10% $MemeGuys @ 0.000891334 \u2014 5m +1.7% vol $6,597 buys 765/sells 424"
+    },
+    {
+      "ts": "2026-11-29T11:22:18.132041+00:00",
+      "london": "29 Nov 2026, 11:22 GMT",
+      "hhmm": "11:22",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $MemeGuys",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $MemeGuys",
+      "line": "11:22 RISK: SELL stop \u22125% $MemeGuys",
+      "tag": "RISK",
+      "message": "11:22 RISK: SELL stop \u22125% $MemeGuys"
     }
   ],
   "agents": {
@@ -228100,8 +228086,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -228129,7 +228115,7 @@
     }
   },
   "ticks": 133253,
-  "last_updated": "2026-11-29T11:22:02.102921+00:00",
+  "last_updated": "2026-11-29T11:22:42.116642+00:00",
   "last_updated_london": "29 Nov 2026, 11:22 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -639182,14 +639168,38 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f29359"
+    },
+    {
+      "ts": "2026-11-29T11:22:18.131990+00:00",
+      "london": "29 Nov 2026, 11:22 GMT",
+      "side": "sell",
+      "symbol": "MemeGuys",
+      "name": "MemeGuys",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0008231635,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f29360"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-11-29T11:22:02.102921+00:00",
+  "checked_at": "2026-11-29T11:22:42.116642+00:00",
   "checked_at_london": "29 Nov 2026, 11:22 GMT",
   "near_misses": [
+    {
+      "symbol": "STEADY",
+      "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+      "link": "https://axiom.trade/meme/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT?chain=sol",
+      "reason": "buy/sell 37/62 under 1.05",
+      "gates": 1,
+      "chg_m5": 19.004,
+      "vol_m5": 5745.0,
+      "score": 34.02
+    },
     {
       "symbol": "Fortnite2",
       "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
@@ -639199,16 +639209,6 @@
       "chg_m5": 8.776,
       "vol_m5": 11061.0,
       "score": 26.12
-    },
-    {
-      "symbol": "XRP1000",
-      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
-      "reason": "5m volume $1,114 under $5k",
-      "gates": 1,
-      "chg_m5": 4.399,
-      "vol_m5": 1114.0,
-      "score": 6.31
     },
     {
       "symbol": "KarenBench",
@@ -639241,14 +639241,14 @@
       "score": 2.4
     },
     {
-      "symbol": "\u51cc\u9f99",
-      "mint": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
-      "link": "https://axiom.trade/meme/FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF?chain=sol",
-      "reason": "5m -9.8% outside +1% to +40%",
+      "symbol": "SIS",
+      "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
+      "link": "https://axiom.trade/meme/ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump?chain=sol",
+      "reason": "5m volume $1,504 under $5k",
       "gates": 1,
-      "chg_m5": -9.81,
-      "vol_m5": 7491.0,
-      "score": -10.59
+      "chg_m5": 1.83,
+      "vol_m5": 1504.0,
+      "score": 1.34
     }
   ]
 }
