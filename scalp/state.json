@@ -3,7 +3,36 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SOLBRO",
+      "name": "SOLBRO",
+      "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+      "pair": "APaCfmgwzyFWtbykfWLC28FgHxkzFHt54LVucTBkKTac",
+      "link": "https://axiom.trade/meme/FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump?chain=sol",
+      "dex_url": "https://dexscreener.com/solana/apacfmgwzyfwtbykfwlc28fghxkzfht54lvuctbkktac",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "entry_price": 0.000265521,
+      "raw_price": 0.0002642,
+      "entry_fee": 0.0,
+      "cost_basis": 0.0,
+      "opened_at": "2026-11-29T21:06:13.629982+00:00",
+      "opened_at_london": "29 Nov 2026, 21:06 GMT",
+      "high_water": 0.000265521,
+      "trail_armed": false,
+      "last_price": 0.0002546,
+      "last_source": "dexscreener",
+      "reason": "BUY 10% $SOLBRO @ 0.000265521 \u2014 5m +4.3% vol $66,676 buys 1045/sells 933",
+      "hard_stop": 0.00025224495,
+      "take_profit": 0.00028676268,
+      "trail_activate": 0.00027614184000000004,
+      "market_value": 0.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.0411304567247035
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -224573,12 +224602,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-11-29T15:17:22.900157+00:00",
-      "label": "29 Nov 2026, 15:17 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-11-29T15:18:32.096573+00:00",
       "label": "29 Nov 2026, 15:18 GMT",
       "equity": 0.0,
@@ -227577,21 +227600,15 @@
       "label": "29 Nov 2026, 21:06 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-11-29T21:06:45.624938+00:00",
+      "label": "29 Nov 2026, 21:06 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-11-29T15:08:50.855999+00:00",
-      "london": "29 Nov 2026, 15:08 GMT",
-      "hhmm": "15:08",
-      "agent": "RISK",
-      "action": "SELL stop \u22125% $MoonDoge",
-      "symbol": null,
-      "reason": "SELL stop \u22125% $MoonDoge",
-      "line": "15:08 RISK: SELL stop \u22125% $MoonDoge",
-      "tag": "RISK",
-      "message": "15:08 RISK: SELL stop \u22125% $MoonDoge"
-    },
     {
       "ts": "2026-11-29T15:08:50.856049+00:00",
       "london": "29 Nov 2026, 15:08 GMT",
@@ -232379,6 +232396,18 @@
       "line": "21:03 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
       "tag": "LOGGER",
       "message": "21:03 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
+    },
+    {
+      "ts": "2026-11-29T21:06:13.630029+00:00",
+      "london": "29 Nov 2026, 21:06 GMT",
+      "hhmm": "21:06",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $SOLBRO @ 0.000265521 \u2014 5m +4.3% vol $66,676 buys 1045/sells 933",
+      "symbol": null,
+      "reason": "BUY 10% $SOLBRO @ 0.000265521 \u2014 5m +4.3% vol $66,676 buys 1045/sells 933",
+      "line": "21:06 EXECUTOR: BUY 10% $SOLBRO @ 0.000265521 \u2014 5m +4.3% vol $66,676 buys 1045/sells 933",
+      "tag": "EXECUTOR",
+      "message": "21:06 EXECUTOR: BUY 10% $SOLBRO @ 0.000265521 \u2014 5m +4.3% vol $66,676 buys 1045/sells 933"
     }
   ],
   "agents": {
@@ -232387,8 +232416,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 38 tokens \u00b7 GeckoTerminal 20 pools",
-      "badge": "55 pairs",
+      "activity": "DexScreener 38 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "38 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -232403,7 +232432,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "55 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "38 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -232451,8 +232480,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -232480,7 +232509,7 @@
     }
   },
   "ticks": 136733,
-  "last_updated": "2026-11-29T21:06:05.619573+00:00",
+  "last_updated": "2026-11-29T21:06:45.624834+00:00",
   "last_updated_london": "29 Nov 2026, 21:06 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -651695,34 +651724,28 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f29942"
+    },
+    {
+      "ts": "2026-11-29T21:06:13.629982+00:00",
+      "london": "29 Nov 2026, 21:06 GMT",
+      "side": "buy",
+      "symbol": "SOLBRO",
+      "name": "SOLBRO",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.000265521,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f29943"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-11-29T21:06:05.619573+00:00",
+  "checked_at": "2026-11-29T21:06:45.624834+00:00",
   "checked_at_london": "29 Nov 2026, 21:06 GMT",
   "near_misses": [
-    {
-      "symbol": "Fortnite2",
-      "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-      "link": "https://axiom.trade/meme/Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw?chain=sol",
-      "reason": "5m volume $2,708 under $5k",
-      "gates": 1,
-      "chg_m5": 2.646,
-      "vol_m5": 2708.0,
-      "score": 6.04
-    },
-    {
-      "symbol": "CEO",
-      "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-      "link": "https://axiom.trade/meme/FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat?chain=sol",
-      "reason": "5m volume $1,570 under $5k",
-      "gates": 1,
-      "chg_m5": 2.546,
-      "vol_m5": 1570.0,
-      "score": 2.95
-    },
     {
       "symbol": "PumpMas",
       "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
@@ -651734,34 +651757,34 @@
       "score": 1.63
     },
     {
-      "symbol": "SOLBRO",
-      "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
-      "link": "https://axiom.trade/meme/FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump?chain=sol",
-      "reason": "5m -9.7% outside +1% to +40%",
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $45 under $5k",
       "gates": 1,
-      "chg_m5": -9.67,
-      "vol_m5": 51880.0,
-      "score": -11.25
+      "chg_m5": 1.53,
+      "vol_m5": 45.0,
+      "score": 1.15
     },
     {
-      "symbol": "MoonDoge",
-      "mint": "DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump",
-      "link": "https://axiom.trade/meme/DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump?chain=sol",
-      "reason": "5m volume $3,334 under $5k \u00b7 buy/sell 16/46 under 1.05",
+      "symbol": "Roots",
+      "mint": "6tonVaRLL7AZLcmwvA24tXjtnpq3C8FaEszz7DpSpump",
+      "link": "https://axiom.trade/meme/6tonVaRLL7AZLcmwvA24tXjtnpq3C8FaEszz7DpSpump?chain=sol",
+      "reason": "liquidity $0 under $25k \u00b7 market cap $7,878 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 4.23,
-      "vol_m5": 3334.0,
-      "score": 1.4
+      "chg_m5": 2.12,
+      "vol_m5": 5380.0,
+      "score": 3.85
     },
     {
-      "symbol": "WOJAK",
-      "mint": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-      "link": "https://axiom.trade/meme/8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump?chain=sol",
-      "reason": "5m volume $1,163 under $5k \u00b7 buy/sell 8/9 under 1.05",
+      "symbol": "XRP1000",
+      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
+      "reason": "5m volume $588 under $5k \u00b7 5m +0.9% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 1.07,
-      "vol_m5": 1163.0,
-      "score": 0.72
+      "chg_m5": 0.92,
+      "vol_m5": 588.0,
+      "score": 0.68
     }
   ]
 }
