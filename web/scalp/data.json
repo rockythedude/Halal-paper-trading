@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 145984,
-  "open_count": 1,
+  "open_count": 2,
   "last_updated_london": "30 Nov 2026, 23:16 GMT",
-  "last_updated": "2026-11-30T23:16:15.154307+00:00",
+  "last_updated": "2026-11-30T23:16:52.032845+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "30 Nov 2026, 17:21 GMT",
-      "value": 0.0
-    },
     {
       "label": "30 Nov 2026, 17:22 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "30 Nov 2026, 23:16 GMT",
       "value": 0.0
+    },
+    {
+      "label": "30 Nov 2026, 23:16 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "30 Nov 2026, 23:16 GMT",
+      "hhmm": "23:16",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "23:16 EXECUTOR: BUY 10% $ILLAMA @ 0.000394965 — 5m +6.8% vol $11,461 buys 928/sells 370",
+      "message": "23:16 EXECUTOR: BUY 10% $ILLAMA @ 0.000394965 — 5m +6.8% vol $11,461 buys 928/sells 370",
+      "symbol": null,
+      "action": "BUY 10% $ILLAMA @ 0.000394965 — 5m +6.8% vol $11,461 buys 928/sells 370"
+    },
     {
       "ts": "30 Nov 2026, 23:16 GMT",
       "hhmm": "23:16",
@@ -2451,16 +2461,6 @@
       "message": "22:46 RISK: SELL time stop 20m $mihao",
       "symbol": null,
       "action": "SELL time stop 20m $mihao"
-    },
-    {
-      "ts": "30 Nov 2026, 22:43 GMT",
-      "hhmm": "22:43",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "22:43 LOGGER: run complete — 29 polls, 4 open, equity $0.00",
-      "message": "22:43 LOGGER: run complete — 29 polls, 4 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 4 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "59 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "72 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "59 pairs · 1 passed liquidity, age, and 5m momentum",
-      "badge": "1 passed",
+      "activity": "72 pairs · 0 passed liquidity, age, and 5m momentum",
+      "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0015597599999999999,
-      "current_price": 0.001552,
+      "current_price": 0.0015788451040907978,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943,
+      "unrealized_pct": 0.01223592353361913,
       "hard_stop": 0.001481772,
       "trail_activate": 0.0016221503999999999,
       "opened_at": "30 Nov 2026, 23:16 GMT",
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump?chain=sol"
+    },
+    {
+      "symbol": "ILLAMA",
+      "name": "ILLAMA",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00039496499999999994,
+      "current_price": 0.000393,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.0003752167499999999,
+      "trail_activate": 0.00041076359999999996,
+      "opened_at": "30 Nov 2026, 23:16 GMT",
+      "reason": "BUY 10% $ILLAMA @ 0.000394965 — 5m +6.8% vol $11,461 buys 928/sells 370",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f31450",
+      "time": "30 Nov 2026, 23:16 GMT",
+      "ts": "2026-11-30T23:16:31.976354+00:00",
+      "side": "buy",
+      "symbol": "ILLAMA",
+      "name": "ILLAMA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00039496499999999994,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f31449",
       "time": "30 Nov 2026, 23:16 GMT",
@@ -631584,7 +631626,7 @@
     "win_rate": 0.7814805393029763,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 31449
+    "fills": 31450
   },
   "ok": true,
   "totals_cumulative": {
@@ -631726,7 +631768,14 @@
     {
       "symbol": "GROKTIMUS",
       "name": "GROKTIMUS",
-      "price": 0.001552,
+      "price": 0.0015788451040907978,
+      "change_pct": null,
+      "source": "geckoterminal"
+    },
+    {
+      "symbol": "ILLAMA",
+      "name": "ILLAMA",
+      "price": 0.000393,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -631751,8 +631800,8 @@
     {
       "id": "main",
       "name": "Halal book",
-      "equity": 93.17,
-      "return_pct": -0.06829237000000006,
+      "equity": 93.11,
+      "return_pct": -0.06894458,
       "closed_trades": 45,
       "win_rate": 0.4,
       "realized_pnl": -6.74
@@ -631769,8 +631818,8 @@
     {
       "id": "meme",
       "name": "Crypto + Meme",
-      "equity": 84.46,
-      "return_pct": -0.15539022000000002,
+      "equity": 84.7,
+      "return_pct": -0.15303341000000004,
       "closed_trades": 150,
       "win_rate": 0.43333333333333335,
       "realized_pnl": -16.16
@@ -631813,64 +631862,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "XRP1000",
-      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
-      "reason": "5m volume $462 under $5k",
-      "gates": 1,
-      "chg_m5": 6.84,
-      "vol_m5": 462.0,
-      "score": 9.37
-    },
-    {
       "symbol": "CS",
       "mint": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
       "link": "https://axiom.trade/meme/skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump?chain=sol",
-      "reason": "5m volume $2,107 under $5k",
+      "reason": "5m volume $3,145 under $5k",
       "gates": 1,
-      "chg_m5": 22.54,
-      "vol_m5": 2107.0,
-      "score": 7.75
-    },
-    {
-      "symbol": "PumpMas",
-      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
-      "reason": "5m volume $1 under $5k",
-      "gates": 1,
-      "chg_m5": 2.4,
-      "vol_m5": 1.0,
-      "score": 1.8
-    },
-    {
-      "symbol": "ILLAMA",
-      "mint": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
-      "link": "https://axiom.trade/meme/DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump?chain=sol",
-      "reason": "5m -7.6% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -7.62,
-      "vol_m5": 9603.0,
-      "score": -6.51
+      "chg_m5": 34.6,
+      "vol_m5": 3145.0,
+      "score": 19.22
     },
     {
       "symbol": "WINSTON",
       "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
       "link": "https://axiom.trade/meme/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump?chain=sol",
-      "reason": "5m -16.8% outside +1% to +40%",
+      "reason": "buy/sell 76/115 under 1.05",
       "gates": 1,
-      "chg_m5": -16.78,
-      "vol_m5": 47902.0,
-      "score": -43.63
+      "chg_m5": 9.461,
+      "vol_m5": 9227.0,
+      "score": 2.68
     },
     {
       "symbol": "Echo",
       "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
       "link": "https://axiom.trade/meme/HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump?chain=sol",
-      "reason": "liquidity $14,961 under $25k · market cap $35,882 outside $100k–$100M",
+      "reason": "liquidity $15,476 under $25k · market cap $38,123 outside $100k–$100M",
       "gates": 2,
-      "chg_m5": 9.04,
-      "vol_m5": 6275.0,
-      "score": 23.14
+      "chg_m5": 15.85,
+      "vol_m5": 7244.0,
+      "score": 47.96
+    },
+    {
+      "symbol": "STEADY",
+      "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+      "link": "https://axiom.trade/meme/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT?chain=sol",
+      "reason": "5m volume $2,304 under $5k · buy/sell 8/19 under 1.05",
+      "gates": 2,
+      "chg_m5": 6.787,
+      "vol_m5": 2304.0,
+      "score": 6.7
+    },
+    {
+      "symbol": "XRP1000",
+      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
+      "reason": "5m volume $351 under $5k · buy/sell 4/11 under 1.05",
+      "gates": 2,
+      "chg_m5": 4.061,
+      "vol_m5": 351.0,
+      "score": 1.01
+    },
+    {
+      "symbol": "PUMPCHAN",
+      "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
+      "link": "https://axiom.trade/meme/Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump?chain=sol",
+      "reason": "5m volume $793 under $5k · 5m +0.4% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.43,
+      "vol_m5": 793.0,
+      "score": 0.28
     }
   ],
   "helius_status": "",
@@ -631878,7 +631927,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-11-30T23:16:15.154307+00:00",
+  "checked_at": "2026-11-30T23:16:52.032845+00:00",
   "checked_at_london": "30 Nov 2026, 23:16 GMT",
   "who_we_copy": null
 }
