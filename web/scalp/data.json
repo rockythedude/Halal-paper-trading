@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 145897,
-  "open_count": 0,
-  "last_updated_london": "30 Nov 2026, 23:02 GMT",
-  "last_updated": "2026-11-30T23:02:39.977982+00:00",
+  "ticks": 145926,
+  "open_count": 1,
+  "last_updated_london": "30 Nov 2026, 23:03 GMT",
+  "last_updated": "2026-11-30T23:03:03.983428+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 15717,
+  "traded": 15719,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 15717,
+    "traded": 15719,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "30 Nov 2026, 17:08 GMT",
-      "value": 0.0
-    },
     {
       "label": "30 Nov 2026, 17:09 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "30 Nov 2026, 23:02 GMT",
       "value": 0.0
+    },
+    {
+      "label": "30 Nov 2026, 23:03 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "30 Nov 2026, 23:03 GMT",
+      "hhmm": "23:03",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "23:03 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "message": "23:03 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 1 open, equity $0.00"
+    },
+    {
+      "ts": "30 Nov 2026, 23:02 GMT",
+      "hhmm": "23:02",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "23:02 EXECUTOR: BUY 10% $WINSTON @ 0.000411447 — 5m +3.9% vol $7,496 buys 98/sells 56",
+      "message": "23:02 EXECUTOR: BUY 10% $WINSTON @ 0.000411447 — 5m +3.9% vol $7,496 buys 98/sells 56",
+      "symbol": null,
+      "action": "BUY 10% $WINSTON @ 0.000411447 — 5m +3.9% vol $7,496 buys 98/sells 56"
+    },
     {
       "ts": "30 Nov 2026, 23:01 GMT",
       "hhmm": "23:01",
@@ -2441,26 +2461,6 @@
       "message": "22:34 EXECUTOR: BUY 10% $ILLAMA @ 0.000382603 — 5m +12.9% vol $16,721 buys 929/sells 417",
       "symbol": null,
       "action": "BUY 10% $ILLAMA @ 0.000382603 — 5m +12.9% vol $16,721 buys 929/sells 417"
-    },
-    {
-      "ts": "30 Nov 2026, 22:34 GMT",
-      "hhmm": "22:34",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "22:34 EXECUTOR: SELL take profit +8% $ILLAMA",
-      "message": "22:34 EXECUTOR: SELL take profit +8% $ILLAMA",
-      "symbol": null,
-      "action": "SELL take profit +8% $ILLAMA"
-    },
-    {
-      "ts": "30 Nov 2026, 22:33 GMT",
-      "hhmm": "22:33",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "22:33 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
-      "message": "22:33 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 2 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2471,7 +2471,7 @@
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
       "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "55 pairs",
+      "badge": "56 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "55 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "56 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "WINSTON",
+      "name": "WINSTON",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00041144699999999995,
+      "current_price": 0.0004072684395447283,
+      "change_pct": null,
+      "price_source": "geckoterminal",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.010155768434990775,
+      "hard_stop": 0.00039087464999999994,
+      "trail_activate": 0.00042790487999999995,
+      "opened_at": "30 Nov 2026, 23:02 GMT",
+      "reason": "BUY 10% $WINSTON @ 0.000411447 — 5m +3.9% vol $7,496 buys 98/sells 56",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f31437",
+      "time": "30 Nov 2026, 23:02 GMT",
+      "ts": "2026-11-30T23:02:48.128697+00:00",
+      "side": "buy",
+      "symbol": "WINSTON",
+      "name": "WINSTON",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00041144699999999995,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f31436",
       "time": "30 Nov 2026, 23:01 GMT",
@@ -631300,14 +631343,14 @@
     "closed_trades": 15718,
     "win_rate": 0.7813971243160708,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 31436
+    "unrealized_pnl": 0.0,
+    "fills": 31437
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 145897,
+    "scanned": 145926,
     "killed": 0,
-    "traded": 15717
+    "traded": 15719
   },
   "events": [
     {
@@ -631439,7 +631482,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "WINSTON",
+      "name": "WINSTON",
+      "price": 0.0004072684395447283,
+      "change_pct": null,
+      "source": "geckoterminal"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -631522,64 +631573,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $1,289 under $5k",
+      "symbol": "PumpMas",
+      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
+      "reason": "5m volume $143 under $5k",
       "gates": 1,
-      "chg_m5": 1.93,
-      "vol_m5": 1289.0,
-      "score": 3.52
+      "chg_m5": 1.59,
+      "vol_m5": 143.0,
+      "score": 7.44
     },
     {
       "symbol": "GROKTIMUS",
       "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
       "link": "https://axiom.trade/meme/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump?chain=sol",
-      "reason": "5m volume $967 under $5k",
+      "reason": "5m volume $1,782 under $5k",
       "gates": 1,
-      "chg_m5": 1.184,
-      "vol_m5": 967.0,
-      "score": 0.4
+      "chg_m5": 2.906,
+      "vol_m5": 1782.0,
+      "score": 1.25
+    },
+    {
+      "symbol": "CS",
+      "mint": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+      "link": "https://axiom.trade/meme/skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump?chain=sol",
+      "reason": "5m volume $717 under $5k",
+      "gates": 1,
+      "chg_m5": 1.8,
+      "vol_m5": 717.0,
+      "score": 0.48
     },
     {
       "symbol": "ILLAMA",
       "mint": "DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump",
       "link": "https://axiom.trade/meme/DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump?chain=sol",
-      "reason": "5m -6.1% outside +1% to +40%",
+      "reason": "5m -2.4% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -6.11,
-      "vol_m5": 8658.0,
-      "score": -2.73
+      "chg_m5": -2.41,
+      "vol_m5": 9256.0,
+      "score": -1.15
     },
     {
-      "symbol": "WINSTON",
-      "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-      "link": "https://axiom.trade/meme/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump?chain=sol",
-      "reason": "5m -4.5% outside +1% to +40%",
+      "symbol": "INFINITE",
+      "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "link": "https://axiom.trade/meme/daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or?chain=sol",
+      "reason": "5m -1.7% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -4.5,
-      "vol_m5": 5986.0,
-      "score": -3.89
+      "chg_m5": -1.736,
+      "vol_m5": 13073.0,
+      "score": -3.46
     },
     {
-      "symbol": "XORA",
-      "mint": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
-      "link": "https://axiom.trade/meme/BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump?chain=sol",
-      "reason": "liquidity $13,475 under $25k · market cap $41,010 outside $100k–$100M",
+      "symbol": "Echo",
+      "mint": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+      "link": "https://axiom.trade/meme/HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump?chain=sol",
+      "reason": "liquidity $19,725 under $25k · market cap $59,738 outside $100k–$100M",
       "gates": 2,
-      "chg_m5": 15.69,
-      "vol_m5": 15115.0,
-      "score": 45.48
-    },
-    {
-      "symbol": "XMAS",
-      "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "link": "https://axiom.trade/meme/4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump?chain=sol",
-      "reason": "5m volume $1,039 under $5k · buy/sell 108/107 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.52,
-      "vol_m5": 1039.0,
-      "score": 3.55
+      "chg_m5": 1.77,
+      "vol_m5": 5213.0,
+      "score": 6.05
     }
   ],
   "helius_status": "",
@@ -631587,7 +631638,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-11-30T23:02:39.977982+00:00",
-  "checked_at_london": "30 Nov 2026, 23:02 GMT",
+  "checked_at": "2026-11-30T23:03:03.983428+00:00",
+  "checked_at_london": "30 Nov 2026, 23:03 GMT",
   "who_we_copy": null
 }
