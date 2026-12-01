@@ -31,34 +31,6 @@
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
       "unrealized_pct": -0.006051231099263421
-    },
-    {
-      "symbol": "FI",
-      "name": "FI",
-      "mint": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-      "pair": "T8Mb3thRLA6TrrVfV1FKpBvKs2pYiuhkvCjY3Y7gxSZ",
-      "link": "https://axiom.trade/meme/MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/t8mb3thrla6trrvfv1fkpbvks2pyiuhkvcjy3y7gxsz",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0011617799999999998,
-      "raw_price": 0.001156,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-01T14:46:59.383234+00:00",
-      "opened_at_london": "01 Dec 2026, 14:46 GMT",
-      "high_water": 0.0011617799999999998,
-      "trail_armed": false,
-      "last_price": 0.001156,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $FI @ 0.00116178 \u2014 5m +2.1% vol $9,452 buys 185/sells 174",
-      "hard_stop": 0.0011036909999999997,
-      "take_profit": 0.0012547224,
-      "trail_activate": 0.0012082511999999999,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943
     }
   ],
   "closed_trades": [
@@ -245086,15 +245058,24 @@
       "closed_at": "2026-12-01T14:47:23.534725+00:00",
       "closed_at_london": "01 Dec 2026, 14:47 GMT",
       "opened_at": "2026-12-01T14:41:18.400720+00:00"
+    },
+    {
+      "symbol": "FI",
+      "name": "FI",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0011617799999999998,
+      "exit_price": 0.0010805699999999999,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $FI",
+      "closed_at": "2026-12-01T14:48:03.432821+00:00",
+      "closed_at_london": "01 Dec 2026, 14:48 GMT",
+      "opened_at": "2026-12-01T14:46:59.383234+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-01T08:51:00.868391+00:00",
-      "label": "01 Dec 2026, 8:51 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-01T08:52:10.932560+00:00",
       "label": "01 Dec 2026, 8:52 GMT",
@@ -248094,21 +248075,15 @@
       "label": "01 Dec 2026, 14:47 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-01T14:48:19.326887+00:00",
+      "label": "01 Dec 2026, 14:48 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-01T10:05:19.557990+00:00",
-      "london": "01 Dec 2026, 10:05 GMT",
-      "hhmm": "10:05",
-      "agent": "EXECUTOR",
-      "action": "BUY 10% $GATEBREAKE @ 0.000111957 \u2014 5m +26.7% vol $93,228 buys 520/sells 454",
-      "symbol": null,
-      "reason": "BUY 10% $GATEBREAKE @ 0.000111957 \u2014 5m +26.7% vol $93,228 buys 520/sells 454",
-      "line": "10:05 EXECUTOR: BUY 10% $GATEBREAKE @ 0.000111957 \u2014 5m +26.7% vol $93,228 buys 520/sells 454",
-      "tag": "EXECUTOR",
-      "message": "10:05 EXECUTOR: BUY 10% $GATEBREAKE @ 0.000111957 \u2014 5m +26.7% vol $93,228 buys 520/sells 454"
-    },
     {
       "ts": "2026-12-01T10:05:27.558159+00:00",
       "london": "01 Dec 2026, 10:05 GMT",
@@ -252896,6 +252871,18 @@
       "line": "14:47 EXECUTOR: SELL take profit +8% $PEGE",
       "tag": "EXECUTOR",
       "message": "14:47 EXECUTOR: SELL take profit +8% $PEGE"
+    },
+    {
+      "ts": "2026-12-01T14:48:03.432868+00:00",
+      "london": "01 Dec 2026, 14:48 GMT",
+      "hhmm": "14:48",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $FI",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $FI",
+      "line": "14:48 RISK: SELL stop \u22125% $FI",
+      "tag": "RISK",
+      "message": "14:48 RISK: SELL stop \u22125% $FI"
     }
   ],
   "agents": {
@@ -252968,8 +252955,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -252997,8 +252984,8 @@
     }
   },
   "ticks": 151436,
-  "last_updated": "2026-12-01T14:47:39.309419+00:00",
-  "last_updated_london": "01 Dec 2026, 14:47 GMT",
+  "last_updated": "2026-12-01T14:48:19.326791+00:00",
+  "last_updated_london": "01 Dec 2026, 14:48 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -710432,73 +710419,87 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f32672"
+    },
+    {
+      "ts": "2026-12-01T14:48:03.432821+00:00",
+      "london": "01 Dec 2026, 14:48 GMT",
+      "side": "sell",
+      "symbol": "FI",
+      "name": "FI",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0010805699999999999,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f32673"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-01T14:47:39.309419+00:00",
-  "checked_at_london": "01 Dec 2026, 14:47 GMT",
+  "checked_at": "2026-12-01T14:48:19.326791+00:00",
+  "checked_at_london": "01 Dec 2026, 14:48 GMT",
   "near_misses": [
     {
       "symbol": "GROKTIMUS",
       "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
       "link": "https://axiom.trade/meme/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump?chain=sol",
-      "reason": "5m volume $2,131 under $5k",
+      "reason": "5m volume $2,667 under $5k",
       "gates": 1,
-      "chg_m5": 6.46,
-      "vol_m5": 2131.0,
-      "score": 4.45
-    },
-    {
-      "symbol": "PEGE",
-      "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
-      "link": "https://axiom.trade/meme/3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump?chain=sol",
-      "reason": "5m volume $1,063 under $5k",
-      "gates": 1,
-      "chg_m5": 4.901,
-      "vol_m5": 1063.0,
-      "score": 3.68
+      "chg_m5": 5.99,
+      "vol_m5": 2667.0,
+      "score": 4.53
     },
     {
       "symbol": "SICLA",
       "mint": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
       "link": "https://axiom.trade/meme/9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump?chain=sol",
-      "reason": "5m volume $3,252 under $5k",
+      "reason": "5m volume $3,850 under $5k",
       "gates": 1,
-      "chg_m5": 1.85,
-      "vol_m5": 3252.0,
-      "score": 2.25
+      "chg_m5": 2.4,
+      "vol_m5": 3850.0,
+      "score": 3.43
     },
     {
-      "symbol": "FIONA",
-      "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-      "link": "https://axiom.trade/meme/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump?chain=sol",
-      "reason": "5m volume $149 under $5k",
+      "symbol": "PEGE",
+      "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+      "link": "https://axiom.trade/meme/3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump?chain=sol",
+      "reason": "5m volume $1,877 under $5k",
       "gates": 1,
-      "chg_m5": 1.047,
-      "vol_m5": 149.0,
-      "score": 1.46
+      "chg_m5": 1.218,
+      "vol_m5": 1877.0,
+      "score": 1.51
     },
     {
-      "symbol": "WINSTON",
-      "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-      "link": "https://axiom.trade/meme/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump?chain=sol",
-      "reason": "5m volume $228 under $5k",
+      "symbol": "PumpMas",
+      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
+      "reason": "5m volume $5 under $5k",
       "gates": 1,
-      "chg_m5": 1.267,
-      "vol_m5": 228.0,
-      "score": 0.62
+      "chg_m5": 1.99,
+      "vol_m5": 5.0,
+      "score": 1.49
     },
     {
-      "symbol": "PUMPCHAN",
-      "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-      "link": "https://axiom.trade/meme/Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump?chain=sol",
-      "reason": "5m volume $398 under $5k",
+      "symbol": "JOB",
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
+      "reason": "5m volume $1,114 under $5k",
       "gates": 1,
-      "chg_m5": 1.428,
-      "vol_m5": 398.0,
-      "score": 0.59
+      "chg_m5": 2.192,
+      "vol_m5": 1114.0,
+      "score": 0.8
+    },
+    {
+      "symbol": "BRUH",
+      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
+      "reason": "5m -1.0% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -0.99,
+      "vol_m5": 10907.0,
+      "score": -2.31
     }
   ]
 }
