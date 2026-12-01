@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 146274,
-  "open_count": 1,
-  "last_updated_london": "01 Dec 2026, 0:03 GMT",
-  "last_updated": "2026-12-01T00:03:45.251925+00:00",
+  "open_count": 2,
+  "last_updated_london": "01 Dec 2026, 0:04 GMT",
+  "last_updated": "2026-12-01T00:04:25.219235+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "30 Nov 2026, 18:09 GMT",
-      "value": 0.0
-    },
     {
       "label": "30 Nov 2026, 18:10 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "01 Dec 2026, 0:03 GMT",
       "value": 0.0
+    },
+    {
+      "label": "01 Dec 2026, 0:04 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "01 Dec 2026, 0:04 GMT",
+      "hhmm": "00:04",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "00:04 EXECUTOR: BUY 10% $INFINITE @ 0.00066946 — 5m +3.4% vol $6,443 buys 84/sells 80",
+      "message": "00:04 EXECUTOR: BUY 10% $INFINITE @ 0.00066946 — 5m +3.4% vol $6,443 buys 84/sells 80",
+      "symbol": null,
+      "action": "BUY 10% $INFINITE @ 0.00066946 — 5m +3.4% vol $6,443 buys 84/sells 80"
+    },
     {
       "ts": "01 Dec 2026, 0:03 GMT",
       "hhmm": "00:03",
@@ -2451,16 +2461,6 @@
       "message": "23:49 RISK: SELL stop −5% $Larpinu",
       "symbol": null,
       "action": "SELL stop −5% $Larpinu"
-    },
-    {
-      "ts": "30 Nov 2026, 23:48 GMT",
-      "hhmm": "23:48",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "23:48 RISK: SELL stop −5% $Winston",
-      "message": "23:48 RISK: SELL stop −5% $Winston",
-      "symbol": null,
-      "action": "SELL stop −5% $Winston"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "39 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "53 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "39 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "53 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0222857772015969,
-      "current_price": 0.02177,
+      "current_price": 0.02139985094201459,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.023143783451265,
+      "unrealized_pct": -0.03975298916291903,
       "hard_stop": 0.021171488341517053,
       "trail_activate": 0.023177208289660776,
       "opened_at": "30 Nov 2026, 23:46 GMT",
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU?chain=sol"
+    },
+    {
+      "symbol": "INFINITE",
+      "name": "INFINITE",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0006694603593445161,
+      "current_price": 0.0006661297107905633,
+      "change_pct": null,
+      "price_source": "geckoterminal",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.0006359873413772903,
+      "trail_activate": 0.0006962387737182969,
+      "opened_at": "01 Dec 2026, 0:04 GMT",
+      "reason": "BUY 10% $INFINITE @ 0.00066946 — 5m +3.4% vol $6,443 buys 84/sells 80",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f31548",
+      "time": "01 Dec 2026, 0:04 GMT",
+      "ts": "2026-12-01T00:04:02.258062+00:00",
+      "side": "buy",
+      "symbol": "INFINITE",
+      "name": "INFINITE",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0006694603593445161,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f31547",
       "time": "01 Dec 2026, 0:03 GMT",
@@ -633544,7 +633586,7 @@
     "win_rate": 0.7821593862930324,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 31547
+    "fills": 31548
   },
   "ok": true,
   "totals_cumulative": {
@@ -633686,9 +633728,16 @@
     {
       "symbol": "FIGHT",
       "name": "FIGHT",
-      "price": 0.02177,
+      "price": 0.02139985094201459,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
+    },
+    {
+      "symbol": "INFINITE",
+      "name": "INFINITE",
+      "price": 0.0006661297107905633,
+      "change_pct": null,
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -633739,7 +633788,7 @@
       "id": "btc",
       "name": "BTC Scalper",
       "equity": 64.34,
-      "return_pct": -0.35664542,
+      "return_pct": -0.35664140000000005,
       "closed_trades": 876,
       "win_rate": 0.3538812785388128,
       "realized_pnl": -35.52
@@ -633776,21 +633825,21 @@
       "symbol": "Winston",
       "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
       "link": "https://axiom.trade/meme/7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump?chain=sol",
-      "reason": "5m +60.2% outside +1% to +40%",
+      "reason": "5m +62.1% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 60.19,
-      "vol_m5": 19297.0,
-      "score": 66.15
+      "chg_m5": 62.15,
+      "vol_m5": 22536.0,
+      "score": 79.36
     },
     {
       "symbol": "PumpMas",
       "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
       "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
-      "reason": "5m volume $207 under $5k",
+      "reason": "5m volume $231 under $5k",
       "gates": 1,
-      "chg_m5": 1.54,
-      "vol_m5": 207.0,
-      "score": 9.67
+      "chg_m5": 1.66,
+      "vol_m5": 231.0,
+      "score": 11.43
     },
     {
       "symbol": "JIMMY",
@@ -633803,34 +633852,34 @@
       "score": 3.98
     },
     {
-      "symbol": "STEADY",
-      "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-      "link": "https://axiom.trade/meme/AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT?chain=sol",
-      "reason": "5m volume $525 under $5k",
-      "gates": 1,
-      "chg_m5": 1.77,
-      "vol_m5": 525.0,
-      "score": 3.48
-    },
-    {
-      "symbol": "XRP1000",
-      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
-      "reason": "5m volume $263 under $5k",
-      "gates": 1,
-      "chg_m5": 2.58,
-      "vol_m5": 263.0,
-      "score": 3.46
-    },
-    {
       "symbol": "GROKTIMUS",
       "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
       "link": "https://axiom.trade/meme/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump?chain=sol",
-      "reason": "5m volume $2,711 under $5k",
+      "reason": "5m volume $2,978 under $5k",
       "gates": 1,
-      "chg_m5": 3.32,
-      "vol_m5": 2711.0,
-      "score": 1.64
+      "chg_m5": 4.68,
+      "vol_m5": 2978.0,
+      "score": 2.54
+    },
+    {
+      "symbol": "Larpinu",
+      "mint": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+      "link": "https://axiom.trade/meme/27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump?chain=sol",
+      "reason": "5m -13.6% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -13.61,
+      "vol_m5": 23834.0,
+      "score": -25.6
+    },
+    {
+      "symbol": "WINSTON",
+      "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+      "link": "https://axiom.trade/meme/7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump?chain=sol",
+      "reason": "5m -23.7% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -23.667,
+      "vol_m5": 28906.0,
+      "score": -56.82
     }
   ],
   "helius_status": "",
@@ -633838,7 +633887,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-01T00:03:45.251925+00:00",
-  "checked_at_london": "01 Dec 2026, 0:03 GMT",
+  "checked_at": "2026-12-01T00:04:25.219235+00:00",
+  "checked_at_london": "01 Dec 2026, 0:04 GMT",
   "who_we_copy": null
 }
