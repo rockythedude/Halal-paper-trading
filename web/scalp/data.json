@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 146825,
-  "open_count": 0,
+  "open_count": 1,
   "last_updated_london": "01 Dec 2026, 1:39 GMT",
-  "last_updated": "2026-12-01T01:39:18.700320+00:00",
+  "last_updated": "2026-12-01T01:39:58.806205+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "30 Nov 2026, 19:45 GMT",
-      "value": 0.0
-    },
     {
       "label": "30 Nov 2026, 19:46 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "01 Dec 2026, 1:39 GMT",
       "value": 0.0
+    },
+    {
+      "label": "01 Dec 2026, 1:39 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "01 Dec 2026, 1:39 GMT",
+      "hhmm": "01:39",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "01:39 EXECUTOR: BUY 10% $LMSM @ 0.000224718 — 5m +17.4% vol $48,617 buys 613/sells 534",
+      "message": "01:39 EXECUTOR: BUY 10% $LMSM @ 0.000224718 — 5m +17.4% vol $48,617 buys 613/sells 534",
+      "symbol": null,
+      "action": "BUY 10% $LMSM @ 0.000224718 — 5m +17.4% vol $48,617 buys 613/sells 534"
+    },
     {
       "ts": "01 Dec 2026, 1:37 GMT",
       "hhmm": "01:37",
@@ -2451,16 +2461,6 @@
       "message": "01:09 EXECUTOR: SELL take profit +8% $LMSM",
       "symbol": null,
       "action": "SELL take profit +8% $LMSM"
-    },
-    {
-      "ts": "01 Dec 2026, 1:07 GMT",
-      "hhmm": "01:07",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "01:07 EXECUTOR: BUY 10% $LMSM @ 0.000116379 — 5m +3.3% vol $62,730 buys 896/sells 716",
-      "message": "01:07 EXECUTOR: BUY 10% $LMSM @ 0.000116379 — 5m +3.3% vol $62,730 buys 896/sells 716",
-      "symbol": null,
-      "action": "BUY 10% $LMSM @ 0.000116379 — 5m +3.3% vol $62,730 buys 896/sells 716"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "55 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "40 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "55 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "40 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "LMSM",
+      "name": "LMSM",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00022471799999999997,
+      "current_price": 0.0002236,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.00021348209999999995,
+      "trail_activate": 0.00023370671999999997,
+      "opened_at": "01 Dec 2026, 1:39 GMT",
+      "reason": "BUY 10% $LMSM @ 0.000224718 — 5m +17.4% vol $48,617 buys 613/sells 534",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f31661",
+      "time": "01 Dec 2026, 1:39 GMT",
+      "ts": "2026-12-01T01:39:58.806038+00:00",
+      "side": "buy",
+      "symbol": "LMSM",
+      "name": "LMSM",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00022471799999999997,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f31660",
       "time": "01 Dec 2026, 1:37 GMT",
@@ -635780,8 +635823,8 @@
     "closed_trades": 15830,
     "win_rate": 0.7829437776373973,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 31660
+    "unrealized_pnl": 0.0,
+    "fills": 31661
   },
   "ok": true,
   "totals_cumulative": {
@@ -635919,7 +635962,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "LMSM",
+      "name": "LMSM",
+      "price": 0.0002236,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -635958,8 +636009,8 @@
     {
       "id": "meme",
       "name": "Crypto + Meme",
-      "equity": 84.04,
-      "return_pct": -0.15960164000000007,
+      "equity": 84.19,
+      "return_pct": -0.15806984,
       "closed_trades": 154,
       "win_rate": 0.44155844155844154,
       "realized_pnl": -16.16
@@ -636005,51 +636056,21 @@
       "symbol": "INFINITE",
       "mint": "91P1bLfpAhLVtZF4kuwGgKM3qiUZNMCNkZpVPKMcpump",
       "link": "https://axiom.trade/meme/91P1bLfpAhLVtZF4kuwGgKM3qiUZNMCNkZpVPKMcpump?chain=sol",
-      "reason": "buy/sell 2699/2754 under 1.05",
+      "reason": "buy/sell 2090/2151 under 1.05",
       "gates": 1,
-      "chg_m5": 16.92,
-      "vol_m5": 97961.0,
-      "score": 49.75
-    },
-    {
-      "symbol": "LMSM",
-      "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
-      "link": "https://axiom.trade/meme/8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump?chain=sol",
-      "reason": "buy/sell 573/591 under 1.05",
-      "gates": 1,
-      "chg_m5": 12.29,
-      "vol_m5": 45828.0,
-      "score": 9.97
-    },
-    {
-      "symbol": "XRP1000",
-      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
-      "reason": "5m volume $240 under $5k",
-      "gates": 1,
-      "chg_m5": 3.36,
-      "vol_m5": 240.0,
-      "score": 2.43
-    },
-    {
-      "symbol": "JOB",
-      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m volume $2,445 under $5k",
-      "gates": 1,
-      "chg_m5": 1.632,
-      "vol_m5": 2445.0,
-      "score": 1.77
+      "chg_m5": 11.54,
+      "vol_m5": 74629.0,
+      "score": 26.69
     },
     {
       "symbol": "GROKTIMUS",
       "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
       "link": "https://axiom.trade/meme/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump?chain=sol",
-      "reason": "5m volume $3,350 under $5k",
+      "reason": "5m volume $2,716 under $5k",
       "gates": 1,
-      "chg_m5": 1.1,
-      "vol_m5": 3350.0,
-      "score": 0.74
+      "chg_m5": 1.08,
+      "vol_m5": 2716.0,
+      "score": 0.68
     },
     {
       "symbol": "FI",
@@ -636058,8 +636079,38 @@
       "reason": "5m -0.6% outside +1% to +40%",
       "gates": 1,
       "chg_m5": -0.58,
-      "vol_m5": 10687.0,
-      "score": -0.43
+      "vol_m5": 9340.0,
+      "score": -0.4
+    },
+    {
+      "symbol": "pork",
+      "mint": "5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump",
+      "link": "https://axiom.trade/meme/5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump?chain=sol",
+      "reason": "5m -1.6% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -1.58,
+      "vol_m5": 8156.0,
+      "score": -0.8
+    },
+    {
+      "symbol": "XMAS",
+      "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+      "link": "https://axiom.trade/meme/4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump?chain=sol",
+      "reason": "5m volume $1 under $5k · buy/sell 42/41 under 1.05",
+      "gates": 2,
+      "chg_m5": 2.71,
+      "vol_m5": 1.0,
+      "score": 0.69
+    },
+    {
+      "symbol": "XRP1000",
+      "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "link": "https://axiom.trade/meme/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump?chain=sol",
+      "reason": "5m volume $275 under $5k · 5m -1.6% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -1.59,
+      "vol_m5": 275.0,
+      "score": -1.11
     }
   ],
   "helius_status": "",
@@ -636067,7 +636118,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-01T01:39:18.700320+00:00",
+  "checked_at": "2026-12-01T01:39:58.806205+00:00",
   "checked_at_london": "01 Dec 2026, 1:39 GMT",
   "who_we_copy": null
 }
