@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 149957,
-  "open_count": 2,
-  "last_updated_london": "01 Dec 2026, 10:32 GMT",
-  "last_updated": "2026-12-01T10:32:58.691043+00:00",
+  "open_count": 4,
+  "last_updated_london": "01 Dec 2026, 10:33 GMT",
+  "last_updated": "2026-12-01T10:33:38.632601+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "01 Dec 2026, 4:39 GMT",
-      "value": 0.0
-    },
     {
       "label": "01 Dec 2026, 4:40 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "01 Dec 2026, 10:32 GMT",
       "value": 0.0
+    },
+    {
+      "label": "01 Dec 2026, 10:33 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "01 Dec 2026, 10:33 GMT",
+      "hhmm": "10:33",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "10:33 EXECUTOR: BUY 10% $FI @ 0.00101605 — 5m +6.0% vol $5,307 buys 90/sells 59",
+      "message": "10:33 EXECUTOR: BUY 10% $FI @ 0.00101605 — 5m +6.0% vol $5,307 buys 90/sells 59",
+      "symbol": null,
+      "action": "BUY 10% $FI @ 0.00101605 — 5m +6.0% vol $5,307 buys 90/sells 59"
+    },
+    {
+      "ts": "01 Dec 2026, 10:33 GMT",
+      "hhmm": "10:33",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "10:33 EXECUTOR: BUY 10% $PEGE @ 0.00144968 — 5m +9.4% vol $5,193 buys 367/sells 150",
+      "message": "10:33 EXECUTOR: BUY 10% $PEGE @ 0.00144968 — 5m +9.4% vol $5,193 buys 367/sells 150",
+      "symbol": null,
+      "action": "BUY 10% $PEGE @ 0.00144968 — 5m +9.4% vol $5,193 buys 367/sells 150"
+    },
     {
       "ts": "01 Dec 2026, 10:32 GMT",
       "hhmm": "10:32",
@@ -2441,26 +2461,6 @@
       "message": "10:16 EXECUTOR: BUY 10% $MUUNGKEY @ 0.000144016 — 5m +12.4% vol $8,332 buys 93/sells 42",
       "symbol": null,
       "action": "BUY 10% $MUUNGKEY @ 0.000144016 — 5m +12.4% vol $8,332 buys 93/sells 42"
-    },
-    {
-      "ts": "01 Dec 2026, 10:16 GMT",
-      "hhmm": "10:16",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "10:16 EXECUTOR: BUY 10% $GATEBREAKE @ 0.000154971 — 5m +10.0% vol $136,954 buys 656/sells 550",
-      "message": "10:16 EXECUTOR: BUY 10% $GATEBREAKE @ 0.000154971 — 5m +10.0% vol $136,954 buys 656/sells 550",
-      "symbol": null,
-      "action": "BUY 10% $GATEBREAKE @ 0.000154971 — 5m +10.0% vol $136,954 buys 656/sells 550"
-    },
-    {
-      "ts": "01 Dec 2026, 10:16 GMT",
-      "hhmm": "10:16",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "10:16 EXECUTOR: SELL take profit +8% $GATEBREAKE",
-      "message": "10:16 EXECUTOR: SELL take profit +8% $GATEBREAKE",
-      "symbol": null,
-      "action": "SELL take profit +8% $GATEBREAKE"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 38 tokens · GeckoTerminal unreachable",
-      "badge": "39 pairs",
+      "activity": "DexScreener 38 tokens · GeckoTerminal 20 pools",
+      "badge": "57 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "39 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "57 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "2/6",
+      "activity": "4 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "4/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.007706788235393617,
-      "current_price": 0.007744,
+      "current_price": 0.00796121254774028,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.00482844000247562,
+      "unrealized_pct": 0.03301301457567152,
       "hard_stop": 0.007321448823623936,
       "trail_activate": 0.008015059764809361,
       "opened_at": "01 Dec 2026, 10:15 GMT",
@@ -2604,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.00020522099999999998,
-      "current_price": 0.0002042,
+      "current_price": 0.0001984,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.004975124378109319,
+      "unrealized_pct": -0.0332373392586528,
       "hard_stop": 0.00019495994999999997,
       "trail_activate": 0.00021342983999999998,
       "opened_at": "01 Dec 2026, 10:32 GMT",
@@ -2617,9 +2617,93 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump?chain=sol"
+    },
+    {
+      "symbol": "PEGE",
+      "name": "PEGE",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0014496784076135057,
+      "current_price": 0.001442466077227369,
+      "change_pct": null,
+      "price_source": "geckoterminal",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.0013771944872328305,
+      "trail_activate": 0.001507665543918046,
+      "opened_at": "01 Dec 2026, 10:33 GMT",
+      "reason": "BUY 10% $PEGE @ 0.00144968 — 5m +9.4% vol $5,193 buys 367/sells 150",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump?chain=sol"
+    },
+    {
+      "symbol": "FI",
+      "name": "FI",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0010160549999999999,
+      "current_price": 0.001011,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.0009652522499999999,
+      "trail_activate": 0.0010566972,
+      "opened_at": "01 Dec 2026, 10:33 GMT",
+      "reason": "BUY 10% $FI @ 0.00101605 — 5m +6.0% vol $5,307 buys 90/sells 59",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f32390",
+      "time": "01 Dec 2026, 10:33 GMT",
+      "ts": "2026-12-01T10:33:22.860181+00:00",
+      "side": "buy",
+      "symbol": "FI",
+      "name": "FI",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0010160549999999999,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f32389",
+      "time": "01 Dec 2026, 10:33 GMT",
+      "ts": "2026-12-01T10:33:06.611052+00:00",
+      "side": "buy",
+      "symbol": "PEGE",
+      "name": "PEGE",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0014496784076135057,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f32388",
       "time": "01 Dec 2026, 10:32 GMT",
@@ -650386,7 +650470,7 @@
     "win_rate": 0.7878095473352683,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 32388
+    "fills": 32390
   },
   "ok": true,
   "totals_cumulative": {
@@ -650528,14 +650612,28 @@
     {
       "symbol": "PUMPCHAN",
       "name": "PUMPCHAN",
-      "price": 0.007744,
+      "price": 0.00796121254774028,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     },
     {
       "symbol": "GATEBREAKE",
       "name": "GATEBREAKE",
-      "price": 0.0002042,
+      "price": 0.0001984,
+      "change_pct": null,
+      "source": "dexscreener"
+    },
+    {
+      "symbol": "PEGE",
+      "name": "PEGE",
+      "price": 0.001442466077227369,
+      "change_pct": null,
+      "source": "geckoterminal"
+    },
+    {
+      "symbol": "FI",
+      "name": "FI",
+      "price": 0.001011,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -650560,8 +650658,8 @@
     {
       "id": "main",
       "name": "Halal book",
-      "equity": 93.86,
-      "return_pct": -0.06140125999999995,
+      "equity": 93.74,
+      "return_pct": -0.06261691999999996,
       "closed_trades": 46,
       "win_rate": 0.41304347826086957,
       "realized_pnl": -6.49
@@ -650578,8 +650676,8 @@
     {
       "id": "meme",
       "name": "Crypto + Meme",
-      "equity": 85.03,
-      "return_pct": -0.14966566999999997,
+      "equity": 84.97,
+      "return_pct": -0.15027619,
       "closed_trades": 169,
       "win_rate": 0.46745562130177515,
       "realized_pnl": -14.49
@@ -650622,44 +650720,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "FI",
-      "mint": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-      "link": "https://axiom.trade/meme/MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump?chain=sol",
-      "reason": "5m volume $4,352 under $5k",
-      "gates": 1,
-      "chg_m5": 6.14,
-      "vol_m5": 4352.0,
-      "score": 10.38
-    },
-    {
       "symbol": "GROKTIMUS",
       "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
       "link": "https://axiom.trade/meme/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump?chain=sol",
-      "reason": "5m volume $3,155 under $5k",
+      "reason": "5m volume $3,543 under $5k",
       "gates": 1,
-      "chg_m5": 2.07,
-      "vol_m5": 3155.0,
-      "score": 4.53
+      "chg_m5": 3.7,
+      "vol_m5": 3543.0,
+      "score": 8.61
+    },
+    {
+      "symbol": "mihao",
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "link": "https://axiom.trade/meme/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?chain=sol",
+      "reason": "5m -1.3% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -1.251,
+      "vol_m5": 11337.0,
+      "score": -5.09
     },
     {
       "symbol": "MUUNGKEY",
       "mint": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
       "link": "https://axiom.trade/meme/9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump?chain=sol",
-      "reason": "5m -9.7% outside +1% to +40%",
+      "reason": "5m -9.4% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -9.67,
-      "vol_m5": 8941.0,
-      "score": -15.65
+      "chg_m5": -9.4,
+      "vol_m5": 10950.0,
+      "score": -16.89
     },
     {
       "symbol": "SICLA",
       "mint": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
       "link": "https://axiom.trade/meme/9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump?chain=sol",
-      "reason": "5m -20.3% outside +1% to +40%",
+      "reason": "5m -18.5% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -20.31,
-      "vol_m5": 8421.0,
-      "score": -56.92
+      "chg_m5": -18.54,
+      "vol_m5": 9039.0,
+      "score": -56.4
+    },
+    {
+      "symbol": "geeg",
+      "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+      "link": "https://axiom.trade/meme/FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump?chain=sol",
+      "reason": "5m volume $1,480 under $5k · buy/sell 11/17 under 1.05",
+      "gates": 2,
+      "chg_m5": 10.914,
+      "vol_m5": 1480.0,
+      "score": 4.15
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "link": "https://axiom.trade/meme/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?chain=sol",
+      "reason": "market cap $230,722,351 outside $100k–$100M · 5m +0.7% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.703,
+      "vol_m5": 11776.0,
+      "score": 3.42
     }
   ],
   "helius_status": "",
@@ -650667,7 +650785,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-01T10:32:58.691043+00:00",
-  "checked_at_london": "01 Dec 2026, 10:32 GMT",
+  "checked_at": "2026-12-01T10:33:38.632601+00:00",
+  "checked_at_london": "01 Dec 2026, 10:33 GMT",
   "who_we_copy": null
 }
