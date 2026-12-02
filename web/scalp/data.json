@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8022104536034999,
-  "wins": 13936,
+  "win_rate": 0.8022332220559457,
+  "wins": 13938,
   "losses": 3436,
-  "closed_trades": 17372,
+  "closed_trades": 17374,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 160049,
-  "open_count": 2,
-  "last_updated_london": "02 Dec 2026, 15:29 GMT",
-  "last_updated": "2026-12-02T15:29:31.082199+00:00",
+  "open_count": 1,
+  "last_updated_london": "02 Dec 2026, 15:30 GMT",
+  "last_updated": "2026-12-02T15:30:11.043667+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "02 Dec 2026, 9:31 GMT",
-      "value": 0.0
-    },
     {
       "label": "02 Dec 2026, 9:32 GMT",
       "value": 0.0
@@ -2058,10 +2054,44 @@
     {
       "label": "02 Dec 2026, 15:29 GMT",
       "value": 0.0
+    },
+    {
+      "label": "02 Dec 2026, 15:30 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "02 Dec 2026, 15:30 GMT",
+      "hhmm": "15:30",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:30 EXECUTOR: BUY 10% $Warren @ 0.0245677 — 5m +2.8% vol $8,159 buys 76/sells 50",
+      "message": "15:30 EXECUTOR: BUY 10% $Warren @ 0.0245677 — 5m +2.8% vol $8,159 buys 76/sells 50",
+      "symbol": null,
+      "action": "BUY 10% $Warren @ 0.0245677 — 5m +2.8% vol $8,159 buys 76/sells 50"
+    },
+    {
+      "ts": "02 Dec 2026, 15:30 GMT",
+      "hhmm": "15:30",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:30 EXECUTOR: SELL trail 2.5% $Warren",
+      "message": "15:30 EXECUTOR: SELL trail 2.5% $Warren",
+      "symbol": null,
+      "action": "SELL trail 2.5% $Warren"
+    },
+    {
+      "ts": "02 Dec 2026, 15:29 GMT",
+      "hhmm": "15:29",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "15:29 RISK: SELL stop −5% $BRUH",
+      "message": "15:29 RISK: SELL stop −5% $BRUH",
+      "symbol": null,
+      "action": "SELL stop −5% $BRUH"
+    },
     {
       "ts": "02 Dec 2026, 15:28 GMT",
       "hhmm": "15:28",
@@ -2431,36 +2461,6 @@
       "message": "14:45 EXECUTOR: BUY 10% $Warren @ 0.0219187 — 5m +3.2% vol $6,347 buys 78/sells 61",
       "symbol": null,
       "action": "BUY 10% $Warren @ 0.0219187 — 5m +3.2% vol $6,347 buys 78/sells 61"
-    },
-    {
-      "ts": "02 Dec 2026, 14:44 GMT",
-      "hhmm": "14:44",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:44 EXECUTOR: SELL take profit +8% $PJ.2.1",
-      "message": "14:44 EXECUTOR: SELL take profit +8% $PJ.2.1",
-      "symbol": null,
-      "action": "SELL take profit +8% $PJ.2.1"
-    },
-    {
-      "ts": "02 Dec 2026, 14:42 GMT",
-      "hhmm": "14:42",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "14:42 LOGGER: run complete — 29 polls, 3 open, equity $0.00",
-      "message": "14:42 LOGGER: run complete — 29 polls, 3 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 3 open, equity $0.00"
-    },
-    {
-      "ts": "02 Dec 2026, 14:42 GMT",
-      "hhmm": "14:42",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:42 EXECUTOR: BUY 10% $JOB @ 0.00398023 — 5m +3.2% vol $5,249 buys 22/sells 9",
-      "message": "14:42 EXECUTOR: BUY 10% $JOB @ 0.00398023 — 5m +3.2% vol $5,249 buys 22/sells 9",
-      "symbol": null,
-      "action": "BUY 10% $JOB @ 0.00398023 — 5m +3.2% vol $5,249 buys 22/sells 9"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 38 tokens · GeckoTerminal 40 pools",
-      "badge": "73 pairs",
+      "activity": "DexScreener 38 tokens · GeckoTerminal unreachable",
+      "badge": "38 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "73 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "38 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,44 +2575,22 @@
   ],
   "positions": [
     {
-      "symbol": "BRUH",
-      "name": "BRUH",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0108942,
-      "current_price": 0.01056,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.030676873932918403,
-      "hard_stop": 0.01034949,
-      "trail_activate": 0.011329968,
-      "opened_at": "02 Dec 2026, 15:23 GMT",
-      "reason": "BUY 10% $BRUH @ 0.0108942 — 5m +1.2% vol $25,833 buys 191/sells 150",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol"
-    },
-    {
       "symbol": "Warren",
       "name": "Warren",
       "asset_class": "crypto",
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.02358382405688328,
-      "current_price": 0.02378908422285374,
+      "entry_price": 0.024567729571259876,
+      "current_price": 0.02545,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.008703430176352223,
-      "hard_stop": 0.022404632854039114,
-      "trail_activate": 0.02452717701915861,
-      "opened_at": "02 Dec 2026, 15:25 GMT",
-      "reason": "BUY 10% $Warren @ 0.0235838 — 5m +4.1% vol $6,147 buys 65/sells 46",
+      "unrealized_pct": 0.035911760839806295,
+      "hard_stop": 0.02333934309269688,
+      "trail_activate": 0.025550438754110272,
+      "opened_at": "02 Dec 2026, 15:30 GMT",
+      "reason": "BUY 10% $Warren @ 0.0245677 — 5m +2.8% vol $8,159 buys 76/sells 50",
       "score": null,
       "tag": "",
       "venue": "",
@@ -2620,6 +2598,66 @@
     }
   ],
   "fills": [
+    {
+      "id": "f34749",
+      "time": "02 Dec 2026, 15:30 GMT",
+      "ts": "2026-12-02T15:30:03.038878+00:00",
+      "side": "buy",
+      "symbol": "Warren",
+      "name": "Warren",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.024567729571259876,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f34748",
+      "time": "02 Dec 2026, 15:30 GMT",
+      "ts": "2026-12-02T15:30:03.038515+00:00",
+      "side": "sell",
+      "symbol": "Warren",
+      "name": "Warren",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.024323274550650326,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f34747",
+      "time": "02 Dec 2026, 15:29 GMT",
+      "ts": "2026-12-02T15:29:47.066391+00:00",
+      "side": "sell",
+      "symbol": "BRUH",
+      "name": "BRUH",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.01027835,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f34746",
       "time": "02 Dec 2026, 15:25 GMT",
@@ -697542,11 +697580,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 17372,
-    "win_rate": 0.8022104536034999,
+    "closed_trades": 17374,
+    "win_rate": 0.8022332220559457,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 34746
+    "fills": 34749
   },
   "ok": true,
   "totals_cumulative": {
@@ -697686,18 +697724,11 @@
   },
   "ticker": [
     {
-      "symbol": "BRUH",
-      "name": "BRUH",
-      "price": 0.01056,
-      "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
       "symbol": "Warren",
       "name": "Warren",
-      "price": 0.02378908422285374,
+      "price": 0.02545,
       "change_pct": null,
-      "source": "geckoterminal"
+      "source": "dexscreener"
     }
   ],
   "desk": "axiom",
@@ -697747,8 +697778,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 63.11,
-      "return_pct": -0.36892335000000004,
+      "equity": 63.12,
+      "return_pct": -0.36878770000000005,
       "closed_trades": 945,
       "win_rate": 0.362962962962963,
       "realized_pnl": -36.84
@@ -697767,8 +697798,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 17372,
-      "win_rate": 0.8022104536034999,
+      "closed_trades": 17374,
+      "win_rate": 0.8022332220559457,
       "realized_pnl": -100.0
     }
   ],
@@ -697782,64 +697813,34 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "USELESS",
-      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-      "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol",
-      "reason": "buy/sell 8/31 under 1.05",
+      "symbol": "BRUH",
+      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
+      "reason": "5m -4.1% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 1.192,
-      "vol_m5": 28121.0,
-      "score": 0.92
-    },
-    {
-      "symbol": "BRK.Bx",
-      "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
-      "link": "https://axiom.trade/meme/Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x?chain=sol",
-      "reason": "5m -0.1% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -0.069,
-      "vol_m5": 8272.0,
-      "score": -0.29
-    },
-    {
-      "symbol": "STONK",
-      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol",
-      "reason": "5m -0.4% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -0.403,
-      "vol_m5": 6846.0,
-      "score": -0.44
-    },
-    {
-      "symbol": "Jellykit",
-      "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
-      "link": "https://axiom.trade/meme/As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump?chain=sol",
-      "reason": "5m -2.8% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -2.764,
-      "vol_m5": 13094.0,
-      "score": -2.6
+      "chg_m5": -4.1,
+      "vol_m5": 13410.0,
+      "score": -4.81
     },
     {
       "symbol": "CatBoy",
       "mint": "7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump",
       "link": "https://axiom.trade/meme/7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump?chain=sol",
-      "reason": "5m volume $3,551 under $5k · buy/sell 381/390 under 1.05",
+      "reason": "5m volume $3,910 under $5k · buy/sell 520/519 under 1.05",
       "gates": 2,
-      "chg_m5": 3.707,
-      "vol_m5": 3551.0,
-      "score": 4.84
+      "chg_m5": 5.17,
+      "vol_m5": 3910.0,
+      "score": 7.44
     },
     {
-      "symbol": "CLAUDIA",
-      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
-      "reason": "buy/sell 48/80 under 1.05 · 5m +0.8% outside +1% to +40%",
+      "symbol": "NAUGHTY",
+      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
+      "reason": "5m volume $35 under $5k · 5m -2.0% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.771,
-      "vol_m5": 21850.0,
-      "score": 1.05
+      "chg_m5": -2.01,
+      "vol_m5": 35.0,
+      "score": -0.54
     }
   ],
   "helius_status": "",
@@ -697847,7 +697848,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-02T15:29:31.082199+00:00",
-  "checked_at_london": "02 Dec 2026, 15:29 GMT",
+  "checked_at": "2026-12-02T15:30:11.043667+00:00",
+  "checked_at_london": "02 Dec 2026, 15:30 GMT",
   "who_we_copy": null
 }
