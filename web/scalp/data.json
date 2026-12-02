@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.796974710470338,
-  "wins": 13488,
+  "win_rate": 0.7969987002245067,
+  "wins": 13490,
   "losses": 3436,
-  "closed_trades": 16924,
+  "closed_trades": 16926,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 156163,
-  "open_count": 4,
-  "last_updated_london": "02 Dec 2026, 4:24 GMT",
-  "last_updated": "2026-12-02T04:24:22.451485+00:00",
+  "open_count": 2,
+  "last_updated_london": "02 Dec 2026, 4:25 GMT",
+  "last_updated": "2026-12-02T04:25:02.777823+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "01 Dec 2026, 22:29 GMT",
-      "value": 0.0
-    },
     {
       "label": "01 Dec 2026, 22:30 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "02 Dec 2026, 4:24 GMT",
       "value": 0.0
+    },
+    {
+      "label": "02 Dec 2026, 4:25 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "02 Dec 2026, 4:24 GMT",
+      "hhmm": "04:24",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "04:24 RISK: SELL stop −5% $POINTLESS",
+      "message": "04:24 RISK: SELL stop −5% $POINTLESS",
+      "symbol": null,
+      "action": "SELL stop −5% $POINTLESS"
+    },
+    {
+      "ts": "02 Dec 2026, 4:24 GMT",
+      "hhmm": "04:24",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "04:24 EXECUTOR: SELL take profit +8% $R.I.P-Buffett",
+      "message": "04:24 EXECUTOR: SELL take profit +8% $R.I.P-Buffett",
+      "symbol": null,
+      "action": "SELL take profit +8% $R.I.P-Buffett"
+    },
     {
       "ts": "02 Dec 2026, 4:23 GMT",
       "hhmm": "04:23",
@@ -2441,26 +2461,6 @@
       "message": "04:08 EXECUTOR: BUY 10% $BUFFET @ 0.000436572 — 5m +39.2% vol $22,507 buys 615/sells 272",
       "symbol": null,
       "action": "BUY 10% $BUFFET @ 0.000436572 — 5m +39.2% vol $22,507 buys 615/sells 272"
-    },
-    {
-      "ts": "02 Dec 2026, 4:08 GMT",
-      "hhmm": "04:08",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "04:08 EXECUTOR: SELL take profit +8% $BUFFET",
-      "message": "04:08 EXECUTOR: SELL take profit +8% $BUFFET",
-      "symbol": null,
-      "action": "SELL take profit +8% $BUFFET"
-    },
-    {
-      "ts": "02 Dec 2026, 4:08 GMT",
-      "hhmm": "04:08",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "04:08 EXECUTOR: BUY 10% $R.I.P-Buffett @ 0.00027949 — 5m +17.0% vol $5,013 buys 630/sells 569",
-      "message": "04:08 EXECUTOR: BUY 10% $R.I.P-Buffett @ 0.00027949 — 5m +17.0% vol $5,013 buys 630/sells 569",
-      "symbol": null,
-      "action": "BUY 10% $R.I.P-Buffett @ 0.00027949 — 5m +17.0% vol $5,013 buys 630/sells 569"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "41 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "59 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "41 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "59 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "4 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "4/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,28 +2575,6 @@
   ],
   "positions": [
     {
-      "symbol": "R.I.P-Buffett",
-      "name": "R.I.P-Buffett",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0003709455,
-      "current_price": 0.0003973,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.07104682493789527,
-      "hard_stop": 0.00035239822499999994,
-      "trail_activate": 0.00038578331999999997,
-      "opened_at": "02 Dec 2026, 4:20 GMT",
-      "reason": "BUY 10% $R.I.P-Buffett @ 0.000370945 — 5m +9.9% vol $5,067 buys 580/sells 524",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump?chain=sol"
-    },
-    {
       "symbol": "CLAUDIA",
       "name": "CLAUDIA",
       "asset_class": "crypto",
@@ -2604,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.017402499859174355,
-      "current_price": 0.01677,
+      "current_price": 0.016908563579550052,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.03634534488106378,
+      "unrealized_pct": -0.02838306471032126,
       "hard_stop": 0.016532374866215636,
       "trail_activate": 0.01809859985354133,
       "opened_at": "02 Dec 2026, 4:22 GMT",
@@ -2626,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.09042817567480467,
-      "current_price": 0.09042,
+      "current_price": 0.0899033533284337,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -9.041070157234099e-05,
+      "unrealized_pct": -0.005803748029356681,
       "hard_stop": 0.08590676689106443,
       "trail_activate": 0.09404530270179685,
       "opened_at": "02 Dec 2026, 4:23 GMT",
@@ -2639,31 +2617,49 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4?chain=sol"
-    },
-    {
-      "symbol": "POINTLESS",
-      "name": "POINTLESS",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.000273159,
-      "current_price": 0.0002718,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943,
-      "hard_stop": 0.00025950104999999994,
-      "trail_activate": 0.00028408535999999997,
-      "opened_at": "02 Dec 2026, 4:23 GMT",
-      "reason": "BUY 10% $POINTLESS @ 0.000273159 — 5m +15.9% vol $9,241 buys 1270/sells 213",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f33854",
+      "time": "02 Dec 2026, 4:24 GMT",
+      "ts": "2026-12-02T04:24:30.891806+00:00",
+      "side": "sell",
+      "symbol": "POINTLESS",
+      "name": "POINTLESS",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00024477,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f33853",
+      "time": "02 Dec 2026, 4:24 GMT",
+      "ts": "2026-12-02T04:24:30.891715+00:00",
+      "side": "sell",
+      "symbol": "R.I.P-Buffett",
+      "name": "R.I.P-Buffett",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0004058605,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f33852",
       "time": "02 Dec 2026, 4:23 GMT",
@@ -679706,11 +679702,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 16924,
-    "win_rate": 0.796974710470338,
+    "closed_trades": 16926,
+    "win_rate": 0.7969987002245067,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 33852
+    "fills": 33854
   },
   "ok": true,
   "totals_cumulative": {
@@ -679719,16 +679715,6 @@
     "traded": 16924
   },
   "events": [
-    {
-      "hhmm": "03:58",
-      "ts": "2026-12-02T03:58:20.720290+00:00",
-      "london": "02 Dec 2026, 3:58 GMT",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $Warren",
-      "symbol": "",
-      "reason": "SELL take profit +8% $Warren",
-      "line": "03:58 EXECUTOR: SELL take profit +8% $Warren"
-    },
     {
       "hhmm": "03:59",
       "ts": "2026-12-02T03:59:24.725940+00:00",
@@ -679838,6 +679824,16 @@
       "symbol": "",
       "reason": "SELL take profit +8% $R.I.P-Buffett",
       "line": "04:20 EXECUTOR: SELL take profit +8% $R.I.P-Buffett"
+    },
+    {
+      "hhmm": "04:24",
+      "ts": "2026-12-02T04:24:30.891771+00:00",
+      "london": "02 Dec 2026, 4:24 GMT",
+      "agent": "EXECUTOR",
+      "action": "SELL take profit +8% $R.I.P-Buffett",
+      "symbol": "",
+      "reason": "SELL take profit +8% $R.I.P-Buffett",
+      "line": "04:24 EXECUTOR: SELL take profit +8% $R.I.P-Buffett"
     }
   ],
   "role_colors": {
@@ -679850,32 +679846,18 @@
   },
   "ticker": [
     {
-      "symbol": "R.I.P-Buffett",
-      "name": "R.I.P-Buffett",
-      "price": 0.0003973,
-      "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
       "symbol": "CLAUDIA",
       "name": "CLAUDIA",
-      "price": 0.01677,
+      "price": 0.016908563579550052,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     },
     {
       "symbol": "Warren",
       "name": "Warren",
-      "price": 0.09042,
+      "price": 0.0899033533284337,
       "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
-      "symbol": "POINTLESS",
-      "name": "POINTLESS",
-      "price": 0.0002718,
-      "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -679898,8 +679880,8 @@
     {
       "id": "main",
       "name": "Halal book",
-      "equity": 92.38,
-      "return_pct": -0.07624052000000006,
+      "equity": 92.42,
+      "return_pct": -0.07584900000000004,
       "closed_trades": 46,
       "win_rate": 0.41304347826086957,
       "realized_pnl": -6.49
@@ -679916,8 +679898,8 @@
     {
       "id": "meme",
       "name": "Crypto + Meme",
-      "equity": 84.32,
-      "return_pct": -0.15676023,
+      "equity": 84.43,
+      "return_pct": -0.15569085000000002,
       "closed_trades": 183,
       "win_rate": 0.47540983606557374,
       "realized_pnl": -14.77
@@ -679925,8 +679907,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 62.96,
-      "return_pct": -0.37038902,
+      "equity": 63.01,
+      "return_pct": -0.36991922000000005,
       "closed_trades": 928,
       "win_rate": 0.35344827586206895,
       "realized_pnl": -37.23
@@ -679945,8 +679927,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 16924,
-      "win_rate": 0.796974710470338,
+      "closed_trades": 16926,
+      "win_rate": 0.7969987002245067,
       "realized_pnl": -100.0
     }
   ],
@@ -679960,64 +679942,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $226 under $5k · 5m +0.3% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.35,
-      "vol_m5": 226.0,
-      "score": 0.71
-    },
-    {
-      "symbol": "NAUGHTY",
-      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
-      "reason": "5m volume $45 under $5k · 5m +0.5% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.49,
-      "vol_m5": 45.0,
-      "score": 0.26
-    },
-    {
-      "symbol": "PumpMas",
-      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "link": "https://axiom.trade/meme/EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump?chain=sol",
-      "reason": "5m volume $1 under $5k · 5m +0.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.16,
-      "vol_m5": 1.0,
-      "score": 0.12
-    },
-    {
-      "symbol": "Chadmas",
-      "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-      "link": "https://axiom.trade/meme/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump?chain=sol",
-      "reason": "5m volume $12 under $5k · 5m -2.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -2.17,
-      "vol_m5": 12.0,
-      "score": -0.82
+      "symbol": "R.I.P-Buffett",
+      "mint": "9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump",
+      "link": "https://axiom.trade/meme/9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump?chain=sol",
+      "reason": "5m volume $4,874 under $5k",
+      "gates": 1,
+      "chg_m5": 10.94,
+      "vol_m5": 4874.0,
+      "score": 11.44
     },
     {
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $136 under $5k · 5m -2.5% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -2.49,
-      "vol_m5": 136.0,
-      "score": -2.4
+      "reason": "5m volume $135 under $5k",
+      "gates": 1,
+      "chg_m5": 1.83,
+      "vol_m5": 135.0,
+      "score": 1.75
     },
     {
-      "symbol": "BUFFET",
-      "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-      "link": "https://axiom.trade/meme/8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump?chain=sol",
-      "reason": "5m volume $1,432 under $5k · 5m -5.7% outside +1% to +40%",
+      "symbol": "ZEC",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "link": "https://axiom.trade/meme/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol",
+      "reason": "5m +0.6% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": 0.556,
+      "vol_m5": 6672.0,
+      "score": 0.54
+    },
+    {
+      "symbol": "POINTLESS",
+      "mint": "BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump",
+      "link": "https://axiom.trade/meme/BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump?chain=sol",
+      "reason": "5m -5.1% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -5.06,
+      "vol_m5": 11581.0,
+      "score": -3.79
+    },
+    {
+      "symbol": "CATE",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "link": "https://axiom.trade/meme/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump?chain=sol",
+      "reason": "5m volume $2,401 under $5k · 5m +0.8% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -5.73,
-      "vol_m5": 1432.0,
-      "score": -4.3
+      "chg_m5": 0.767,
+      "vol_m5": 2401.0,
+      "score": 3.8
+    },
+    {
+      "symbol": "NAUGHTY",
+      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
+      "reason": "5m volume $64 under $5k · buy/sell 75/72 under 1.05",
+      "gates": 2,
+      "chg_m5": 2.71,
+      "vol_m5": 64.0,
+      "score": 2.01
     }
   ],
   "helius_status": "",
@@ -680025,7 +680007,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-02T04:24:22.451485+00:00",
-  "checked_at_london": "02 Dec 2026, 4:24 GMT",
+  "checked_at": "2026-12-02T04:25:02.777823+00:00",
+  "checked_at_london": "02 Dec 2026, 4:25 GMT",
   "who_we_copy": null
 }
