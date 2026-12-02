@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.797536974839432,
-  "wins": 13535,
+  "win_rate": 0.7975489040773038,
+  "wins": 13536,
   "losses": 3436,
-  "closed_trades": 16971,
+  "closed_trades": 16972,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 156424,
-  "open_count": 1,
-  "last_updated_london": "02 Dec 2026, 5:08 GMT",
-  "last_updated": "2026-12-02T05:08:50.264267+00:00",
+  "open_count": 0,
+  "last_updated_london": "02 Dec 2026, 5:09 GMT",
+  "last_updated": "2026-12-02T05:09:29.644893+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "01 Dec 2026, 23:14 GMT",
-      "value": 0.0
-    },
     {
       "label": "01 Dec 2026, 23:15 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "02 Dec 2026, 5:08 GMT",
       "value": 0.0
+    },
+    {
+      "label": "02 Dec 2026, 5:09 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "02 Dec 2026, 5:08 GMT",
+      "hhmm": "05:08",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "05:08 RISK: SELL stop −5% $Warren",
+      "message": "05:08 RISK: SELL stop −5% $Warren",
+      "symbol": null,
+      "action": "SELL stop −5% $Warren"
+    },
     {
       "ts": "02 Dec 2026, 5:05 GMT",
       "hhmm": "05:05",
@@ -2451,16 +2461,6 @@
       "message": "04:53 EXECUTOR: SELL trail 2.5% $Warren",
       "symbol": null,
       "action": "SELL trail 2.5% $Warren"
-    },
-    {
-      "ts": "02 Dec 2026, 4:52 GMT",
-      "hhmm": "04:52",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "04:52 RISK: SELL time stop 20m $BRK.Bx",
-      "message": "04:52 RISK: SELL time stop 20m $BRK.Bx",
-      "symbol": null,
-      "action": "SELL time stop 20m $BRK.Bx"
     }
   ],
   "agents": [
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,31 +2573,28 @@
       "open_positions": 0
     }
   ],
-  "positions": [
+  "positions": [],
+  "fills": [
     {
+      "id": "f33944",
+      "time": "02 Dec 2026, 5:08 GMT",
+      "ts": "2026-12-02T05:08:57.658686+00:00",
+      "side": "sell",
       "symbol": "Warren",
       "name": "Warren",
       "asset_class": "crypto",
-      "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.10509466393189812,
-      "current_price": 0.10835474646186853,
-      "change_pct": null,
-      "price_source": "geckoterminal",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.031020438222086666,
-      "hard_stop": 0.09983993073530321,
-      "trail_activate": 0.10929845048917405,
-      "opened_at": "02 Dec 2026, 5:02 GMT",
-      "reason": "BUY 10% $Warren @ 0.105095 — 5m +1.5% vol $13,850 buys 78/sells 46",
-      "score": null,
+      "price": 0.09672395,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
       "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4?chain=sol"
-    }
-  ],
-  "fills": [
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f33943",
       "time": "02 Dec 2026, 5:05 GMT",
@@ -681460,11 +681457,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 16971,
-    "win_rate": 0.797536974839432,
+    "closed_trades": 16972,
+    "win_rate": 0.7975489040773038,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0.0,
-    "fills": 33943
+    "unrealized_pnl": 0,
+    "fills": 33944
   },
   "ok": true,
   "totals_cumulative": {
@@ -681602,15 +681599,7 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [
-    {
-      "symbol": "Warren",
-      "name": "Warren",
-      "price": 0.10835474646186853,
-      "change_pct": null,
-      "source": "geckoterminal"
-    }
-  ],
+  "ticker": [],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -681678,8 +681667,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 16971,
-      "win_rate": 0.797536974839432,
+      "closed_trades": 16972,
+      "win_rate": 0.7975489040773038,
       "realized_pnl": -100.0
     }
   ],
@@ -681723,24 +681712,24 @@
       "score": 13.57
     },
     {
-      "symbol": "Chadmas",
-      "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-      "link": "https://axiom.trade/meme/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump?chain=sol",
-      "reason": "5m volume $21 under $5k",
-      "gates": 1,
-      "chg_m5": 2.13,
-      "vol_m5": 21.0,
-      "score": 3.98
-    },
-    {
       "symbol": "HOGE",
       "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
       "link": "https://axiom.trade/meme/FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump?chain=sol",
-      "reason": "5m volume $18 under $5k",
+      "reason": "5m volume $19 under $5k",
       "gates": 1,
-      "chg_m5": 1.38,
-      "vol_m5": 18.0,
-      "score": 1.03
+      "chg_m5": 2.42,
+      "vol_m5": 19.0,
+      "score": 1.81
+    },
+    {
+      "symbol": "Warren",
+      "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "link": "https://axiom.trade/meme/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4?chain=sol",
+      "reason": "buy/sell 47/52 under 1.05",
+      "gates": 1,
+      "chg_m5": 1.68,
+      "vol_m5": 5980.0,
+      "score": 0.38
     },
     {
       "symbol": "POINTLESS",
@@ -681758,7 +681747,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-02T05:08:50.264267+00:00",
-  "checked_at_london": "02 Dec 2026, 5:08 GMT",
+  "checked_at": "2026-12-02T05:09:29.644893+00:00",
+  "checked_at_london": "02 Dec 2026, 5:09 GMT",
   "who_we_copy": null
 }
