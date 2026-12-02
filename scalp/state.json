@@ -104,7 +104,7 @@
       "cost_basis": 0.0,
       "opened_at": "2026-12-02T16:59:24.318370+00:00",
       "opened_at_london": "02 Dec 2026, 16:59 GMT",
-      "high_water": 0.0005006351812348126,
+      "high_water": 0.0005039,
       "trail_armed": false,
       "last_price": 0.0005006351812348126,
       "last_source": "geckoterminal",
@@ -115,34 +115,6 @@
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
       "unrealized_pct": 0.01949844386118338
-    },
-    {
-      "symbol": "BUFFETT",
-      "name": "BUFFETT",
-      "mint": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
-      "pair": "8A2RqkaHYbubx9Gwqb6tnuzKjFzyrE4EhrtWJZPDpmdD",
-      "link": "https://axiom.trade/meme/AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/8a2rqkahybubx9gwqb6tnuzkjfzyre4ehrtwjzpdpmdd",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.00046229999999999996,
-      "raw_price": 0.00046,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-02T17:01:54.629642+00:00",
-      "opened_at_london": "02 Dec 2026, 17:01 GMT",
-      "high_water": 0.00046229999999999996,
-      "trail_armed": false,
-      "last_price": 0.0004473,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $BUFFETT @ 0.0004623 \u2014 5m +4.2% vol $57,624 buys 1585/sells 758",
-      "hard_stop": 0.0004391849999999999,
-      "take_profit": 0.000499284,
-      "trail_activate": 0.00048079199999999996,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.03244646333549639
     }
   ],
   "closed_trades": [
@@ -261745,15 +261717,24 @@
       "closed_at": "2026-12-02T17:02:26.557636+00:00",
       "closed_at_london": "02 Dec 2026, 17:02 GMT",
       "opened_at": "2026-12-02T16:58:47.441957+00:00"
+    },
+    {
+      "symbol": "BUFFETT",
+      "name": "BUFFETT",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.00046229999999999996,
+      "exit_price": 0.00041202949999999996,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $BUFFETT",
+      "closed_at": "2026-12-02T17:03:54.522969+00:00",
+      "closed_at_london": "02 Dec 2026, 17:03 GMT",
+      "opened_at": "2026-12-02T17:01:54.629642+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-02T10:57:07.347371+00:00",
-      "label": "02 Dec 2026, 10:57 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-02T10:58:13.453885+00:00",
       "label": "02 Dec 2026, 10:58 GMT",
@@ -264753,21 +264734,15 @@
       "label": "02 Dec 2026, 17:03 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-02T17:03:54.523386+00:00",
+      "label": "02 Dec 2026, 17:03 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-02T11:26:41.433256+00:00",
-      "london": "02 Dec 2026, 11:26 GMT",
-      "hhmm": "11:26",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $BIBBLOOP",
-      "symbol": null,
-      "reason": "SELL take profit +8% $BIBBLOOP",
-      "line": "11:26 EXECUTOR: SELL take profit +8% $BIBBLOOP",
-      "tag": "EXECUTOR",
-      "message": "11:26 EXECUTOR: SELL take profit +8% $BIBBLOOP"
-    },
     {
       "ts": "2026-12-02T11:26:41.433628+00:00",
       "london": "02 Dec 2026, 11:26 GMT",
@@ -269555,6 +269530,18 @@
       "line": "17:02 RISK: SELL stop \u22125% $BLACKOUT",
       "tag": "RISK",
       "message": "17:02 RISK: SELL stop \u22125% $BLACKOUT"
+    },
+    {
+      "ts": "2026-12-02T17:03:54.523017+00:00",
+      "london": "02 Dec 2026, 17:03 GMT",
+      "hhmm": "17:03",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $BUFFETT",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $BUFFETT",
+      "line": "17:03 RISK: SELL stop \u22125% $BUFFETT",
+      "tag": "RISK",
+      "message": "17:03 RISK: SELL stop \u22125% $BUFFETT"
     }
   ],
   "agents": {
@@ -269627,8 +269614,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "5 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "5/6",
+      "activity": "4 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "4/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -269656,7 +269643,7 @@
     }
   },
   "ticks": 160538,
-  "last_updated": "2026-12-02T17:03:14.517787+00:00",
+  "last_updated": "2026-12-02T17:03:54.523315+00:00",
   "last_updated_london": "02 Dec 2026, 17:03 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -758073,33 +758060,47 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f34885"
+    },
+    {
+      "ts": "2026-12-02T17:03:54.522969+00:00",
+      "london": "02 Dec 2026, 17:03 GMT",
+      "side": "sell",
+      "symbol": "BUFFETT",
+      "name": "BUFFETT",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00041202949999999996,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f34886"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-02T17:03:14.517787+00:00",
+  "checked_at": "2026-12-02T17:03:54.523315+00:00",
   "checked_at_london": "02 Dec 2026, 17:03 GMT",
   "near_misses": [
     {
       "symbol": "ishoespeed",
       "mint": "BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad",
       "link": "https://axiom.trade/meme/BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad?chain=sol",
-      "reason": "5m +107.0% outside +1% to +40%",
+      "reason": "5m +93.7% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 107.0,
-      "vol_m5": 73560.0,
-      "score": 401.34
+      "chg_m5": 93.72,
+      "vol_m5": 84955.0,
+      "score": 343.9
     },
     {
-      "symbol": "FUNNY",
-      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $42 under $5k",
+      "symbol": "BUFFETT",
+      "mint": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
+      "link": "https://axiom.trade/meme/AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump?chain=sol",
+      "reason": "5m +0.6% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 2.06,
-      "vol_m5": 42.0,
-      "score": 1.65
+      "chg_m5": 0.55,
+      "vol_m5": 53682.0,
+      "score": 1.26
     },
     {
       "symbol": "INFINITE",
@@ -758122,24 +758123,24 @@
       "score": -1.16
     },
     {
-      "symbol": "$XMAS",
-      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
-      "link": "https://axiom.trade/meme/7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump?chain=sol",
-      "reason": "liquidity $22,595 under $25k \u00b7 5m volume $106 under $5k",
-      "gates": 2,
-      "chg_m5": 3.64,
-      "vol_m5": 106.0,
-      "score": 19.46
+      "symbol": "BLACKOUT",
+      "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+      "link": "https://axiom.trade/meme/8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump?chain=sol",
+      "reason": "5m -7.7% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -7.74,
+      "vol_m5": 6267.0,
+      "score": -2.53
     },
     {
       "symbol": "BRUH",
       "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
       "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $885 under $5k \u00b7 5m +0.8% outside +1% to +40%",
+      "reason": "5m volume $897 under $5k \u00b7 5m +0.2% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.77,
-      "vol_m5": 885.0,
-      "score": 0.4
+      "chg_m5": 0.23,
+      "vol_m5": 897.0,
+      "score": 0.1
     }
   ]
 }
