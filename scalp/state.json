@@ -5,34 +5,6 @@
   "equity": 0.0,
   "positions": [
     {
-      "symbol": "BLACKOUT",
-      "name": "BLACKOUT",
-      "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
-      "pair": "34joAtqzBMyA5vN4jAcUxGvL26GJMcn2UoDNsxZDz3VF",
-      "link": "https://axiom.trade/meme/8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/34joatqzbmya5vn4jacuxgvl26gjmcn2uodnsxzdz3vf",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0002652195,
-      "raw_price": 0.0002639,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-02T18:45:26.601586+00:00",
-      "opened_at_london": "02 Dec 2026, 18:45 GMT",
-      "high_water": 0.0002719,
-      "trail_armed": false,
-      "last_price": 0.0002587,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $BLACKOUT @ 0.000265219 \u2014 5m +9.4% vol $8,062 buys 31/sells 27",
-      "hard_stop": 0.00025195852499999995,
-      "take_profit": 0.00028643706,
-      "trail_activate": 0.00027582828,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.02458152586819584
-    },
-    {
       "symbol": "BRK.Bx",
       "name": "BRK.Bx",
       "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
@@ -264211,15 +264183,24 @@
       "closed_at": "2026-12-02T19:04:08.093647+00:00",
       "closed_at_london": "02 Dec 2026, 19:04 GMT",
       "opened_at": "2026-12-02T18:44:06.475068+00:00"
+    },
+    {
+      "symbol": "BLACKOUT",
+      "name": "BLACKOUT",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0002652195,
+      "exit_price": 0.00026287900000000004,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL time stop 20m $BLACKOUT",
+      "closed_at": "2026-12-02T19:05:28.109726+00:00",
+      "closed_at_london": "02 Dec 2026, 19:05 GMT",
+      "opened_at": "2026-12-02T18:45:26.601586+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-02T12:57:08.724190+00:00",
-      "label": "02 Dec 2026, 12:57 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-02T12:58:18.498478+00:00",
       "label": "02 Dec 2026, 12:58 GMT",
@@ -267219,21 +267200,15 @@
       "label": "02 Dec 2026, 19:05 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-02T19:05:44.117857+00:00",
+      "label": "02 Dec 2026, 19:05 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-02T16:46:53.971999+00:00",
-      "london": "02 Dec 2026, 16:46 GMT",
-      "hhmm": "16:46",
-      "agent": "EXECUTOR",
-      "action": "BUY 10% $BUFFETT @ 0.000377176 \u2014 5m +8.9% vol $48,927 buys 1445/sells 1008",
-      "symbol": null,
-      "reason": "BUY 10% $BUFFETT @ 0.000377176 \u2014 5m +8.9% vol $48,927 buys 1445/sells 1008",
-      "line": "16:46 EXECUTOR: BUY 10% $BUFFETT @ 0.000377176 \u2014 5m +8.9% vol $48,927 buys 1445/sells 1008",
-      "tag": "EXECUTOR",
-      "message": "16:46 EXECUTOR: BUY 10% $BUFFETT @ 0.000377176 \u2014 5m +8.9% vol $48,927 buys 1445/sells 1008"
-    },
     {
       "ts": "2026-12-02T16:47:06.564735+00:00",
       "london": "02 Dec 2026, 16:47 GMT",
@@ -272021,6 +271996,18 @@
       "line": "19:04 RISK: SELL time stop 20m $STONK",
       "tag": "RISK",
       "message": "19:04 RISK: SELL time stop 20m $STONK"
+    },
+    {
+      "ts": "2026-12-02T19:05:28.109785+00:00",
+      "london": "02 Dec 2026, 19:05 GMT",
+      "hhmm": "19:05",
+      "agent": "RISK",
+      "action": "SELL time stop 20m $BLACKOUT",
+      "symbol": null,
+      "reason": "SELL time stop 20m $BLACKOUT",
+      "line": "19:05 RISK: SELL time stop 20m $BLACKOUT",
+      "tag": "RISK",
+      "message": "19:05 RISK: SELL time stop 20m $BLACKOUT"
     }
   ],
   "agents": {
@@ -272093,8 +272080,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -272122,7 +272109,7 @@
     }
   },
   "ticks": 161234,
-  "last_updated": "2026-12-02T19:05:04.109916+00:00",
+  "last_updated": "2026-12-02T19:05:44.117727+00:00",
   "last_updated_london": "02 Dec 2026, 19:05 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -765257,12 +765244,26 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f35222"
+    },
+    {
+      "ts": "2026-12-02T19:05:28.109726+00:00",
+      "london": "02 Dec 2026, 19:05 GMT",
+      "side": "sell",
+      "symbol": "BLACKOUT",
+      "name": "BLACKOUT",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00026287900000000004,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f35223"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-02T19:05:04.109916+00:00",
+  "checked_at": "2026-12-02T19:05:44.117727+00:00",
   "checked_at_london": "02 Dec 2026, 19:05 GMT",
   "near_misses": [
     {
@@ -765296,24 +765297,24 @@
       "score": -41.76
     },
     {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m -7.9% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -7.9,
-      "vol_m5": 10012.0,
-      "score": -47.4
+      "symbol": "GORK",
+      "mint": "7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump",
+      "link": "https://axiom.trade/meme/7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump?chain=sol",
+      "reason": "liquidity $8,722 under $25k \u00b7 market cap $19,027 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 26.39,
+      "vol_m5": 5481.0,
+      "score": 20.05
     },
     {
       "symbol": "Mmmmm",
       "mint": "D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump",
       "link": "https://axiom.trade/meme/D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump?chain=sol",
-      "reason": "liquidity $19,171 under $25k \u00b7 market cap $77,655 outside $100k\u2013$100M",
+      "reason": "liquidity $18,324 under $25k \u00b7 market cap $71,218 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 25.22,
-      "vol_m5": 6145.0,
-      "score": 14.51
+      "chg_m5": 8.22,
+      "vol_m5": 5560.0,
+      "score": 4.12
     },
     {
       "symbol": "CATE",
