@@ -280625,12 +280625,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-03T17:11:34.359962+00:00",
-      "label": "03 Dec 2026, 17:11 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-03T17:12:14.371585+00:00",
       "label": "03 Dec 2026, 17:12 GMT",
       "equity": 0.0,
@@ -283629,21 +283623,15 @@
       "label": "03 Dec 2026, 23:09 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-03T23:09:45.074961+00:00",
+      "label": "03 Dec 2026, 23:09 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-03T19:24:20.922145+00:00",
-      "london": "03 Dec 2026, 19:24 GMT",
-      "hhmm": "19:24",
-      "agent": "EXECUTOR",
-      "action": "BUY 10% $QI @ 0.00204138 \u2014 5m +4.2% vol $12,294 buys 257/sells 142",
-      "symbol": null,
-      "reason": "BUY 10% $QI @ 0.00204138 \u2014 5m +4.2% vol $12,294 buys 257/sells 142",
-      "line": "19:24 EXECUTOR: BUY 10% $QI @ 0.00204138 \u2014 5m +4.2% vol $12,294 buys 257/sells 142",
-      "tag": "EXECUTOR",
-      "message": "19:24 EXECUTOR: BUY 10% $QI @ 0.00204138 \u2014 5m +4.2% vol $12,294 buys 257/sells 142"
-    },
     {
       "ts": "2026-12-03T19:24:37.370998+00:00",
       "london": "03 Dec 2026, 19:24 GMT",
@@ -288431,6 +288419,18 @@
       "line": "23:08 EXECUTOR: BUY 10% $QTC @ 38.7199 \u2014 5m +1.9% vol $9,602 buys 10/sells 6",
       "tag": "EXECUTOR",
       "message": "23:08 EXECUTOR: BUY 10% $QTC @ 38.7199 \u2014 5m +1.9% vol $9,602 buys 10/sells 6"
+    },
+    {
+      "ts": "2026-12-03T23:09:45.074858+00:00",
+      "london": "03 Dec 2026, 23:09 GMT",
+      "hhmm": "23:09",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 2 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 2 open, equity $0.00",
+      "line": "23:09 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "23:09 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
     }
   ],
   "agents": {
@@ -288531,8 +288531,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 170882,
-  "last_updated": "2026-12-03T23:09:21.168720+00:00",
+  "ticks": 170911,
+  "last_updated": "2026-12-03T23:09:45.071717+00:00",
   "last_updated_london": "03 Dec 2026, 23:09 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -288551,12 +288551,12 @@
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 18705
+    "traded": 18706
   },
   "totals_cumulative": {
-    "scanned": 170882,
+    "scanned": 170911,
     "killed": 0,
-    "traded": 18705
+    "traded": 18706
   },
   "paper_money": true,
   "fills": [
@@ -812304,7 +812304,7 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-03T23:09:21.168720+00:00",
+  "checked_at": "2026-12-03T23:09:45.071717+00:00",
   "checked_at_london": "03 Dec 2026, 23:09 GMT",
   "near_misses": [
     {
@@ -812318,24 +812318,44 @@
       "score": 15.8
     },
     {
+      "symbol": "SQI",
+      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "link": "https://axiom.trade/meme/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump?chain=sol",
+      "reason": "5m volume $655 under $5k",
+      "gates": 1,
+      "chg_m5": 9.35,
+      "vol_m5": 655.0,
+      "score": 7.91
+    },
+    {
+      "symbol": "NAUGHTY",
+      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
+      "reason": "5m volume $124 under $5k",
+      "gates": 1,
+      "chg_m5": 2.7,
+      "vol_m5": 124.0,
+      "score": 2.71
+    },
+    {
+      "symbol": "OPTIMISM",
+      "mint": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
+      "link": "https://axiom.trade/meme/7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump?chain=sol",
+      "reason": "liquidity $0 under $25k \u00b7 market cap $12,736 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 26.31,
+      "vol_m5": 5265.0,
+      "score": 99.08
+    },
+    {
       "symbol": "SI",
       "mint": "7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H",
       "link": "https://axiom.trade/meme/7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H?chain=sol",
-      "reason": "liquidity $15,871 under $25k \u00b7 market cap $39,081 outside $100k\u2013$100M",
+      "reason": "liquidity $14,771 under $25k \u00b7 market cap $34,308 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 32.66,
-      "vol_m5": 18187.0,
-      "score": 95.74
-    },
-    {
-      "symbol": "OPCAT",
-      "mint": "AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump",
-      "link": "https://axiom.trade/meme/AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump?chain=sol",
-      "reason": "liquidity $18,334 under $25k \u00b7 market cap $73,129 outside $100k\u2013$100M",
-      "gates": 2,
-      "chg_m5": 13.28,
-      "vol_m5": 9093.0,
-      "score": 8.62
+      "chg_m5": 27.41,
+      "vol_m5": 13007.0,
+      "score": 54.49
     },
     {
       "symbol": "BB84",
@@ -812346,26 +812366,6 @@
       "chg_m5": -0.21,
       "vol_m5": 8.0,
       "score": -0.16
-    },
-    {
-      "symbol": "MARS",
-      "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
-      "link": "https://axiom.trade/meme/DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump?chain=sol",
-      "reason": "5m volume $2,066 under $5k \u00b7 5m -1.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -1.24,
-      "vol_m5": 2066.0,
-      "score": -1.82
-    },
-    {
-      "symbol": "SQI",
-      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-      "link": "https://axiom.trade/meme/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump?chain=sol",
-      "reason": "5m volume $1,139 under $5k \u00b7 5m -26.8% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -26.76,
-      "vol_m5": 1139.0,
-      "score": -33.37
     }
   ]
 }
