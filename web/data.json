@@ -6,8 +6,8 @@
   "equity": 91.18,
   "equity_multiple": 0.9118,
   "profit": -8.82,
-  "goal_pct": -0.001470600500000001,
-  "progress": 0.015196066166666666,
+  "goal_pct": -0.0014692525000000007,
+  "progress": 0.015197414166666666,
   "win_rate": 0.3877551020408163,
   "wins": 19,
   "losses": 30,
@@ -19,12 +19,12 @@
     "pnl": 0.61,
     "pnl_pct": 0.08307069473024957
   },
-  "ticks": 5803,
+  "ticks": 5804,
   "open_count": 9,
-  "last_updated_london": "03 Dec 2026, 14:56 GMT",
-  "last_updated": "2026-12-03T14:56:31.347654+00:00",
+  "last_updated_london": "03 Dec 2026, 15:01 GMT",
+  "last_updated": "2026-12-03T15:01:31.699120+00:00",
   "session_status": "open",
-  "session_asof_ny": "03 Dec 2026, 09:54 EST",
+  "session_asof_ny": "03 Dec 2026, 09:59 EST",
   "session_open": true,
   "screening_method": "SPUS official holdings (SP Funds public daily CSV)",
   "stock_note": "Stock universe is the current official holdings of SPUS (SP Funds S&P 500 Sharia Industry Exclusions ETF), downloaded from the fund's public daily holdings file. Holdings date on the file: 12/03/2026. 214 equity names after dropping cash and non-tickers. SPUS applies an AAOIFI-style industry exclusion screen at the fund level; this bot does not re-screen those names and does not issue a fatwa.",
@@ -36,7 +36,7 @@
     "Binance Vision public klines for crypto hourly history (Coinbase candles if Binance is blocked)"
   ],
   "scanned": 572,
-  "killed": 439,
+  "killed": 443,
   "traded": 0,
   "why_they_died": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "reason": "score < 0.6",
-      "count": 89
+      "count": 93
     },
     {
       "reason": "impermissible sector",
@@ -66,22 +66,22 @@
   ],
   "totals": {
     "scanned": 572,
-    "killed": 439,
+    "killed": 443,
     "traded": 0,
     "filter_killed": 350,
-    "analyst_killed": 89,
+    "analyst_killed": 93,
     "passed_filter": 222,
-    "passed_analyst": 133,
+    "passed_analyst": 129,
     "exits": 0
   },
   "last_tick": {
     "scanned": 572,
-    "passed": 133,
+    "passed": 129,
     "rejected": 0,
-    "proposals": 133,
+    "proposals": 129,
     "fills": 0,
     "exits": 0,
-    "killed": 439
+    "killed": 443
   },
   "equity_curve": [
     {
@@ -23299,6 +23299,10 @@
     {
       "label": "03 Dec 2026, 14:56 GMT",
       "value": 91.18
+    },
+    {
+      "label": "03 Dec 2026, 15:01 GMT",
+      "value": 91.18
     }
   ],
   "annotations": [
@@ -23364,6 +23368,96 @@
     }
   ],
   "activity": [
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "15:01 LOGGER: tick complete - scanned 572, killed 443, traded 0; equity $91.18",
+      "message": "15:01 LOGGER: tick complete - scanned 572, killed 443, traded 0; equity $91.18",
+      "symbol": null,
+      "action": "tick complete"
+    },
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:01 EXECUTOR: skipped $CL - already held — no averaging down",
+      "message": "15:01 EXECUTOR: skipped $CL - already held — no averaging down",
+      "symbol": "CL",
+      "action": "skipped"
+    },
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:01 EXECUTOR: skipped $ROL - already held — no averaging down",
+      "message": "15:01 EXECUTOR: skipped $ROL - already held — no averaging down",
+      "symbol": "ROL",
+      "action": "skipped"
+    },
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:01 EXECUTOR: skipped $PPG - already held — no averaging down",
+      "message": "15:01 EXECUTOR: skipped $PPG - already held — no averaging down",
+      "symbol": "PPG",
+      "action": "skipped"
+    },
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:01 EXECUTOR: skipped $SHW - already held — no averaging down",
+      "message": "15:01 EXECUTOR: skipped $SHW - already held — no averaging down",
+      "symbol": "SHW",
+      "action": "skipped"
+    },
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "15:01 ANALYST: summary - scored 222 names — 93 killed with score < 0.6, 129 passed",
+      "message": "15:01 ANALYST: summary - scored 222 names — 93 killed with score < 0.6, 129 passed",
+      "symbol": null,
+      "action": "summary"
+    },
+    {
+      "ts": "03 Dec 2026, 15:01 GMT",
+      "hhmm": "15:01",
+      "tag": "FILTER",
+      "agent": "FILTER",
+      "line": "15:01 FILTER: summary - killed 350 of 572 — 219 not on Shariah screen, 71 impermissible sector, 38 not on utility crypto screen, 11 meme token, 11 yield or lending token; 222 survivors",
+      "message": "15:01 FILTER: summary - killed 350 of 572 — 219 not on Shariah screen, 71 impermissible sector, 38 not on utility crypto screen, 11 meme token, 11 yield or lending token; 222 survivors",
+      "symbol": null,
+      "action": "summary"
+    },
+    {
+      "ts": "03 Dec 2026, 14:59 GMT",
+      "hhmm": "14:59",
+      "tag": "SCOUT",
+      "agent": "SCOUT",
+      "line": "14:59 SCOUT: scanned - 572 names — 504 stocks (S&P 500 ∪ SPUS) + 68 coins (CoinGecko top 50 ∪ utility list ∪ reject list); SPUS holdings as-of 12/03/2026",
+      "message": "14:59 SCOUT: scanned - 572 names — 504 stocks (S&P 500 ∪ SPUS) + 68 coins (CoinGecko top 50 ∪ utility list ∪ reject list); SPUS holdings as-of 12/03/2026",
+      "symbol": null,
+      "action": "scanned"
+    },
+    {
+      "ts": "03 Dec 2026, 14:59 GMT",
+      "hhmm": "14:59",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "14:59 LOGGER: tick started - paper cash $24.19, equity $91.18, US session open (03 Dec 2026, 09:59 EST)",
+      "message": "14:59 LOGGER: tick started - paper cash $24.19, equity $91.18, US session open (03 Dec 2026, 09:59 EST)",
+      "symbol": null,
+      "action": "tick started"
+    },
     {
       "ts": "03 Dec 2026, 14:56 GMT",
       "hhmm": "14:56",
@@ -23527,12 +23621,102 @@
     {
       "ts": "03 Dec 2026, 14:51 GMT",
       "hhmm": "14:51",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "14:51 RISK: blocked $PWR - already at max 8 stock positions",
+      "message": "14:51 RISK: blocked $PWR - already at max 8 stock positions",
+      "symbol": "PWR",
+      "action": "blocked"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "14:51 RISK: blocked $ANET - already at max 8 stock positions",
+      "message": "14:51 RISK: blocked $ANET - already at max 8 stock positions",
+      "symbol": "ANET",
+      "action": "blocked"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "14:51 RISK: blocked $COHR - already at max 8 stock positions",
+      "message": "14:51 RISK: blocked $COHR - already at max 8 stock positions",
+      "symbol": "COHR",
+      "action": "blocked"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
       "tag": "ANALYST",
       "agent": "ANALYST",
       "line": "14:51 ANALYST: summary - scored 222 names — 89 killed with score < 0.6, 133 passed",
       "message": "14:51 ANALYST: summary - scored 222 names — 89 killed with score < 0.6, 133 passed",
       "symbol": null,
       "action": "summary"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "14:51 ANALYST: passed $TSLA - score 0.97 (momentum 1.00, trend 1.00, RSI 0.89, volume 1.00)",
+      "message": "14:51 ANALYST: passed $TSLA - score 0.97 (momentum 1.00, trend 1.00, RSI 0.89, volume 1.00)",
+      "symbol": "TSLA",
+      "action": "passed"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "14:51 ANALYST: passed $PWR - score 0.97 (momentum 1.00, trend 1.00, RSI 0.89, volume 1.00)",
+      "message": "14:51 ANALYST: passed $PWR - score 0.97 (momentum 1.00, trend 1.00, RSI 0.89, volume 1.00)",
+      "symbol": "PWR",
+      "action": "passed"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "14:51 ANALYST: passed $ANET - score 0.98 (momentum 1.00, trend 1.00, RSI 0.92, volume 1.00)",
+      "message": "14:51 ANALYST: passed $ANET - score 0.98 (momentum 1.00, trend 1.00, RSI 0.92, volume 1.00)",
+      "symbol": "ANET",
+      "action": "passed"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "14:51 ANALYST: passed $COHR - score 1.00 (momentum 1.00, trend 1.00, RSI 1.00, volume 1.00)",
+      "message": "14:51 ANALYST: passed $COHR - score 1.00 (momentum 1.00, trend 1.00, RSI 1.00, volume 1.00)",
+      "symbol": "COHR",
+      "action": "passed"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "14:51 ANALYST: killed $ABBV - score 0.47 < 0.55",
+      "message": "14:51 ANALYST: killed $ABBV - score 0.47 < 0.55",
+      "symbol": "ABBV",
+      "action": "killed"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "ANALYST",
+      "agent": "ANALYST",
+      "line": "14:51 ANALYST: killed $ABT - score 0.29 < 0.55",
+      "message": "14:51 ANALYST: killed $ABT - score 0.29 < 0.55",
+      "symbol": "ABT",
+      "action": "killed"
     },
     {
       "ts": "03 Dec 2026, 14:51 GMT",
@@ -23545,223 +23729,43 @@
       "action": "summary"
     },
     {
-      "ts": "03 Dec 2026, 14:49 GMT",
-      "hhmm": "14:49",
-      "tag": "SCOUT",
-      "agent": "SCOUT",
-      "line": "14:49 SCOUT: scanned - 572 names — 504 stocks (S&P 500 ∪ SPUS) + 68 coins (CoinGecko top 50 ∪ utility list ∪ reject list); SPUS holdings as-of 12/03/2026",
-      "message": "14:49 SCOUT: scanned - 572 names — 504 stocks (S&P 500 ∪ SPUS) + 68 coins (CoinGecko top 50 ∪ utility list ∪ reject list); SPUS holdings as-of 12/03/2026",
-      "symbol": null,
-      "action": "scanned"
-    },
-    {
-      "ts": "03 Dec 2026, 14:49 GMT",
-      "hhmm": "14:49",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "14:49 LOGGER: tick started - paper cash $24.19, equity $91.18, US session open (03 Dec 2026, 09:49 EST)",
-      "message": "14:49 LOGGER: tick started - paper cash $24.19, equity $91.18, US session open (03 Dec 2026, 09:49 EST)",
-      "symbol": null,
-      "action": "tick started"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "14:46 LOGGER: tick complete - scanned 572, killed 446, traded 0; equity $91.18",
-      "message": "14:46 LOGGER: tick complete - scanned 572, killed 446, traded 0; equity $91.18",
-      "symbol": null,
-      "action": "tick complete"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:46 EXECUTOR: skipped $MDLZ - already held — no averaging down",
-      "message": "14:46 EXECUTOR: skipped $MDLZ - already held — no averaging down",
-      "symbol": "MDLZ",
-      "action": "skipped"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:46 EXECUTOR: skipped $ROL - already held — no averaging down",
-      "message": "14:46 EXECUTOR: skipped $ROL - already held — no averaging down",
-      "symbol": "ROL",
-      "action": "skipped"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:46 EXECUTOR: skipped $HSY - already held — no averaging down",
-      "message": "14:46 EXECUTOR: skipped $HSY - already held — no averaging down",
-      "symbol": "HSY",
-      "action": "skipped"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:46 EXECUTOR: skipped $PPG - already held — no averaging down",
-      "message": "14:46 EXECUTOR: skipped $PPG - already held — no averaging down",
-      "symbol": "PPG",
-      "action": "skipped"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "14:46 EXECUTOR: skipped $SHW - already held — no averaging down",
-      "message": "14:46 EXECUTOR: skipped $SHW - already held — no averaging down",
-      "symbol": "SHW",
-      "action": "skipped"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "14:46 RISK: blocked $TSLA - already at max 8 stock positions",
-      "message": "14:46 RISK: blocked $TSLA - already at max 8 stock positions",
-      "symbol": "TSLA",
-      "action": "blocked"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "14:46 RISK: blocked $ANET - already at max 8 stock positions",
-      "message": "14:46 RISK: blocked $ANET - already at max 8 stock positions",
-      "symbol": "ANET",
-      "action": "blocked"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "14:46 RISK: blocked $COHR - already at max 8 stock positions",
-      "message": "14:46 RISK: blocked $COHR - already at max 8 stock positions",
-      "symbol": "COHR",
-      "action": "blocked"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: summary - scored 222 names — 96 killed with score < 0.6, 126 passed",
-      "message": "14:46 ANALYST: summary - scored 222 names — 96 killed with score < 0.6, 126 passed",
-      "symbol": null,
-      "action": "summary"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: passed $PWR - score 0.98 (momentum 1.00, trend 1.00, RSI 0.90, volume 1.00)",
-      "message": "14:46 ANALYST: passed $PWR - score 0.98 (momentum 1.00, trend 1.00, RSI 0.90, volume 1.00)",
-      "symbol": "PWR",
-      "action": "passed"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: passed $TSLA - score 0.98 (momentum 1.00, trend 1.00, RSI 0.92, volume 1.00)",
-      "message": "14:46 ANALYST: passed $TSLA - score 0.98 (momentum 1.00, trend 1.00, RSI 0.92, volume 1.00)",
-      "symbol": "TSLA",
-      "action": "passed"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: passed $ANET - score 0.98 (momentum 1.00, trend 1.00, RSI 0.93, volume 1.00)",
-      "message": "14:46 ANALYST: passed $ANET - score 0.98 (momentum 1.00, trend 1.00, RSI 0.93, volume 1.00)",
-      "symbol": "ANET",
-      "action": "passed"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: passed $COHR - score 1.00 (momentum 1.00, trend 1.00, RSI 0.99, volume 1.00)",
-      "message": "14:46 ANALYST: passed $COHR - score 1.00 (momentum 1.00, trend 1.00, RSI 0.99, volume 1.00)",
-      "symbol": "COHR",
-      "action": "passed"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: killed $ABBV - score 0.40 < 0.55",
-      "message": "14:46 ANALYST: killed $ABBV - score 0.40 < 0.55",
-      "symbol": "ABBV",
-      "action": "killed"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "ANALYST",
-      "agent": "ANALYST",
-      "line": "14:46 ANALYST: killed $ABT - score 0.29 < 0.55",
-      "message": "14:46 ANALYST: killed $ABT - score 0.29 < 0.55",
-      "symbol": "ABT",
-      "action": "killed"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
       "tag": "FILTER",
       "agent": "FILTER",
-      "line": "14:46 FILTER: summary - killed 350 of 572 — 219 not on Shariah screen, 71 impermissible sector, 38 not on utility crypto screen, 11 meme token, 11 yield or lending token; 222 survivors",
-      "message": "14:46 FILTER: summary - killed 350 of 572 — 219 not on Shariah screen, 71 impermissible sector, 38 not on utility crypto screen, 11 meme token, 11 yield or lending token; 222 survivors",
-      "symbol": null,
-      "action": "summary"
-    },
-    {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
-      "tag": "FILTER",
-      "agent": "FILTER",
-      "line": "14:46 FILTER: killed $USDC - USDC is not on the curated large-cap utility list (screening assumption, not a fatwa)",
-      "message": "14:46 FILTER: killed $USDC - USDC is not on the curated large-cap utility list (screening assumption, not a fatwa)",
+      "line": "14:51 FILTER: killed $USDC - USDC is not on the curated large-cap utility list (screening assumption, not a fatwa)",
+      "message": "14:51 FILTER: killed $USDC - USDC is not on the curated large-cap utility list (screening assumption, not a fatwa)",
       "symbol": "USDC",
       "action": "killed"
     },
     {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
       "tag": "FILTER",
       "agent": "FILTER",
-      "line": "14:46 FILTER: killed $USDT - USDT is not on the curated large-cap utility list (screening assumption, not a fatwa)",
-      "message": "14:46 FILTER: killed $USDT - USDT is not on the curated large-cap utility list (screening assumption, not a fatwa)",
+      "line": "14:51 FILTER: killed $USDT - USDT is not on the curated large-cap utility list (screening assumption, not a fatwa)",
+      "message": "14:51 FILTER: killed $USDT - USDT is not on the curated large-cap utility list (screening assumption, not a fatwa)",
       "symbol": "USDT",
       "action": "killed"
     },
     {
-      "ts": "03 Dec 2026, 14:46 GMT",
-      "hhmm": "14:46",
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
       "tag": "FILTER",
       "agent": "FILTER",
-      "line": "14:46 FILTER: killed $COMP - Compound is a lending token — out of scope",
-      "message": "14:46 FILTER: killed $COMP - Compound is a lending token — out of scope",
+      "line": "14:51 FILTER: killed $COMP - Compound is a lending token — out of scope",
+      "message": "14:51 FILTER: killed $COMP - Compound is a lending token — out of scope",
       "symbol": "COMP",
+      "action": "killed"
+    },
+    {
+      "ts": "03 Dec 2026, 14:51 GMT",
+      "hhmm": "14:51",
+      "tag": "FILTER",
+      "agent": "FILTER",
+      "line": "14:51 FILTER: killed $AAVE - Aave is a lending token — out of scope",
+      "message": "14:51 FILTER: killed $AAVE - Aave is a lending token — out of scope",
+      "symbol": "AAVE",
       "action": "killed"
     }
   ],
@@ -23808,8 +23812,8 @@
       "strategy": "Analyst",
       "blurb": "Scores survivors 0–1 on momentum, trend, RSI and volume; kills scores below 0.55.",
       "color": "#FF6B4A",
-      "activity": "Scored 222; killed 89 below 0.6; 133 passed",
-      "badge": "133 ≥ 0.55",
+      "activity": "Scored 222; killed 93 below 0.6; 129 passed",
+      "badge": "129 ≥ 0.55",
       "badge_label": "passed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -23862,7 +23866,7 @@
       "strategy": "Logger",
       "blurb": "Records every rejection, buy and stop with its reason.",
       "color": "#3DDC97",
-      "activity": "Recorded 2000 lines; this tick 439 kills, 0 buys, 0 stops",
+      "activity": "Recorded 2000 lines; this tick 443 kills, 0 buys, 0 stops",
       "badge": "2000 lines",
       "badge_label": "log",
       "realized_pnl": 0.0,
@@ -23884,11 +23888,11 @@
       "qty": 0.022529371573261184,
       "qty_display": "0.02252937",
       "entry_price": 354.73728,
-      "current_price": 358.795,
-      "change_pct": 0.1,
+      "current_price": 359.6099,
+      "change_pct": 0.33,
       "price_source": "nasdaq_public",
-      "unrealized_pnl": 0.08,
-      "unrealized_pct": 0.011438662437734282,
+      "unrealized_pnl": 0.1,
+      "unrealized_pct": 0.013735855447727374,
       "hard_stop": 337.000416,
       "trail_activate": 365.3793984,
       "opened_at": "11 Nov 2026, 19:41 GMT",
@@ -23906,11 +23910,11 @@
       "qty": 0.06244154640256163,
       "qty_display": "0.06244155",
       "entry_price": 122.73633749999999,
-      "current_price": 124.765,
-      "change_pct": 0.86,
+      "current_price": 124.565,
+      "change_pct": 0.7,
       "price_source": "nasdaq_public",
-      "unrealized_pnl": 0.12,
-      "unrealized_pct": 0.016528621770223628,
+      "unrealized_pnl": 0.11,
+      "unrealized_pct": 0.014899112497959388,
       "hard_stop": 116.59952062499998,
       "trail_activate": 126.41842762499999,
       "opened_at": "17 Nov 2026, 15:25 GMT",
@@ -23928,11 +23932,11 @@
       "qty": 0.07549734451646681,
       "qty_display": "0.07549734",
       "entry_price": 99.09996521999999,
-      "current_price": 97.57,
-      "change_pct": -1.02,
+      "current_price": 97.53,
+      "change_pct": -1.07,
       "price_source": "nasdaq_public",
-      "unrealized_pnl": -0.12,
-      "unrealized_pct": -0.015438605014678863,
+      "unrealized_pnl": -0.13,
+      "unrealized_pct": -0.015842237850585472,
       "hard_stop": 94.14496695899999,
       "trail_activate": 102.0729641766,
       "opened_at": "24 Nov 2026, 14:43 GMT",
@@ -23950,11 +23954,11 @@
       "qty": 0.02288999314564444,
       "qty_display": "0.02288999",
       "entry_price": 325.9178775,
-      "current_price": 314.35,
-      "change_pct": -0.51,
+      "current_price": 313.8,
+      "change_pct": -0.69,
       "price_source": "nasdaq_public",
-      "unrealized_pnl": -0.27,
-      "unrealized_pct": -0.03549322789143394,
+      "unrealized_pnl": -0.28,
+      "unrealized_pct": -0.03718076956364558,
       "hard_stop": 309.621983625,
       "trail_activate": 335.695413825,
       "opened_at": "24 Nov 2026, 16:33 GMT",
@@ -23972,11 +23976,11 @@
       "qty": 0.041586602607554084,
       "qty_display": "0.0415866",
       "entry_price": 178.61926499999998,
-      "current_price": 172.775,
-      "change_pct": -2.91,
+      "current_price": 173.29,
+      "change_pct": -2.62,
       "price_source": "nasdaq_public",
-      "unrealized_pnl": -0.25,
-      "unrealized_pct": -0.032719119071506486,
+      "unrealized_pnl": -0.23,
+      "unrealized_pct": -0.029835891442056894,
       "hard_stop": 169.68830174999997,
       "trail_activate": 183.97784295,
       "opened_at": "25 Nov 2026, 14:36 GMT",
@@ -23994,11 +23998,11 @@
       "qty": 0.05263818088919806,
       "qty_display": "0.05263818",
       "entry_price": 144.102015,
-      "current_price": 139.98,
-      "change_pct": -0.98,
+      "current_price": 140.01,
+      "change_pct": -0.96,
       "price_source": "nasdaq_public",
       "unrealized_pnl": -0.22,
-      "unrealized_pct": -0.028604839425735995,
+      "unrealized_pct": -0.028396653579063402,
       "hard_stop": 136.89691424999998,
       "trail_activate": 148.42507545,
       "opened_at": "27 Nov 2026, 14:35 GMT",
@@ -24016,11 +24020,11 @@
       "qty": 0.11193489781213932,
       "qty_display": "0.1119349",
       "entry_price": 67.4887275,
-      "current_price": 66.13,
-      "change_pct": -1.24,
+      "current_price": 66.12,
+      "change_pct": -1.25,
       "price_source": "nasdaq_public",
       "unrealized_pnl": -0.16,
-      "unrealized_pct": -0.020132658450257468,
+      "unrealized_pct": -0.020280831343278627,
       "hard_stop": 64.114291125,
       "trail_activate": 69.51338932499999,
       "opened_at": "27 Nov 2026, 16:33 GMT",
@@ -24038,11 +24042,11 @@
       "qty": 0.19689828736639106,
       "qty_display": "0.19689829",
       "entry_price": 38.44421249999999,
-      "current_price": 37.62,
-      "change_pct": -0.76,
+      "current_price": 37.58,
+      "change_pct": -0.87,
       "price_source": "nasdaq_public",
-      "unrealized_pnl": -0.17,
-      "unrealized_pct": -0.021439182815878866,
+      "unrealized_pnl": -0.18,
+      "unrealized_pct": -0.022479651521018718,
       "hard_stop": 36.522001874999994,
       "trail_activate": 39.59753887499999,
       "opened_at": "27 Nov 2026, 17:33 GMT",
@@ -24060,11 +24064,11 @@
       "qty": 51.0027124337495,
       "qty_display": "51.0027",
       "entry_price": 0.142763346,
-      "current_price": 0.14101,
-      "change_pct": -5.2744,
+      "current_price": 0.141085,
+      "change_pct": -4.7012,
       "price_source": "binance_vision+coingecko",
-      "unrealized_pnl": -0.1,
-      "unrealized_pct": -0.012281485753353083,
+      "unrealized_pnl": -0.09,
+      "unrealized_pct": -0.011756140823429795,
       "hard_stop": 0.13562517870000002,
       "trail_activate": 0.14704624638000002,
       "opened_at": "03 Dec 2026, 14:41 GMT",
@@ -26226,8 +26230,8 @@
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 3314208,
-    "killed": 2643398,
+    "scanned": 3314780,
+    "killed": 2643841,
     "traded": 58
   },
   "events": [],
@@ -26243,64 +26247,64 @@
     {
       "symbol": "SHW",
       "name": "Sherwin-Williams",
-      "price": 358.795,
-      "change_pct": 0.1,
+      "price": 359.6099,
+      "change_pct": 0.33,
       "source": "nasdaq_public"
     },
     {
       "symbol": "PPG",
       "name": "PPG Industries",
-      "price": 124.765,
-      "change_pct": 0.86,
+      "price": 124.565,
+      "change_pct": 0.7,
       "source": "nasdaq_public"
     },
     {
       "symbol": "CL",
       "name": "Colgate-Palmolive",
-      "price": 97.57,
-      "change_pct": -1.02,
+      "price": 97.53,
+      "change_pct": -1.07,
       "source": "nasdaq_public"
     },
     {
       "symbol": "SYK",
       "name": "Stryker Corporation",
-      "price": 314.35,
-      "change_pct": -0.51,
+      "price": 313.8,
+      "change_pct": -0.69,
       "source": "nasdaq_public"
     },
     {
       "symbol": "HSY",
       "name": "Hershey Company (The)",
-      "price": 172.775,
-      "change_pct": -2.91,
+      "price": 173.29,
+      "change_pct": -2.62,
       "source": "nasdaq_public"
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo",
-      "price": 139.98,
-      "change_pct": -0.98,
+      "price": 140.01,
+      "change_pct": -0.96,
       "source": "nasdaq_public"
     },
     {
       "symbol": "MDLZ",
       "name": "Mondelez International",
-      "price": 66.13,
-      "change_pct": -1.24,
+      "price": 66.12,
+      "change_pct": -1.25,
       "source": "nasdaq_public"
     },
     {
       "symbol": "ROL",
       "name": "Rollins, Inc.",
-      "price": 37.62,
-      "change_pct": -0.76,
+      "price": 37.58,
+      "change_pct": -0.87,
       "source": "nasdaq_public"
     },
     {
       "symbol": "ADA",
       "name": "Cardano",
-      "price": 0.14101,
-      "change_pct": -5.2744,
+      "price": 0.141085,
+      "change_pct": -4.7012,
       "source": "binance_vision+coingecko"
     }
   ],
@@ -26319,7 +26323,7 @@
       "id": "main",
       "name": "Halal book",
       "equity": 91.18,
-      "return_pct": -0.08823603000000006,
+      "return_pct": -0.08815515000000004,
       "closed_trades": 49,
       "win_rate": 0.3877551020408163,
       "realized_pnl": -7.73
@@ -26327,8 +26331,8 @@
     {
       "id": "copy",
       "name": "Copy desk",
-      "equity": 95.9,
-      "return_pct": -0.04102267999999995,
+      "equity": 95.72,
+      "return_pct": -0.04281486000000001,
       "closed_trades": 0,
       "win_rate": null,
       "realized_pnl": 0
@@ -26336,8 +26340,8 @@
     {
       "id": "meme",
       "name": "Crypto + Meme",
-      "equity": 80.83,
-      "return_pct": -0.19167562000000005,
+      "equity": 80.95,
+      "return_pct": -0.19046538999999996,
       "closed_trades": 214,
       "win_rate": 0.46261682242990654,
       "realized_pnl": -18.55
@@ -26365,8 +26369,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 18307,
-      "win_rate": 0.8123122302944229,
+      "closed_trades": 18314,
+      "win_rate": 0.8123839685486514,
       "realized_pnl": -100.0
     }
   ],
@@ -26384,7 +26388,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-03T14:56:31.347654+00:00",
-  "checked_at_london": "03 Dec 2026, 14:56 GMT",
+  "checked_at": "2026-12-03T15:01:31.699120+00:00",
+  "checked_at_london": "03 Dec 2026, 15:01 GMT",
   "who_we_copy": null
 }
