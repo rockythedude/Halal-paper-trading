@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 163293,
-  "open_count": 1,
-  "last_updated_london": "03 Dec 2026, 0:59 GMT",
-  "last_updated": "2026-12-03T00:59:55.680411+00:00",
+  "open_count": 2,
+  "last_updated_london": "03 Dec 2026, 1:01 GMT",
+  "last_updated": "2026-12-03T01:01:02.644196+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "02 Dec 2026, 19:00 GMT",
-      "value": 0.0
-    },
     {
       "label": "02 Dec 2026, 19:01 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "03 Dec 2026, 0:59 GMT",
       "value": 0.0
+    },
+    {
+      "label": "03 Dec 2026, 1:01 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "03 Dec 2026, 1:01 GMT",
+      "hhmm": "01:01",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "01:01 EXECUTOR: BUY 10% $GROKIA @ 0.000188739 — 5m +30.8% vol $71,163 buys 1095/sells 816",
+      "message": "01:01 EXECUTOR: BUY 10% $GROKIA @ 0.000188739 — 5m +30.8% vol $71,163 buys 1095/sells 816",
+      "symbol": null,
+      "action": "BUY 10% $GROKIA @ 0.000188739 — 5m +30.8% vol $71,163 buys 1095/sells 816"
+    },
     {
       "ts": "03 Dec 2026, 0:59 GMT",
       "hhmm": "00:59",
@@ -2451,16 +2461,6 @@
       "message": "00:30 EXECUTOR: SELL trail 2.5% $Omni",
       "symbol": null,
       "action": "SELL trail 2.5% $Omni"
-    },
-    {
-      "ts": "03 Dec 2026, 0:28 GMT",
-      "hhmm": "00:28",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "00:28 EXECUTOR: BUY 10% $Omni @ 0.00018301 — 5m +4.0% vol $30,347 buys 396/sells 283",
-      "message": "00:28 EXECUTOR: BUY 10% $Omni @ 0.00018301 — 5m +4.0% vol $30,347 buys 396/sells 283",
-      "symbol": null,
-      "action": "BUY 10% $Omni @ 0.00018301 — 5m +4.0% vol $30,347 buys 396/sells 283"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "57 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "76 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "57 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "76 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.06514705016616543,
-      "current_price": 0.06555464905267222,
+      "current_price": 0.06543214864588905,
       "change_pct": null,
       "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.0062565977349267055,
+      "unrealized_pct": 0.004376230067154818,
       "hard_stop": 0.06188969765785715,
       "trail_activate": 0.06775293217281204,
       "opened_at": "03 Dec 2026, 0:53 GMT",
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol"
+    },
+    {
+      "symbol": "GROKIA",
+      "name": "GROKIA",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.000188739,
+      "current_price": 0.0001878,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.00017930205,
+      "trail_activate": 0.00019628856000000001,
+      "opened_at": "03 Dec 2026, 1:01 GMT",
+      "reason": "BUY 10% $GROKIA @ 0.000188739 — 5m +30.8% vol $71,163 buys 1095/sells 816",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f35522",
+      "time": "03 Dec 2026, 1:01 GMT",
+      "ts": "2026-12-03T01:01:02.644085+00:00",
+      "side": "buy",
+      "symbol": "GROKIA",
+      "name": "GROKIA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.000188739,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f35521",
       "time": "03 Dec 2026, 0:59 GMT",
@@ -713024,7 +713066,7 @@
     "win_rate": 0.8065315315315316,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 35521
+    "fills": 35522
   },
   "ok": true,
   "totals_cumulative": {
@@ -713166,9 +713208,16 @@
     {
       "symbol": "STONK",
       "name": "STONK",
-      "price": 0.06555464905267222,
+      "price": 0.06543214864588905,
       "change_pct": null,
       "source": "geckoterminal"
+    },
+    {
+      "symbol": "GROKIA",
+      "name": "GROKIA",
+      "price": 0.0001878,
+      "change_pct": null,
+      "source": "dexscreener"
     }
   ],
   "desk": "axiom",
@@ -713253,63 +713302,63 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "GROKIA",
-      "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump",
-      "link": "https://axiom.trade/meme/Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump?chain=sol",
-      "reason": "5m +50.5% outside +1% to +40%",
+      "symbol": "Chadmas",
+      "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+      "link": "https://axiom.trade/meme/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump?chain=sol",
+      "reason": "5m volume $44 under $5k",
       "gates": 1,
-      "chg_m5": 50.46,
-      "vol_m5": 55914.0,
-      "score": 78.25
-    },
-    {
-      "symbol": "SI",
-      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-      "link": "https://axiom.trade/meme/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP?chain=sol",
-      "reason": "buy/sell 2/13 under 1.05",
-      "gates": 1,
-      "chg_m5": 1.595,
-      "vol_m5": 7832.0,
-      "score": 0.45
+      "chg_m5": 2.77,
+      "vol_m5": 44.0,
+      "score": 5.93
     },
     {
       "symbol": "BRUH",
       "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
       "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $1,753 under $5k · buy/sell 7/7 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.99,
-      "vol_m5": 1753.0,
-      "score": 1.71
+      "reason": "5m volume $1,924 under $5k",
+      "gates": 1,
+      "chg_m5": 2.7,
+      "vol_m5": 1924.0,
+      "score": 2.98
     },
     {
-      "symbol": "Chadmas",
-      "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-      "link": "https://axiom.trade/meme/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump?chain=sol",
-      "reason": "5m volume $49 under $5k · 5m +0.4% outside +1% to +40%",
+      "symbol": "BLACKOUT",
+      "mint": "8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump",
+      "link": "https://axiom.trade/meme/8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump?chain=sol",
+      "reason": "5m volume $1,514 under $5k · buy/sell 17/17 under 1.05",
       "gates": 2,
-      "chg_m5": 0.42,
-      "vol_m5": 49.0,
-      "score": 0.99
+      "chg_m5": 5.54,
+      "vol_m5": 1514.0,
+      "score": 4.3
     },
     {
-      "symbol": "JIMMY",
-      "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "link": "https://axiom.trade/meme/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump?chain=sol",
-      "reason": "5m volume $272 under $5k · 5m +0.4% outside +1% to +40%",
+      "symbol": "CLAUDIA",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
+      "reason": "5m volume $2,480 under $5k · 5m +0.3% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.433,
-      "vol_m5": 272.0,
-      "score": 0.17
+      "chg_m5": 0.345,
+      "vol_m5": 2480.0,
+      "score": 0.34
     },
     {
-      "symbol": "TROLL",
-      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
-      "link": "https://axiom.trade/meme/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2?chain=sol",
-      "reason": "5m volume $131 under $5k · 5m +0.1% outside +1% to +40%",
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "link": "https://axiom.trade/meme/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?chain=sol",
+      "reason": "market cap $227,531,616 outside $100k–$100M · 5m +0.2% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.117,
-      "vol_m5": 131.0,
+      "chg_m5": 0.208,
+      "vol_m5": 6354.0,
+      "score": 0.29
+    },
+    {
+      "symbol": "FIONA",
+      "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "link": "https://axiom.trade/meme/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump?chain=sol",
+      "reason": "5m volume $67 under $5k · 5m +0.2% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.176,
+      "vol_m5": 67.0,
       "score": 0.09
     }
   ],
@@ -713318,7 +713367,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-03T00:59:55.680411+00:00",
-  "checked_at_london": "03 Dec 2026, 0:59 GMT",
+  "checked_at": "2026-12-03T01:01:02.644196+00:00",
+  "checked_at_london": "03 Dec 2026, 1:01 GMT",
   "who_we_copy": null
 }
