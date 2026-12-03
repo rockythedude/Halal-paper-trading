@@ -20,7 +20,7 @@
       "cost_basis": 0.0,
       "opened_at": "2026-12-03T17:26:33.186112+00:00",
       "opened_at_london": "03 Dec 2026, 17:26 GMT",
-      "high_water": 0.0016471040355586376,
+      "high_water": 0.001676,
       "trail_armed": false,
       "last_price": 0.0016471040355586376,
       "last_source": "geckoterminal",
@@ -59,34 +59,6 @@
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
       "unrealized_pct": -0.0027539814005486107
-    },
-    {
-      "symbol": "LMEOW",
-      "name": "LMEOW",
-      "mint": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
-      "pair": "FCh8LAYdAdLUJjwAJu8vPLAoCyYNkc5aemzrmjxXUEv7",
-      "link": "https://axiom.trade/meme/7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/fch8laydadlujjwaju8vplaocyynkc5aemzrmjxxuev7",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.000142509,
-      "raw_price": 0.0001418,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-03T17:32:55.004505+00:00",
-      "opened_at_london": "03 Dec 2026, 17:32 GMT",
-      "high_water": 0.0001496,
-      "trail_armed": true,
-      "last_price": 0.0001496,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $LMEOW @ 0.000142509 \u2014 5m +9.1% vol $6,482 buys 247/sells 18",
-      "hard_stop": 0.00013538354999999999,
-      "take_profit": 0.00015390972,
-      "trail_activate": 0.00014820936,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.04975826088176882
     }
   ],
   "closed_trades": [
@@ -277214,15 +277186,24 @@
       "closed_at": "2026-12-03T17:33:27.250533+00:00",
       "closed_at_london": "03 Dec 2026, 17:33 GMT",
       "opened_at": "2026-12-03T17:32:25.662390+00:00"
+    },
+    {
+      "symbol": "LMEOW",
+      "name": "LMEOW",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.000142509,
+      "exit_price": 0.00015332950000000002,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL take profit +8% $LMEOW",
+      "closed_at": "2026-12-03T17:33:59.054575+00:00",
+      "closed_at_london": "03 Dec 2026, 17:33 GMT",
+      "opened_at": "2026-12-03T17:32:55.004505+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-03T11:30:42.532818+00:00",
-      "label": "03 Dec 2026, 11:30 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-03T11:31:22.543178+00:00",
       "label": "03 Dec 2026, 11:31 GMT",
@@ -280222,21 +280203,15 @@
       "label": "03 Dec 2026, 17:33 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-03T17:34:06.939476+00:00",
+      "label": "03 Dec 2026, 17:34 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-03T14:34:36.898271+00:00",
-      "london": "03 Dec 2026, 14:34 GMT",
-      "hhmm": "14:34",
-      "agent": "RISK",
-      "action": "SELL stop \u22125% $S-CLAUDIA",
-      "symbol": null,
-      "reason": "SELL stop \u22125% $S-CLAUDIA",
-      "line": "14:34 RISK: SELL stop \u22125% $S-CLAUDIA",
-      "tag": "RISK",
-      "message": "14:34 RISK: SELL stop \u22125% $S-CLAUDIA"
-    },
     {
       "ts": "2026-12-03T14:35:08.455405+00:00",
       "london": "03 Dec 2026, 14:35 GMT",
@@ -285024,6 +284999,18 @@
       "line": "17:33 EXECUTOR: SELL take profit +8% $QBTC",
       "tag": "EXECUTOR",
       "message": "17:33 EXECUTOR: SELL take profit +8% $QBTC"
+    },
+    {
+      "ts": "2026-12-03T17:33:59.054631+00:00",
+      "london": "03 Dec 2026, 17:33 GMT",
+      "hhmm": "17:33",
+      "agent": "EXECUTOR",
+      "action": "SELL take profit +8% $LMEOW",
+      "symbol": null,
+      "reason": "SELL take profit +8% $LMEOW",
+      "line": "17:33 EXECUTOR: SELL take profit +8% $LMEOW",
+      "tag": "EXECUTOR",
+      "message": "17:33 EXECUTOR: SELL take profit +8% $LMEOW"
     }
   ],
   "agents": {
@@ -285096,8 +285083,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "3/6",
+      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -285125,8 +285112,8 @@
     }
   },
   "ticks": 168939,
-  "last_updated": "2026-12-03T17:33:27.250900+00:00",
-  "last_updated_london": "03 Dec 2026, 17:33 GMT",
+  "last_updated": "2026-12-03T17:34:06.939358+00:00",
+  "last_updated_london": "03 Dec 2026, 17:34 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -802494,33 +802481,57 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f36953"
+    },
+    {
+      "ts": "2026-12-03T17:33:59.054575+00:00",
+      "london": "03 Dec 2026, 17:33 GMT",
+      "side": "sell",
+      "symbol": "LMEOW",
+      "name": "LMEOW",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00015332950000000002,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f36954"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-03T17:33:27.250900+00:00",
-  "checked_at_london": "03 Dec 2026, 17:33 GMT",
+  "checked_at": "2026-12-03T17:34:06.939358+00:00",
+  "checked_at_london": "03 Dec 2026, 17:34 GMT",
   "near_misses": [
     {
       "symbol": "QMEOW",
       "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
       "link": "https://axiom.trade/meme/qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump?chain=sol",
-      "reason": "5m +99.1% outside +1% to +40%",
+      "reason": "5m +147.0% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 99.09,
-      "vol_m5": 13937.0,
-      "score": 244.56
+      "chg_m5": 147.0,
+      "vol_m5": 10559.0,
+      "score": 291.12
+    },
+    {
+      "symbol": "LMEOW",
+      "mint": "7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump",
+      "link": "https://axiom.trade/meme/7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump?chain=sol",
+      "reason": "5m volume $4,548 under $5k",
+      "gates": 1,
+      "chg_m5": 28.47,
+      "vol_m5": 4548.0,
+      "score": 37.2
     },
     {
       "symbol": "QBTC",
       "mint": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump",
       "link": "https://axiom.trade/meme/DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump?chain=sol",
-      "reason": "5m +49.6% outside +1% to +40%",
+      "reason": "liquidity $24,784 under $25k",
       "gates": 1,
-      "chg_m5": 49.6,
-      "vol_m5": 21368.0,
-      "score": 45.51
+      "chg_m5": 14.59,
+      "vol_m5": 28302.0,
+      "score": 17.56
     },
     {
       "symbol": "S-CLAUDIA",
@@ -802551,16 +802562,6 @@
       "chg_m5": 6.243,
       "vol_m5": 391.0,
       "score": 4.02
-    },
-    {
-      "symbol": "NAUGHTY",
-      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
-      "reason": "5m volume $70 under $5k",
-      "gates": 1,
-      "chg_m5": 2.35,
-      "vol_m5": 70.0,
-      "score": 1.46
     }
   ]
 }
