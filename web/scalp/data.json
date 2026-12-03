@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8067600247455149,
-  "wins": 14345,
+  "win_rate": 0.806781757858629,
+  "wins": 14347,
   "losses": 3436,
-  "closed_trades": 17781,
+  "closed_trades": 17783,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 163575,
-  "open_count": 2,
+  "open_count": 1,
   "last_updated_london": "03 Dec 2026, 1:51 GMT",
-  "last_updated": "2026-12-03T01:51:10.042057+00:00",
+  "last_updated": "2026-12-03T01:51:49.515234+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "02 Dec 2026, 19:53 GMT",
-      "value": 0.0
-    },
     {
       "label": "02 Dec 2026, 19:53 GMT",
       "value": 0.0
@@ -2058,10 +2054,44 @@
     {
       "label": "03 Dec 2026, 1:51 GMT",
       "value": 0.0
+    },
+    {
+      "label": "03 Dec 2026, 1:51 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "03 Dec 2026, 1:51 GMT",
+      "hhmm": "01:51",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "01:51 RISK: SELL stop −5% $S-CLAUDIA",
+      "message": "01:51 RISK: SELL stop −5% $S-CLAUDIA",
+      "symbol": null,
+      "action": "SELL stop −5% $S-CLAUDIA"
+    },
+    {
+      "ts": "03 Dec 2026, 1:51 GMT",
+      "hhmm": "01:51",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "01:51 EXECUTOR: BUY 10% $S-CLAUDIA @ 0.000489334 — 5m +19.4% vol $97,927 buys 1493/sells 499",
+      "message": "01:51 EXECUTOR: BUY 10% $S-CLAUDIA @ 0.000489334 — 5m +19.4% vol $97,927 buys 1493/sells 499",
+      "symbol": null,
+      "action": "BUY 10% $S-CLAUDIA @ 0.000489334 — 5m +19.4% vol $97,927 buys 1493/sells 499"
+    },
+    {
+      "ts": "03 Dec 2026, 1:51 GMT",
+      "hhmm": "01:51",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "01:51 EXECUTOR: SELL take profit +8% $S-CLAUDIA",
+      "message": "01:51 EXECUTOR: SELL take profit +8% $S-CLAUDIA",
+      "symbol": null,
+      "action": "SELL take profit +8% $S-CLAUDIA"
+    },
     {
       "ts": "03 Dec 2026, 1:50 GMT",
       "hhmm": "01:50",
@@ -2431,36 +2461,6 @@
       "message": "01:24 RISK: SELL stop −5% $GROKIA",
       "symbol": null,
       "action": "SELL stop −5% $GROKIA"
-    },
-    {
-      "ts": "03 Dec 2026, 1:21 GMT",
-      "hhmm": "01:21",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "01:21 EXECUTOR: BUY 10% $GROKIA @ 0.000292455 — 5m +32.2% vol $64,149 buys 1765/sells 897",
-      "message": "01:21 EXECUTOR: BUY 10% $GROKIA @ 0.000292455 — 5m +32.2% vol $64,149 buys 1765/sells 897",
-      "symbol": null,
-      "action": "BUY 10% $GROKIA @ 0.000292455 — 5m +32.2% vol $64,149 buys 1765/sells 897"
-    },
-    {
-      "ts": "03 Dec 2026, 1:20 GMT",
-      "hhmm": "01:20",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "01:20 EXECUTOR: SELL take profit +8% $GROKIA",
-      "message": "01:20 EXECUTOR: SELL take profit +8% $GROKIA",
-      "symbol": null,
-      "action": "SELL take profit +8% $GROKIA"
-    },
-    {
-      "ts": "03 Dec 2026, 1:19 GMT",
-      "hhmm": "01:19",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "01:19 LOGGER: run complete — 21 polls, 1 open, equity $0.00",
-      "message": "01:19 LOGGER: run complete — 21 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 21 polls, 1 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "39 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "56 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "39 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "56 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.1004714974596742,
-      "current_price": 0.1002,
+      "current_price": 0.1004699585609149,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.002702233633804174,
+      "unrealized_pct": -1.5316769414241982e-05,
       "hard_stop": 0.09544792258669048,
       "trail_activate": 0.10449035735806117,
       "opened_at": "03 Dec 2026, 1:34 GMT",
@@ -2595,31 +2595,69 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol"
-    },
-    {
-      "symbol": "S-CLAUDIA",
-      "name": "S-CLAUDIA",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0004314465,
-      "current_price": 0.0004293,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943,
-      "hard_stop": 0.00040987417499999996,
-      "trail_activate": 0.00044870436,
-      "opened_at": "03 Dec 2026, 1:50 GMT",
-      "reason": "BUY 10% $S-CLAUDIA @ 0.000431446 — 5m +5.3% vol $88,518 buys 1344/sells 461",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f35567",
+      "time": "03 Dec 2026, 1:51 GMT",
+      "ts": "2026-12-03T01:51:41.563965+00:00",
+      "side": "sell",
+      "symbol": "S-CLAUDIA",
+      "name": "S-CLAUDIA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.000422079,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f35566",
+      "time": "03 Dec 2026, 1:51 GMT",
+      "ts": "2026-12-03T01:51:17.526619+00:00",
+      "side": "buy",
+      "symbol": "S-CLAUDIA",
+      "name": "S-CLAUDIA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0004893345,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f35565",
+      "time": "03 Dec 2026, 1:51 GMT",
+      "ts": "2026-12-03T01:51:17.525998+00:00",
+      "side": "sell",
+      "symbol": "S-CLAUDIA",
+      "name": "S-CLAUDIA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0004844655,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f35564",
       "time": "03 Dec 2026, 1:50 GMT",
@@ -713902,11 +713940,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 17781,
-    "win_rate": 0.8067600247455149,
+    "closed_trades": 17783,
+    "win_rate": 0.806781757858629,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 35564
+    "fills": 35567
   },
   "ok": true,
   "totals_cumulative": {
@@ -713915,16 +713953,6 @@
     "traded": 17782
   },
   "events": [
-    {
-      "hhmm": "00:38",
-      "ts": "2026-12-03T00:38:49.555189+00:00",
-      "london": "03 Dec 2026, 0:38 GMT",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $Omni",
-      "symbol": "",
-      "reason": "SELL take profit +8% $Omni",
-      "line": "00:38 EXECUTOR: SELL take profit +8% $Omni"
-    },
     {
       "hhmm": "00:56",
       "ts": "2026-12-03T00:56:11.706129+00:00",
@@ -714034,6 +714062,16 @@
       "symbol": "",
       "reason": "SELL take profit +8% $S-CLAUDIA",
       "line": "01:49 EXECUTOR: SELL take profit +8% $S-CLAUDIA"
+    },
+    {
+      "hhmm": "01:51",
+      "ts": "2026-12-03T01:51:17.526048+00:00",
+      "london": "03 Dec 2026, 1:51 GMT",
+      "agent": "EXECUTOR",
+      "action": "SELL take profit +8% $S-CLAUDIA",
+      "symbol": "",
+      "reason": "SELL take profit +8% $S-CLAUDIA",
+      "line": "01:51 EXECUTOR: SELL take profit +8% $S-CLAUDIA"
     }
   ],
   "role_colors": {
@@ -714048,16 +714086,9 @@
     {
       "symbol": "USELESS",
       "name": "USELESS",
-      "price": 0.1002,
+      "price": 0.1004699585609149,
       "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
-      "symbol": "S-CLAUDIA",
-      "name": "S-CLAUDIA",
-      "price": 0.0004293,
-      "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -714107,8 +714138,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 62.45,
-      "return_pct": -0.37545972,
+      "equity": 62.44,
+      "return_pct": -0.37555041,
       "closed_trades": 958,
       "win_rate": 0.36012526096033404,
       "realized_pnl": -37.67
@@ -714127,8 +714158,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 17781,
-      "win_rate": 0.8067600247455149,
+      "closed_trades": 17783,
+      "win_rate": 0.806781757858629,
       "realized_pnl": -100.0
     }
   ],
@@ -714142,14 +714173,44 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $2,829 under $5k",
+      "gates": 1,
+      "chg_m5": 4.54,
+      "vol_m5": 2829.0,
+      "score": 9.06
+    },
+    {
+      "symbol": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol",
+      "reason": "5m -2.1% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -2.079,
+      "vol_m5": 96375.0,
+      "score": -2.88
+    },
+    {
+      "symbol": "S-CLAUDIA",
+      "mint": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+      "link": "https://axiom.trade/meme/BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump?chain=sol",
+      "reason": "5m -9.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -9.37,
+      "vol_m5": 83890.0,
+      "score": -39.99
+    },
+    {
       "symbol": "POOCH",
       "mint": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
       "link": "https://axiom.trade/meme/GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump?chain=sol",
-      "reason": "liquidity $21,202 under $25k · market cap $90,166 outside $100k–$100M",
+      "reason": "liquidity $22,032 under $25k · market cap $96,577 outside $100k–$100M",
       "gates": 2,
-      "chg_m5": 19.24,
-      "vol_m5": 15869.0,
-      "score": 29.13
+      "chg_m5": 16.68,
+      "vol_m5": 14572.0,
+      "score": 23.54
     },
     {
       "symbol": "PumpMas",
@@ -714160,6 +714221,16 @@
       "chg_m5": 9.56,
       "vol_m5": 1096.0,
       "score": 7.17
+    },
+    {
+      "symbol": "TROLL",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "link": "https://axiom.trade/meme/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2?chain=sol",
+      "reason": "5m volume $2,235 under $5k · 5m +0.3% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.282,
+      "vol_m5": 2235.0,
+      "score": 2.54
     }
   ],
   "helius_status": "",
@@ -714167,7 +714238,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-03T01:51:10.042057+00:00",
+  "checked_at": "2026-12-03T01:51:49.515234+00:00",
   "checked_at_london": "03 Dec 2026, 1:51 GMT",
   "who_we_copy": null
 }
