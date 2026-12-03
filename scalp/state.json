@@ -266528,12 +266528,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-02T19:31:08.016615+00:00",
-      "label": "02 Dec 2026, 19:31 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-02T19:31:47.900038+00:00",
       "label": "02 Dec 2026, 19:31 GMT",
       "equity": 0.0,
@@ -269532,21 +269526,15 @@
       "label": "03 Dec 2026, 1:29 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-03T01:29:32.128437+00:00",
+      "label": "03 Dec 2026, 1:29 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-02T18:54:12.623259+00:00",
-      "london": "02 Dec 2026, 18:54 GMT",
-      "hhmm": "18:54",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $SI",
-      "symbol": null,
-      "reason": "SELL take profit +8% $SI",
-      "line": "18:54 EXECUTOR: SELL take profit +8% $SI",
-      "tag": "EXECUTOR",
-      "message": "18:54 EXECUTOR: SELL take profit +8% $SI"
-    },
     {
       "ts": "2026-12-02T18:54:12.623711+00:00",
       "london": "02 Dec 2026, 18:54 GMT",
@@ -274334,6 +274322,18 @@
       "line": "01:25 EXECUTOR: SELL take profit +8% $GROKIA",
       "tag": "EXECUTOR",
       "message": "01:25 EXECUTOR: SELL take profit +8% $GROKIA"
+    },
+    {
+      "ts": "2026-12-03T01:29:32.128323+00:00",
+      "london": "03 Dec 2026, 1:29 GMT",
+      "hhmm": "01:29",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 0 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 0 open, equity $0.00",
+      "line": "01:29 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "01:29 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
     }
   ],
   "agents": {
@@ -274342,8 +274342,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
-      "badge": "38 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "56 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -274358,7 +274358,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "38 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "56 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -274434,8 +274434,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 163430,
-  "last_updated": "2026-12-03T01:29:24.250212+00:00",
+  "ticks": 163459,
+  "last_updated": "2026-12-03T01:29:32.125100+00:00",
   "last_updated_london": "03 Dec 2026, 1:29 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -274457,7 +274457,7 @@
     "traded": 17768
   },
   "totals_cumulative": {
-    "scanned": 163430,
+    "scanned": 163459,
     "killed": 0,
     "traded": 17768
   },
@@ -771971,7 +771971,7 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-03T01:29:24.250212+00:00",
+  "checked_at": "2026-12-03T01:29:32.125100+00:00",
   "checked_at_london": "03 Dec 2026, 1:29 GMT",
   "near_misses": [
     {
@@ -771985,6 +771985,46 @@
       "score": 14.42
     },
     {
+      "symbol": "mihao",
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "link": "https://axiom.trade/meme/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?chain=sol",
+      "reason": "5m volume $1,343 under $5k",
+      "gates": 1,
+      "chg_m5": 1.018,
+      "vol_m5": 1343.0,
+      "score": 0.6
+    },
+    {
+      "symbol": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol",
+      "reason": "5m -0.2% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -0.205,
+      "vol_m5": 79533.0,
+      "score": -0.47
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
+      "reason": "5m -1.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -1.405,
+      "vol_m5": 6063.0,
+      "score": -6.97
+    },
+    {
+      "symbol": "Warren",
+      "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "link": "https://axiom.trade/meme/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4?chain=sol",
+      "reason": "5m -7.0% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -7.05,
+      "vol_m5": 17834.0,
+      "score": -22.48
+    },
+    {
       "symbol": "GROKIA",
       "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump",
       "link": "https://axiom.trade/meme/Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump?chain=sol",
@@ -771993,36 +772033,6 @@
       "chg_m5": -44.39,
       "vol_m5": 107944.0,
       "score": -137.17
-    },
-    {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $1,282 under $5k \u00b7 buy/sell 3/7 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.32,
-      "vol_m5": 1282.0,
-      "score": 0.42
-    },
-    {
-      "symbol": "Chadmas",
-      "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-      "link": "https://axiom.trade/meme/ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump?chain=sol",
-      "reason": "5m volume $1 under $5k \u00b7 5m +1.0% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.96,
-      "vol_m5": 1.0,
-      "score": 0.37
-    },
-    {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $3,424 under $5k \u00b7 5m -3.8% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -3.82,
-      "vol_m5": 3424.0,
-      "score": -5.74
     }
   ]
 }
