@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 171462,
-  "open_count": 0,
-  "last_updated_london": "04 Dec 2026, 0:51 GMT",
-  "last_updated": "2026-12-04T00:51:31.661904+00:00",
+  "open_count": 1,
+  "last_updated_london": "04 Dec 2026, 0:52 GMT",
+  "last_updated": "2026-12-04T00:52:11.693200+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "03 Dec 2026, 18:51 GMT",
-      "value": 0.0
-    },
     {
       "label": "03 Dec 2026, 18:52 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "04 Dec 2026, 0:51 GMT",
       "value": 0.0
+    },
+    {
+      "label": "04 Dec 2026, 0:52 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "04 Dec 2026, 0:52 GMT",
+      "hhmm": "00:52",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "00:52 EXECUTOR: BUY 10% $Schrodinger @ 0.000174769 — 5m +12.4% vol $8,217 buys 466/sells 50",
+      "message": "00:52 EXECUTOR: BUY 10% $Schrodinger @ 0.000174769 — 5m +12.4% vol $8,217 buys 466/sells 50",
+      "symbol": null,
+      "action": "BUY 10% $Schrodinger @ 0.000174769 — 5m +12.4% vol $8,217 buys 466/sells 50"
+    },
     {
       "ts": "04 Dec 2026, 0:50 GMT",
       "hhmm": "00:50",
@@ -2451,16 +2461,6 @@
       "message": "00:23 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 2 open, equity $0.00"
-    },
-    {
-      "ts": "04 Dec 2026, 0:23 GMT",
-      "hhmm": "00:23",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "00:23 EXECUTOR: BUY 10% $QLESS @ 0.000313861 — 5m +12.2% vol $8,953 buys 860/sells 215",
-      "message": "00:23 EXECUTOR: BUY 10% $QLESS @ 0.000313861 — 5m +12.2% vol $8,953 buys 860/sells 215",
-      "symbol": null,
-      "action": "BUY 10% $QLESS @ 0.000313861 — 5m +12.2% vol $8,953 buys 860/sells 215"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "58 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "39 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "58 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "39 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "Schrodinger",
+      "name": "Schrodinger",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00017476949999999997,
+      "current_price": 0.0001739,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.00016603102499999998,
+      "trail_activate": 0.00018176028,
+      "opened_at": "04 Dec 2026, 0:52 GMT",
+      "reason": "BUY 10% $Schrodinger @ 0.000174769 — 5m +12.4% vol $8,217 buys 466/sells 50",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f37525",
+      "time": "04 Dec 2026, 0:52 GMT",
+      "ts": "2026-12-04T00:52:11.693101+00:00",
+      "side": "buy",
+      "symbol": "Schrodinger",
+      "name": "Schrodinger",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00017476949999999997,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f37524",
       "time": "04 Dec 2026, 0:50 GMT",
@@ -753060,8 +753103,8 @@
     "closed_trades": 18762,
     "win_rate": 0.8168638737874427,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 37524
+    "unrealized_pnl": 0.0,
+    "fills": 37525
   },
   "ok": true,
   "totals_cumulative": {
@@ -753199,7 +753242,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "Schrodinger",
+      "name": "Schrodinger",
+      "price": 0.0001739,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -753285,61 +753336,61 @@
       "symbol": "QLESS",
       "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
       "link": "https://axiom.trade/meme/7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump?chain=sol",
-      "reason": "5m +59.1% outside +1% to +40%",
+      "reason": "5m +49.7% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 59.06,
-      "vol_m5": 16153.0,
-      "score": 179.72
+      "chg_m5": 49.67,
+      "vol_m5": 17299.0,
+      "score": 160.9
     },
     {
       "symbol": "qOMPUTE",
       "mint": "ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump",
       "link": "https://axiom.trade/meme/ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump?chain=sol",
-      "reason": "5m volume $3,267 under $5k",
+      "reason": "5m volume $3,970 under $5k",
       "gates": 1,
-      "chg_m5": 13.52,
-      "vol_m5": 3267.0,
-      "score": 7.01
+      "chg_m5": 17.17,
+      "vol_m5": 3970.0,
+      "score": 8.83
     },
     {
-      "symbol": "ANSEM",
-      "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
-      "link": "https://axiom.trade/meme/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump?chain=sol",
-      "reason": "5m +0.5% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 0.458,
-      "vol_m5": 5743.0,
-      "score": 2.72
+      "symbol": "KROG",
+      "mint": "7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump",
+      "link": "https://axiom.trade/meme/7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump?chain=sol",
+      "reason": "liquidity $11,504 under $25k · market cap $30,341 outside $100k–$100M",
+      "gates": 2,
+      "chg_m5": 13.37,
+      "vol_m5": 14225.0,
+      "score": 45.63
     },
     {
       "symbol": "SQI",
       "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
       "link": "https://axiom.trade/meme/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump?chain=sol",
-      "reason": "5m volume $595 under $5k",
-      "gates": 1,
-      "chg_m5": 3.09,
-      "vol_m5": 595.0,
-      "score": 2.3
+      "reason": "5m volume $734 under $5k · 5m -2.8% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -2.82,
+      "vol_m5": 734.0,
+      "score": -2.65
     },
     {
-      "symbol": "QI",
-      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-      "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
-      "reason": "5m -3.4% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -3.424,
-      "vol_m5": 13249.0,
-      "score": -4.75
+      "symbol": "MARS",
+      "mint": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump",
+      "link": "https://axiom.trade/meme/DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump?chain=sol",
+      "reason": "5m volume $2,843 under $5k · 5m -4.0% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -4.01,
+      "vol_m5": 2843.0,
+      "score": -10.03
     },
     {
-      "symbol": "JOB",
-      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m -2.3% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -2.325,
-      "vol_m5": 6525.0,
-      "score": -6.45
+      "symbol": "Ibex",
+      "mint": "DYxYsFH17cSfyNyxmQjo8hgZiLrYmrkeEzC1mX6Mpump",
+      "link": "https://axiom.trade/meme/DYxYsFH17cSfyNyxmQjo8hgZiLrYmrkeEzC1mX6Mpump?chain=sol",
+      "reason": "liquidity $23,628 under $25k · 5m -10.9% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -10.92,
+      "vol_m5": 26109.0,
+      "score": -23.5
     }
   ],
   "helius_status": "",
@@ -753347,7 +753398,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-04T00:51:31.661904+00:00",
-  "checked_at_london": "04 Dec 2026, 0:51 GMT",
+  "checked_at": "2026-12-04T00:52:11.693200+00:00",
+  "checked_at_london": "04 Dec 2026, 0:52 GMT",
   "who_we_copy": null
 }
