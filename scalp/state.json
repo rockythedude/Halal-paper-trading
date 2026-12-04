@@ -5,34 +5,6 @@
   "equity": 0.0,
   "positions": [
     {
-      "symbol": "STONK",
-      "name": "STONK",
-      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "pair": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol",
-      "dex_url": "https://www.geckoterminal.com/solana/pools/zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.044360383609002955,
-      "raw_price": 0.04413968518308752,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-04T19:11:35.379587+00:00",
-      "opened_at_london": "04 Dec 2026, 19:11 GMT",
-      "high_water": 0.045040822271417424,
-      "trail_armed": false,
-      "last_price": 0.04459868742315003,
-      "last_source": "geckoterminal",
-      "reason": "BUY 10% $STONK @ 0.0443604 \u2014 5m +1.3% vol $7,074 buys 45/sells 42",
-      "hard_stop": 0.042142364428552806,
-      "take_profit": 0.04790921429772319,
-      "trail_activate": 0.046134798953363074,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.005371996244385668
-    },
-    {
       "symbol": "ACT",
       "name": "ACT",
       "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
@@ -291646,15 +291618,24 @@
       "closed_at": "2026-12-04T19:29:37.187341+00:00",
       "closed_at_london": "04 Dec 2026, 19:29 GMT",
       "opened_at": "2026-12-04T19:29:05.023772+00:00"
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.044360383609002955,
+      "exit_price": 0.044375693986034276,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL time stop 20m $STONK",
+      "closed_at": "2026-12-04T19:31:42.779369+00:00",
+      "closed_at_london": "04 Dec 2026, 19:31 GMT",
+      "opened_at": "2026-12-04T19:11:35.379587+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-04T13:30:17.584141+00:00",
-      "label": "04 Dec 2026, 13:30 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-04T13:30:57.559917+00:00",
       "label": "04 Dec 2026, 13:30 GMT",
@@ -294654,21 +294635,15 @@
       "label": "04 Dec 2026, 19:31 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-04T19:32:06.782657+00:00",
+      "label": "04 Dec 2026, 19:32 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-04T16:28:31.639204+00:00",
-      "london": "04 Dec 2026, 16:28 GMT",
-      "hhmm": "16:28",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 5 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 5 open, equity $0.00",
-      "line": "16:28 LOGGER: run complete \u2014 29 polls, 5 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "16:28 LOGGER: run complete \u2014 29 polls, 5 open, equity $0.00"
-    },
     {
       "ts": "2026-12-04T16:29:52.282766+00:00",
       "london": "04 Dec 2026, 16:29 GMT",
@@ -299456,6 +299431,18 @@
       "line": "19:30 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
       "tag": "LOGGER",
       "message": "19:30 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
+    },
+    {
+      "ts": "2026-12-04T19:31:42.779426+00:00",
+      "london": "04 Dec 2026, 19:31 GMT",
+      "hhmm": "19:31",
+      "agent": "RISK",
+      "action": "SELL time stop 20m $STONK",
+      "symbol": null,
+      "reason": "SELL time stop 20m $STONK",
+      "line": "19:31 RISK: SELL time stop 20m $STONK",
+      "tag": "RISK",
+      "message": "19:31 RISK: SELL time stop 20m $STONK"
     }
   ],
   "agents": {
@@ -299464,8 +299451,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 40 pools",
-      "badge": "80 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "60 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -299480,7 +299467,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "80 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "60 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -299528,8 +299515,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -299557,8 +299544,8 @@
     }
   },
   "ticks": 177900,
-  "last_updated": "2026-12-04T19:31:26.923607+00:00",
-  "last_updated_london": "04 Dec 2026, 19:31 GMT",
+  "last_updated": "2026-12-04T19:32:06.782522+00:00",
+  "last_updated_london": "04 Dec 2026, 19:32 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -843904,13 +843891,27 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f38880"
+    },
+    {
+      "ts": "2026-12-04T19:31:42.779369+00:00",
+      "london": "04 Dec 2026, 19:31 GMT",
+      "side": "sell",
+      "symbol": "STONK",
+      "name": "STONK",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.044375693986034276,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f38881"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-04T19:31:26.923607+00:00",
-  "checked_at_london": "04 Dec 2026, 19:31 GMT",
+  "checked_at": "2026-12-04T19:32:06.782522+00:00",
+  "checked_at_london": "04 Dec 2026, 19:32 GMT",
   "near_misses": [
     {
       "symbol": "PQC",
@@ -843921,6 +843922,16 @@
       "chg_m5": 2.151,
       "vol_m5": 340.0,
       "score": 4.27
+    },
+    {
+      "symbol": "FUNNY",
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
+      "reason": "5m volume $170 under $5k",
+      "gates": 1,
+      "chg_m5": 1.35,
+      "vol_m5": 170.0,
+      "score": 1.78
     },
     {
       "symbol": "Pois",
@@ -843946,11 +843957,11 @@
       "symbol": "JESUSINU",
       "mint": "EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump",
       "link": "https://axiom.trade/meme/EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump?chain=sol",
-      "reason": "5m -30.8% outside +1% to +40%",
+      "reason": "5m -41.6% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -30.75,
-      "vol_m5": 9370.0,
-      "score": -18.53
+      "chg_m5": -41.63,
+      "vol_m5": 11402.0,
+      "score": -25.61
     },
     {
       "symbol": "mihao",
@@ -843961,16 +843972,6 @@
       "chg_m5": 1.249,
       "vol_m5": 1373.0,
       "score": 1.34
-    },
-    {
-      "symbol": "SANTA",
-      "mint": "6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump",
-      "link": "https://axiom.trade/meme/6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump?chain=sol",
-      "reason": "liquidity $24,322 under $25k \u00b7 5m volume $38 under $5k",
-      "gates": 2,
-      "chg_m5": 1.5,
-      "vol_m5": 38.0,
-      "score": 1.12
     }
   ]
 }
