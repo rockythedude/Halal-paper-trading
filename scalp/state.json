@@ -33,34 +33,6 @@
       "unrealized_pct": -0.02656542871350087
     },
     {
-      "symbol": "Pois",
-      "name": "Pois",
-      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-      "pair": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-      "link": "https://axiom.trade/meme/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump?chain=sol",
-      "dex_url": "https://www.geckoterminal.com/solana/pools/3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0020043832860368845,
-      "raw_price": 0.0019944112298874474,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-04T18:31:21.628095+00:00",
-      "opened_at_london": "04 Dec 2026, 18:31 GMT",
-      "high_water": 0.0020912639779393956,
-      "trail_armed": true,
-      "last_price": 0.0020912639779393956,
-      "last_source": "geckoterminal",
-      "reason": "BUY 10% $Pois @ 0.00200438 \u2014 5m +5.8% vol $7,778 buys 74/sells 60",
-      "hard_stop": 0.00190416412173504,
-      "take_profit": 0.0021647339489198354,
-      "trail_activate": 0.00208455861747836,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.04334534842100668
-    },
-    {
       "symbol": "Jesus",
       "name": "Jesus",
       "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
@@ -291284,15 +291256,24 @@
       "closed_at": "2026-12-04T18:31:45.626545+00:00",
       "closed_at_london": "04 Dec 2026, 18:31 GMT",
       "opened_at": "2026-12-04T18:31:21.628244+00:00"
+    },
+    {
+      "symbol": "Pois",
+      "name": "Pois",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0020043832860368845,
+      "exit_price": 0.00201388,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL trail 2.5% $Pois",
+      "closed_at": "2026-12-04T18:32:57.499987+00:00",
+      "closed_at_london": "04 Dec 2026, 18:32 GMT",
+      "opened_at": "2026-12-04T18:31:21.628095+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-04T12:30:53.031714+00:00",
-      "label": "04 Dec 2026, 12:30 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-04T12:32:07.399470+00:00",
       "label": "04 Dec 2026, 12:32 GMT",
@@ -294292,21 +294273,15 @@
       "label": "04 Dec 2026, 18:32 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-04T18:33:21.559398+00:00",
+      "label": "04 Dec 2026, 18:33 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-04T15:48:49.934422+00:00",
-      "london": "04 Dec 2026, 15:48 GMT",
-      "hhmm": "15:48",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $Jesus",
-      "symbol": null,
-      "reason": "SELL take profit +8% $Jesus",
-      "line": "15:48 EXECUTOR: SELL take profit +8% $Jesus",
-      "tag": "EXECUTOR",
-      "message": "15:48 EXECUTOR: SELL take profit +8% $Jesus"
-    },
     {
       "ts": "2026-12-04T15:49:13.857361+00:00",
       "london": "04 Dec 2026, 15:49 GMT",
@@ -299094,6 +299069,18 @@
       "line": "18:32 EXECUTOR: BUY 10% $Jesus @ 0.00112852 \u2014 5m +2.2% vol $40,782 buys 448/sells 403",
       "tag": "EXECUTOR",
       "message": "18:32 EXECUTOR: BUY 10% $Jesus @ 0.00112852 \u2014 5m +2.2% vol $40,782 buys 448/sells 403"
+    },
+    {
+      "ts": "2026-12-04T18:32:57.500048+00:00",
+      "london": "04 Dec 2026, 18:32 GMT",
+      "hhmm": "18:32",
+      "agent": "EXECUTOR",
+      "action": "SELL trail 2.5% $Pois",
+      "symbol": null,
+      "reason": "SELL trail 2.5% $Pois",
+      "line": "18:32 EXECUTOR: SELL trail 2.5% $Pois",
+      "tag": "EXECUTOR",
+      "message": "18:32 EXECUTOR: SELL trail 2.5% $Pois"
     }
   ],
   "agents": {
@@ -299166,8 +299153,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "3/6",
+      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -299195,8 +299182,8 @@
     }
   },
   "ticks": 177552,
-  "last_updated": "2026-12-04T18:32:41.481316+00:00",
-  "last_updated_london": "04 Dec 2026, 18:32 GMT",
+  "last_updated": "2026-12-04T18:33:21.559270+00:00",
+  "last_updated_london": "04 Dec 2026, 18:33 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -842828,14 +842815,38 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f38829"
+    },
+    {
+      "ts": "2026-12-04T18:32:57.499987+00:00",
+      "london": "04 Dec 2026, 18:32 GMT",
+      "side": "sell",
+      "symbol": "Pois",
+      "name": "Pois",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00201388,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f38830"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-04T18:32:41.481316+00:00",
-  "checked_at_london": "04 Dec 2026, 18:32 GMT",
+  "checked_at": "2026-12-04T18:33:21.559270+00:00",
+  "checked_at_london": "04 Dec 2026, 18:33 GMT",
   "near_misses": [
+    {
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $500 under $5k",
+      "gates": 1,
+      "chg_m5": 2.26,
+      "vol_m5": 500.0,
+      "score": 20.34
+    },
     {
       "symbol": "FIONA",
       "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
@@ -842850,11 +842861,11 @@
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $97 under $5k",
+      "reason": "5m volume $173 under $5k",
       "gates": 1,
-      "chg_m5": 2.86,
-      "vol_m5": 97.0,
-      "score": 2.68
+      "chg_m5": 2.09,
+      "vol_m5": 173.0,
+      "score": 3.37
     },
     {
       "symbol": "QI",
@@ -842867,16 +842878,6 @@
       "score": 1.9
     },
     {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $795 under $5k",
-      "gates": 1,
-      "chg_m5": 1.21,
-      "vol_m5": 795.0,
-      "score": 1.68
-    },
-    {
       "symbol": "QI",
       "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
       "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
@@ -842887,14 +842888,14 @@
       "score": -24.79
     },
     {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $510 under $5k \u00b7 buy/sell 1/1 under 1.05",
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "link": "https://axiom.trade/meme/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?chain=sol",
+      "reason": "market cap $231,587,269 outside $100k\u2013$100M \u00b7 5m +1.0% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 2.25,
-      "vol_m5": 510.0,
-      "score": 6.75
+      "chg_m5": 0.973,
+      "vol_m5": 14447.0,
+      "score": 2.24
     }
   ]
 }
