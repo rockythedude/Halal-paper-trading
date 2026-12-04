@@ -20,7 +20,7 @@
       "cost_basis": 0.0,
       "opened_at": "2026-12-04T21:54:08.277479+00:00",
       "opened_at_london": "04 Dec 2026, 21:54 GMT",
-      "high_water": 0.003931666481869512,
+      "high_water": 0.003942,
       "trail_armed": false,
       "last_price": 0.003931666481869512,
       "last_source": "geckoterminal",
@@ -31,34 +31,6 @@
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
       "unrealized_pct": 0.005395414038946278
-    },
-    {
-      "symbol": "STC",
-      "name": "STC",
-      "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
-      "pair": "EM8QBqAAi92h8PyPz1fMeyZEPnD8Rwy9uRKerMfVcnvj",
-      "link": "https://axiom.trade/meme/63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/em8qbqaai92h8pypz1fmeyzepnd8rwy9urkermfvcnvj",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0013879049999999998,
-      "raw_price": 0.001381,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-04T21:55:34.476408+00:00",
-      "opened_at_london": "04 Dec 2026, 21:55 GMT",
-      "high_water": 0.0013879049999999998,
-      "trail_armed": false,
-      "last_price": 0.00135,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $STC @ 0.0013879 \u2014 5m +1.5% vol $6,817 buys 722/sells 261",
-      "hard_stop": 0.0013185097499999999,
-      "take_profit": 0.0014989373999999998,
-      "trail_activate": 0.0014434212,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.027310947074907665
     },
     {
       "symbol": "CLAUDIA",
@@ -292589,15 +292561,24 @@
       "closed_at": "2026-12-04T21:55:34.475852+00:00",
       "closed_at_london": "04 Dec 2026, 21:55 GMT",
       "opened_at": "2026-12-04T21:52:24.420483+00:00"
+    },
+    {
+      "symbol": "STC",
+      "name": "STC",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0013879049999999998,
+      "exit_price": 0.0012338,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $STC",
+      "closed_at": "2026-12-04T21:56:38.534014+00:00",
+      "closed_at_london": "04 Dec 2026, 21:56 GMT",
+      "opened_at": "2026-12-04T21:55:34.476408+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-04T15:57:12.312021+00:00",
-      "label": "04 Dec 2026, 15:57 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-04T15:57:36.197215+00:00",
       "label": "04 Dec 2026, 15:57 GMT",
@@ -295597,21 +295578,15 @@
       "label": "04 Dec 2026, 21:56 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-04T21:56:54.380647+00:00",
+      "label": "04 Dec 2026, 21:56 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-04T17:20:23.025348+00:00",
-      "london": "04 Dec 2026, 17:20 GMT",
-      "hhmm": "17:20",
-      "agent": "EXECUTOR",
-      "action": "SELL trail 2.5% $Jesus",
-      "symbol": null,
-      "reason": "SELL trail 2.5% $Jesus",
-      "line": "17:20 EXECUTOR: SELL trail 2.5% $Jesus",
-      "tag": "EXECUTOR",
-      "message": "17:20 EXECUTOR: SELL trail 2.5% $Jesus"
-    },
     {
       "ts": "2026-12-04T17:20:23.025722+00:00",
       "london": "04 Dec 2026, 17:20 GMT",
@@ -300399,6 +300374,18 @@
       "line": "21:56 EXECUTOR: BUY 10% $CLAUDIA @ 0.0083001 \u2014 5m +1.0% vol $5,003 buys 20/sells 13",
       "tag": "EXECUTOR",
       "message": "21:56 EXECUTOR: BUY 10% $CLAUDIA @ 0.0083001 \u2014 5m +1.0% vol $5,003 buys 20/sells 13"
+    },
+    {
+      "ts": "2026-12-04T21:56:38.534068+00:00",
+      "london": "04 Dec 2026, 21:56 GMT",
+      "hhmm": "21:56",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $STC",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $STC",
+      "line": "21:56 RISK: SELL stop \u22125% $STC",
+      "tag": "RISK",
+      "message": "21:56 RISK: SELL stop \u22125% $STC"
     }
   ],
   "agents": {
@@ -300471,8 +300458,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "3/6",
+      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -300500,7 +300487,7 @@
     }
   },
   "ticks": 178741,
-  "last_updated": "2026-12-04T21:56:14.405932+00:00",
+  "last_updated": "2026-12-04T21:56:54.380525+00:00",
   "last_updated_london": "04 Dec 2026, 21:56 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -846569,24 +846556,28 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f39003"
+    },
+    {
+      "ts": "2026-12-04T21:56:38.534014+00:00",
+      "london": "04 Dec 2026, 21:56 GMT",
+      "side": "sell",
+      "symbol": "STC",
+      "name": "STC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0012338,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f39004"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-04T21:56:14.405932+00:00",
+  "checked_at": "2026-12-04T21:56:54.380525+00:00",
   "checked_at_london": "04 Dec 2026, 21:56 GMT",
   "near_misses": [
-    {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $425 under $5k",
-      "gates": 1,
-      "chg_m5": 1.82,
-      "vol_m5": 425.0,
-      "score": 3.07
-    },
     {
       "symbol": "NIO",
       "mint": "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump",
@@ -846598,14 +846589,24 @@
       "score": 2.37
     },
     {
-      "symbol": "P2Q",
-      "mint": "4qWMuGL8ue6wThd9txVVm3yZjq5vJhGFWE4aaVjjpump",
-      "link": "https://axiom.trade/meme/4qWMuGL8ue6wThd9txVVm3yZjq5vJhGFWE4aaVjjpump?chain=sol",
-      "reason": "liquidity $0 under $25k \u00b7 market cap $11,260 outside $100k\u2013$100M",
-      "gates": 2,
-      "chg_m5": 11.63,
-      "vol_m5": 14061.0,
-      "score": 35.5
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $501 under $5k",
+      "gates": 1,
+      "chg_m5": 1.0,
+      "vol_m5": 501.0,
+      "score": 1.66
+    },
+    {
+      "symbol": "STC",
+      "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+      "link": "https://axiom.trade/meme/63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump?chain=sol",
+      "reason": "5m -5.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -5.41,
+      "vol_m5": 9278.0,
+      "score": -3.81
     },
     {
       "symbol": "CARDS",
@@ -846618,6 +846619,16 @@
       "score": 3.78
     },
     {
+      "symbol": "P2Q",
+      "mint": "4qWMuGL8ue6wThd9txVVm3yZjq5vJhGFWE4aaVjjpump",
+      "link": "https://axiom.trade/meme/4qWMuGL8ue6wThd9txVVm3yZjq5vJhGFWE4aaVjjpump?chain=sol",
+      "reason": "liquidity $0 under $25k \u00b7 market cap $8,033 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 1.22,
+      "vol_m5": 12537.0,
+      "score": 3.61
+    },
+    {
       "symbol": "QI",
       "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
       "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
@@ -846626,16 +846637,6 @@
       "chg_m5": 2.348,
       "vol_m5": 2534.0,
       "score": 1.7
-    },
-    {
-      "symbol": "USELESS",
-      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-      "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol",
-      "reason": "5m volume $2,271 under $5k \u00b7 5m +0.5% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.476,
-      "vol_m5": 2271.0,
-      "score": 1.42
     }
   ]
 }
