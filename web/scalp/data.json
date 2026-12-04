@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 172042,
-  "open_count": 0,
-  "last_updated_london": "04 Dec 2026, 2:41 GMT",
-  "last_updated": "2026-12-04T02:41:30.635205+00:00",
+  "open_count": 1,
+  "last_updated_london": "04 Dec 2026, 2:42 GMT",
+  "last_updated": "2026-12-04T02:42:42.352181+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "03 Dec 2026, 20:28 GMT",
-      "value": 0.0
-    },
     {
       "label": "03 Dec 2026, 20:29 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "04 Dec 2026, 2:41 GMT",
       "value": 0.0
+    },
+    {
+      "label": "04 Dec 2026, 2:42 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "04 Dec 2026, 2:42 GMT",
+      "hhmm": "02:42",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "02:42 EXECUTOR: BUY 10% $SQI @ 0.000174769 — 5m +5.0% vol $5,959 buys 25/sells 21",
+      "message": "02:42 EXECUTOR: BUY 10% $SQI @ 0.000174769 — 5m +5.0% vol $5,959 buys 25/sells 21",
+      "symbol": null,
+      "action": "BUY 10% $SQI @ 0.000174769 — 5m +5.0% vol $5,959 buys 25/sells 21"
+    },
     {
       "ts": "04 Dec 2026, 2:41 GMT",
       "hhmm": "02:41",
@@ -2451,16 +2461,6 @@
       "message": "02:20 RISK: SELL stop −5% $QBIT",
       "symbol": null,
       "action": "SELL stop −5% $QBIT"
-    },
-    {
-      "ts": "04 Dec 2026, 2:19 GMT",
-      "hhmm": "02:19",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "02:19 EXECUTOR: SELL trail 2.5% $QI",
-      "message": "02:19 EXECUTOR: SELL trail 2.5% $QI",
-      "symbol": null,
-      "action": "SELL trail 2.5% $QI"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "58 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "78 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "58 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "78 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SQI",
+      "name": "SQI",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00017476949999999997,
+      "current_price": 0.0001739,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.00016603102499999998,
+      "trail_activate": 0.00018176028,
+      "opened_at": "04 Dec 2026, 2:42 GMT",
+      "reason": "BUY 10% $SQI @ 0.000174769 — 5m +5.0% vol $5,959 buys 25/sells 21",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f37677",
+      "time": "04 Dec 2026, 2:42 GMT",
+      "ts": "2026-12-04T02:42:42.352074+00:00",
+      "side": "buy",
+      "symbol": "SQI",
+      "name": "SQI",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00017476949999999997,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f37676",
       "time": "04 Dec 2026, 2:38 GMT",
@@ -756100,8 +756143,8 @@
     "closed_trades": 18838,
     "win_rate": 0.8176027179106062,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 37676
+    "unrealized_pnl": 0.0,
+    "fills": 37677
   },
   "ok": true,
   "totals_cumulative": {
@@ -756239,7 +756282,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "SQI",
+      "name": "SQI",
+      "price": 0.0001739,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -756322,64 +756373,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "OPCAT",
-      "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-      "link": "https://axiom.trade/meme/9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh?chain=sol",
-      "reason": "buy/sell 33/38 under 1.05",
+      "symbol": "LAC",
+      "mint": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
+      "link": "https://axiom.trade/meme/ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump?chain=sol",
+      "reason": "liquidity $24,757 under $25k",
       "gates": 1,
-      "chg_m5": 33.733,
-      "vol_m5": 5527.0,
-      "score": 32.14
-    },
-    {
-      "symbol": "SQI",
-      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-      "link": "https://axiom.trade/meme/9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump?chain=sol",
-      "reason": "buy/sell 20/20 under 1.05",
-      "gates": 1,
-      "chg_m5": 4.69,
-      "vol_m5": 5784.0,
-      "score": 12.99
-    },
-    {
-      "symbol": "PQC",
-      "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-      "link": "https://axiom.trade/meme/7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh?chain=sol",
-      "reason": "5m volume $1,659 under $5k",
-      "gates": 1,
-      "chg_m5": 2.036,
-      "vol_m5": 1659.0,
-      "score": 1.45
+      "chg_m5": 33.17,
+      "vol_m5": 15658.0,
+      "score": 40.02
     },
     {
       "symbol": "Jordglob",
       "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
       "link": "https://axiom.trade/meme/AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump?chain=sol",
-      "reason": "5m -16.8% outside +1% to +40%",
+      "reason": "5m -10.9% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -16.82,
-      "vol_m5": 70075.0,
-      "score": -21.85
+      "chg_m5": -10.93,
+      "vol_m5": 67710.0,
+      "score": -14.02
     },
     {
-      "symbol": "LAC",
-      "mint": "ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump",
-      "link": "https://axiom.trade/meme/ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump?chain=sol",
-      "reason": "liquidity $21,395 under $25k · buy/sell 148/144 under 1.05",
+      "symbol": "QI",
+      "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+      "link": "https://axiom.trade/meme/9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump?chain=sol",
+      "reason": "age 9m under 10m · 5m +54.1% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 9.48,
-      "vol_m5": 10060.0,
-      "score": 6.45
+      "chg_m5": 54.08,
+      "vol_m5": 150492.0,
+      "score": 195.1
+    },
+    {
+      "symbol": "ZCOIN",
+      "mint": "AgKvbGaNyF92F4r6qYHjuhzrNjkQmCjy3x8BVhYApump",
+      "link": "https://axiom.trade/meme/AgKvbGaNyF92F4r6qYHjuhzrNjkQmCjy3x8BVhYApump?chain=sol",
+      "reason": "buy/sell 1541/1541 under 1.05 · 5m +51.8% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 51.75,
+      "vol_m5": 101947.0,
+      "score": 155.25
+    },
+    {
+      "symbol": "AI",
+      "mint": "BULL11PUPcu8CX2UxNd9cZMvnCgkJoAu5tagxm2qa5sg",
+      "link": "https://axiom.trade/meme/BULL11PUPcu8CX2UxNd9cZMvnCgkJoAu5tagxm2qa5sg?chain=sol",
+      "reason": "age 1m under 10m · 5m volume $147 under $5k",
+      "gates": 2,
+      "chg_m5": 4.389,
+      "vol_m5": 147.0,
+      "score": 39.5
     },
     {
       "symbol": "Tesla Throne",
       "mint": "xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump",
       "link": "https://axiom.trade/meme/xJigz831dQ32DHWWwB1hcXMgYrHDbzSRUN2D6nBpump?chain=sol",
-      "reason": "liquidity $23,871 under $25k · 5m volume $3,094 under $5k",
+      "reason": "liquidity $24,278 under $25k · 5m volume $3,024 under $5k",
       "gates": 2,
-      "chg_m5": 4.12,
-      "vol_m5": 3094.0,
-      "score": 3.15
+      "chg_m5": 6.48,
+      "vol_m5": 3024.0,
+      "score": 4.84
     }
   ],
   "helius_status": "",
@@ -756387,7 +756438,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-04T02:41:30.635205+00:00",
-  "checked_at_london": "04 Dec 2026, 2:41 GMT",
+  "checked_at": "2026-12-04T02:42:42.352181+00:00",
+  "checked_at_london": "04 Dec 2026, 2:42 GMT",
   "who_we_copy": null
 }
