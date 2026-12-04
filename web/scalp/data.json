@@ -21,8 +21,8 @@
   },
   "ticks": 177755,
   "open_count": 2,
-  "last_updated_london": "04 Dec 2026, 19:08 GMT",
-  "last_updated": "2026-12-04T19:08:34.221118+00:00",
+  "last_updated_london": "04 Dec 2026, 19:09 GMT",
+  "last_updated": "2026-12-04T19:09:14.070359+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "04 Dec 2026, 13:07 GMT",
-      "value": 0.0
-    },
     {
       "label": "04 Dec 2026, 13:08 GMT",
       "value": 0.0
@@ -2058,6 +2054,10 @@
     {
       "label": "04 Dec 2026, 19:08 GMT",
       "value": 0.0
+    },
+    {
+      "label": "04 Dec 2026, 19:09 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "41 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "59 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "41 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "59 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.07818129833964149,
-      "current_price": 0.07738,
+      "current_price": 0.07745918372873162,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.010249232957994958,
+      "unrealized_pct": -0.009236411088657137,
       "hard_stop": 0.07427223342265941,
       "trail_activate": 0.08130855027322716,
       "opened_at": "04 Dec 2026, 19:06 GMT",
@@ -2604,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0018212122960006012,
-      "current_price": 0.001826,
+      "current_price": 0.0018733770949608162,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.0026288555210793874,
+      "unrealized_pct": 0.028642898510387482,
       "hard_stop": 0.001730151681200571,
       "trail_activate": 0.0018940607878406253,
       "opened_at": "04 Dec 2026, 19:06 GMT",
@@ -779688,16 +779688,16 @@
     {
       "symbol": "USELESS",
       "name": "USELESS",
-      "price": 0.07738,
+      "price": 0.07745918372873162,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     },
     {
       "symbol": "Pois",
       "name": "Pois",
-      "price": 0.001826,
+      "price": 0.0018733770949608162,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -779720,8 +779720,8 @@
     {
       "id": "main",
       "name": "Halal book",
-      "equity": 89.74,
-      "return_pct": -0.10260728999999998,
+      "equity": 89.79,
+      "return_pct": -0.10209462999999999,
       "closed_trades": 59,
       "win_rate": 0.3898305084745763,
       "realized_pnl": -9.3
@@ -779729,8 +779729,8 @@
     {
       "id": "copy",
       "name": "Copy desk",
-      "equity": 94.82,
-      "return_pct": -0.05175931000000006,
+      "equity": 94.95,
+      "return_pct": -0.050464570000000035,
       "closed_trades": 0,
       "win_rate": null,
       "realized_pnl": 0
@@ -779738,8 +779738,8 @@
     {
       "id": "meme",
       "name": "Crypto + Meme",
-      "equity": 76.34,
-      "return_pct": -0.23655935999999997,
+      "equity": 76.47,
+      "return_pct": -0.23534655999999998,
       "closed_trades": 225,
       "win_rate": 0.4444444444444444,
       "realized_pnl": -22.04
@@ -779782,54 +779782,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
+      "symbol": "QEPE",
+      "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+      "link": "https://axiom.trade/meme/9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump?chain=sol",
+      "reason": "5m volume $4,382 under $5k",
+      "gates": 1,
+      "chg_m5": 4.379,
+      "vol_m5": 4382.0,
+      "score": 7.85
+    },
+    {
+      "symbol": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol",
+      "reason": "buy/sell 30/38 under 1.05",
+      "gates": 1,
+      "chg_m5": 1.227,
+      "vol_m5": 5434.0,
+      "score": 0.3
+    },
+    {
       "symbol": "JESUSINU",
       "mint": "EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump",
       "link": "https://axiom.trade/meme/EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump?chain=sol",
-      "reason": "5m -4.5% outside +1% to +40%",
+      "reason": "5m -10.2% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -4.46,
-      "vol_m5": 10204.0,
-      "score": -2.37
+      "chg_m5": -10.17,
+      "vol_m5": 12249.0,
+      "score": -5.49
     },
     {
-      "symbol": "NAUGHTY",
-      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
-      "reason": "liquidity $23,420 under $25k · 5m volume $35 under $5k",
+      "symbol": "OPCAT",
+      "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+      "link": "https://axiom.trade/meme/9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh?chain=sol",
+      "reason": "5m volume $1,359 under $5k · buy/sell 8/9 under 1.05",
       "gates": 2,
-      "chg_m5": 3.12,
-      "vol_m5": 35.0,
-      "score": 2.81
+      "chg_m5": 12.135,
+      "vol_m5": 1359.0,
+      "score": 10.09
     },
     {
-      "symbol": "FUNNY",
-      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $99 under $5k · 5m +0.5% outside +1% to +40%",
+      "symbol": "ACT",
+      "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+      "link": "https://axiom.trade/meme/GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump?chain=sol",
+      "reason": "5m volume $2,200 under $5k · 5m +0.6% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.53,
-      "vol_m5": 99.0,
-      "score": 0.49
+      "chg_m5": 0.553,
+      "vol_m5": 2200.0,
+      "score": 1.86
     },
     {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "link": "https://axiom.trade/meme/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump?chain=sol",
-      "reason": "5m volume $208 under $5k · 5m -0.2% outside +1% to +40%",
+      "symbol": "Warren",
+      "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "link": "https://axiom.trade/meme/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4?chain=sol",
+      "reason": "5m volume $448 under $5k · 5m +0.7% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.22,
-      "vol_m5": 208.0,
-      "score": -0.11
-    },
-    {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $4,241 under $5k · 5m -5.9% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -5.86,
-      "vol_m5": 4241.0,
-      "score": -46.88
+      "chg_m5": 0.666,
+      "vol_m5": 448.0,
+      "score": 1.51
     }
   ],
   "helius_status": "",
@@ -779837,7 +779847,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-04T19:08:34.221118+00:00",
-  "checked_at_london": "04 Dec 2026, 19:08 GMT",
+  "checked_at": "2026-12-04T19:09:14.070359+00:00",
+  "checked_at_london": "04 Dec 2026, 19:09 GMT",
   "who_we_copy": null
 }
