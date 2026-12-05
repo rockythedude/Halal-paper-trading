@@ -21,8 +21,8 @@
   },
   "ticks": 183700,
   "open_count": 2,
-  "last_updated_london": "05 Dec 2026, 11:59 GMT",
-  "last_updated": "2026-12-05T11:59:31.901077+00:00",
+  "last_updated_london": "05 Dec 2026, 12:00 GMT",
+  "last_updated": "2026-12-05T12:00:11.970193+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "05 Dec 2026, 6:07 GMT",
-      "value": 0.0
-    },
     {
       "label": "05 Dec 2026, 6:08 GMT",
       "value": 0.0
@@ -2058,6 +2054,10 @@
     {
       "label": "05 Dec 2026, 11:59 GMT",
       "value": 0.0
+    },
+    {
+      "label": "05 Dec 2026, 12:00 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "59 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "41 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "59 pairs · 1 passed liquidity, age, and 5m momentum",
-      "badge": "1 passed",
+      "activity": "41 pairs · 0 passed liquidity, age, and 5m momentum",
+      "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0031488522819626222,
-      "current_price": 0.0031263958951641773,
+      "current_price": 0.003116,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.007131610119369691,
+      "unrealized_pct": -0.010433097211580256,
       "hard_stop": 0.002991409667864491,
       "trail_activate": 0.003274806373241127,
       "opened_at": "05 Dec 2026, 11:51 GMT",
@@ -2604,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0009163117337167608,
-      "current_price": 0.0009117529688723989,
+      "current_price": 0.0009167,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.004975124378109319,
+      "unrealized_pct": 0.00042372728510664537,
       "hard_stop": 0.0008704961470309227,
       "trail_activate": 0.0009529642030654313,
       "opened_at": "05 Dec 2026, 11:59 GMT",
@@ -798088,16 +798088,16 @@
     {
       "symbol": "QI",
       "name": "QI",
-      "price": 0.0031263958951641773,
+      "price": 0.003116,
       "change_pct": null,
-      "source": "geckoterminal"
+      "source": "dexscreener"
     },
     {
       "symbol": "P=NIS",
       "name": "P=NIS",
-      "price": 0.0009117529688723989,
+      "price": 0.0009167,
       "change_pct": null,
-      "source": "geckoterminal"
+      "source": "dexscreener"
     }
   ],
   "desk": "axiom",
@@ -798182,64 +798182,24 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "QI",
-      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-      "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
-      "reason": "5m volume $1,333 under $5k",
-      "gates": 1,
-      "chg_m5": 1.48,
-      "vol_m5": 1333.0,
-      "score": 3.67
-    },
-    {
-      "symbol": "ZEC",
-      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-      "link": "https://axiom.trade/meme/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol",
-      "reason": "5m +0.6% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 0.572,
-      "vol_m5": 27671.0,
-      "score": 0.84
-    },
-    {
       "symbol": "DOOMER",
       "mint": "2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump",
       "link": "https://axiom.trade/meme/2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump?chain=sol",
-      "reason": "liquidity $13,342 under $25k · market cap $49,642 outside $100k–$100M",
+      "reason": "liquidity $12,292 under $25k · market cap $42,520 outside $100k–$100M",
       "gates": 2,
-      "chg_m5": 35.9,
-      "vol_m5": 5329.0,
-      "score": 137.07
-    },
-    {
-      "symbol": "USELESS",
-      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-      "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol",
-      "reason": "5m volume $2,144 under $5k · 5m +0.6% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.631,
-      "vol_m5": 2144.0,
-      "score": 1.84
+      "chg_m5": 1.35,
+      "vol_m5": 5228.0,
+      "score": 4.65
     },
     {
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $159 under $5k · 5m +0.7% outside +1% to +40%",
+      "reason": "5m volume $152 under $5k · 5m +0.8% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.71,
-      "vol_m5": 159.0,
-      "score": 1.45
-    },
-    {
-      "symbol": "ACT",
-      "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-      "link": "https://axiom.trade/meme/GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump?chain=sol",
-      "reason": "5m volume $1,881 under $5k · 5m -0.0% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -0.033,
-      "vol_m5": 1881.0,
-      "score": -0.05
+      "chg_m5": 0.79,
+      "vol_m5": 152.0,
+      "score": 1.55
     }
   ],
   "helius_status": "",
@@ -798247,7 +798207,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-05T11:59:31.901077+00:00",
-  "checked_at_london": "05 Dec 2026, 11:59 GMT",
+  "checked_at": "2026-12-05T12:00:11.970193+00:00",
+  "checked_at_london": "05 Dec 2026, 12:00 GMT",
   "who_we_copy": null
 }
