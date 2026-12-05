@@ -20,7 +20,7 @@
       "cost_basis": 0.0,
       "opened_at": "2026-12-05T20:31:12.505665+00:00",
       "opened_at_london": "05 Dec 2026, 20:31 GMT",
-      "high_water": 0.004165932833736222,
+      "high_water": 0.00417,
       "trail_armed": false,
       "last_price": 0.004086618057798884,
       "last_source": "geckoterminal",
@@ -31,34 +31,6 @@
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
       "unrealized_pct": 0.0015484297230312638
-    },
-    {
-      "symbol": "QXM",
-      "name": "QXM",
-      "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
-      "pair": "hSYPiehruupYbHk9usxZWG8iZwk566qu5ePmVrknw3W",
-      "link": "https://axiom.trade/meme/HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/hsypiehruupybhk9usxzwg8izwk566qu5epmvrknw3w",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.00016321199999999998,
-      "raw_price": 0.0001624,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-05T20:32:08.327060+00:00",
-      "opened_at_london": "05 Dec 2026, 20:32 GMT",
-      "high_water": 0.0001701,
-      "trail_armed": true,
-      "last_price": 0.0001701,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $QXM @ 0.000163212 \u2014 5m +8.5% vol $51,195 buys 993/sells 220",
-      "hard_stop": 0.00015505139999999996,
-      "take_profit": 0.00017626896,
-      "trail_activate": 0.00016974048,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.042202779207411334
     }
   ],
   "closed_trades": [
@@ -301006,15 +300978,24 @@
       "closed_at": "2026-12-05T20:31:12.505190+00:00",
       "closed_at_london": "05 Dec 2026, 20:31 GMT",
       "opened_at": "2026-12-05T20:25:54.100706+00:00"
+    },
+    {
+      "symbol": "QXM",
+      "name": "QXM",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.00016321199999999998,
+      "exit_price": 0.0001431805,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $QXM",
+      "closed_at": "2026-12-05T20:35:35.121050+00:00",
+      "closed_at_london": "05 Dec 2026, 20:35 GMT",
+      "opened_at": "2026-12-05T20:32:08.327060+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-05T14:44:54.172303+00:00",
-      "label": "05 Dec 2026, 14:44 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-05T14:46:08.031403+00:00",
       "label": "05 Dec 2026, 14:46 GMT",
@@ -304014,21 +303995,15 @@
       "label": "05 Dec 2026, 20:35 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-05T20:35:43.056868+00:00",
+      "label": "05 Dec 2026, 20:35 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-05T13:50:56.499461+00:00",
-      "london": "05 Dec 2026, 13:50 GMT",
-      "hhmm": "13:50",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 3 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 3 open, equity $0.00",
-      "line": "13:50 LOGGER: run complete \u2014 29 polls, 3 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "13:50 LOGGER: run complete \u2014 29 polls, 3 open, equity $0.00"
-    },
     {
       "ts": "2026-12-05T13:53:50.848876+00:00",
       "london": "05 Dec 2026, 13:53 GMT",
@@ -308816,6 +308791,18 @@
       "line": "20:32 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
       "tag": "LOGGER",
       "message": "20:32 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
+    },
+    {
+      "ts": "2026-12-05T20:35:35.121106+00:00",
+      "london": "05 Dec 2026, 20:35 GMT",
+      "hhmm": "20:35",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $QXM",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $QXM",
+      "line": "20:35 RISK: SELL stop \u22125% $QXM",
+      "tag": "RISK",
+      "message": "20:35 RISK: SELL stop \u22125% $QXM"
     }
   ],
   "agents": {
@@ -308888,8 +308875,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -308917,7 +308904,7 @@
     }
   },
   "ticks": 186745,
-  "last_updated": "2026-12-05T20:35:03.052968+00:00",
+  "last_updated": "2026-12-05T20:35:43.056747+00:00",
   "last_updated_london": "05 Dec 2026, 20:35 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -870736,14 +870723,38 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f40128"
+    },
+    {
+      "ts": "2026-12-05T20:35:35.121050+00:00",
+      "london": "05 Dec 2026, 20:35 GMT",
+      "side": "sell",
+      "symbol": "QXM",
+      "name": "QXM",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0001431805,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f40129"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-05T20:35:03.052968+00:00",
+  "checked_at": "2026-12-05T20:35:43.056747+00:00",
   "checked_at_london": "05 Dec 2026, 20:35 GMT",
   "near_misses": [
+    {
+      "symbol": "QXM",
+      "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+      "link": "https://axiom.trade/meme/HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump?chain=sol",
+      "reason": "liquidity $23,745 under $25k",
+      "gates": 1,
+      "chg_m5": 7.61,
+      "vol_m5": 42694.0,
+      "score": 33.11
+    },
     {
       "symbol": "FEPE",
       "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
@@ -870765,16 +870776,6 @@
       "score": 1.16
     },
     {
-      "symbol": "FUNNY",
-      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $67 under $5k",
-      "gates": 1,
-      "chg_m5": 1.86,
-      "vol_m5": 67.0,
-      "score": 0.87
-    },
-    {
       "symbol": "CLAUDIA",
       "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
       "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
@@ -870785,6 +870786,16 @@
       "score": 1.26
     },
     {
+      "symbol": "OMNI",
+      "mint": "5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump",
+      "link": "https://axiom.trade/meme/5GDX5fJTQns4arM1J94wjxdA8KXFsV5qW46MLFpHpump?chain=sol",
+      "reason": "5m volume $40 under $5k \u00b7 buy/sell 1/1 under 1.05",
+      "gates": 2,
+      "chg_m5": 4.6,
+      "vol_m5": 40.0,
+      "score": 1.15
+    },
+    {
       "symbol": "mihao",
       "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
       "link": "https://axiom.trade/meme/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?chain=sol",
@@ -870793,16 +870804,6 @@
       "chg_m5": 0.782,
       "vol_m5": 648.0,
       "score": 0.86
-    },
-    {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $22 under $5k \u00b7 buy/sell 2/2 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.88,
-      "vol_m5": 22.0,
-      "score": 0.47
     }
   ]
 }
