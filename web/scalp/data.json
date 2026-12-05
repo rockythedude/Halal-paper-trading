@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8268843208383716,
-  "wins": 16412,
+  "win_rate": 0.8268930424706534,
+  "wins": 16413,
   "losses": 3436,
-  "closed_trades": 19848,
+  "closed_trades": 19849,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 183033,
-  "open_count": 1,
-  "last_updated_london": "05 Dec 2026, 10:05 GMT",
-  "last_updated": "2026-12-05T10:05:33.801542+00:00",
+  "open_count": 0,
+  "last_updated_london": "05 Dec 2026, 10:06 GMT",
+  "last_updated": "2026-12-05T10:06:13.674117+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "05 Dec 2026, 4:14 GMT",
-      "value": 0.0
-    },
     {
       "label": "05 Dec 2026, 4:14 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "05 Dec 2026, 10:05 GMT",
       "value": 0.0
+    },
+    {
+      "label": "05 Dec 2026, 10:06 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "05 Dec 2026, 10:06 GMT",
+      "hhmm": "10:06",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "10:06 EXECUTOR: SELL trail 2.5% $P=NIS",
+      "message": "10:06 EXECUTOR: SELL trail 2.5% $P=NIS",
+      "symbol": null,
+      "action": "SELL trail 2.5% $P=NIS"
+    },
     {
       "ts": "05 Dec 2026, 10:04 GMT",
       "hhmm": "10:04",
@@ -2451,16 +2461,6 @@
       "message": "08:42 RISK: SELL stop −5% $P=NIS",
       "symbol": null,
       "action": "SELL stop −5% $P=NIS"
-    },
-    {
-      "ts": "05 Dec 2026, 8:42 GMT",
-      "hhmm": "08:42",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "08:42 EXECUTOR: BUY 10% $P=NIS @ 0.000634896 — 5m +2.2% vol $7,769 buys 76/sells 30",
-      "message": "08:42 EXECUTOR: BUY 10% $P=NIS @ 0.000634896 — 5m +2.2% vol $7,769 buys 76/sells 30",
-      "symbol": null,
-      "action": "BUY 10% $P=NIS @ 0.000634896 — 5m +2.2% vol $7,769 buys 76/sells 30"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
-      "badge": "78 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "58 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "78 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "58 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,31 +2573,28 @@
       "open_positions": 0
     }
   ],
-  "positions": [
+  "positions": [],
+  "fills": [
     {
+      "id": "f39698",
+      "time": "05 Dec 2026, 10:06 GMT",
+      "ts": "2026-12-05T10:06:05.663643+00:00",
+      "side": "sell",
       "symbol": "P=NIS",
       "name": "P=NIS",
       "asset_class": "crypto",
-      "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.0006941675363501663,
-      "current_price": 0.0007210845269311351,
-      "change_pct": null,
-      "price_source": "geckoterminal",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.038775928247083424,
-      "hard_stop": 0.000659459159532658,
-      "trail_activate": 0.000721934237804173,
-      "opened_at": "05 Dec 2026, 9:52 GMT",
-      "reason": "BUY 10% $P=NIS @ 0.000694168 — 5m +7.9% vol $33,897 buys 310/sells 248",
-      "score": null,
+      "price": 0.0007174791042964795,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
       "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump?chain=sol"
-    }
-  ],
-  "fills": [
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f39697",
       "time": "05 Dec 2026, 9:57 GMT",
@@ -796540,11 +796537,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 19848,
-    "win_rate": 0.8268843208383716,
+    "closed_trades": 19849,
+    "win_rate": 0.8268930424706534,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0.0,
-    "fills": 39697
+    "unrealized_pnl": 0,
+    "fills": 39698
   },
   "ok": true,
   "totals_cumulative": {
@@ -796682,15 +796679,7 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [
-    {
-      "symbol": "P=NIS",
-      "name": "P=NIS",
-      "price": 0.0007210845269311351,
-      "change_pct": null,
-      "source": "geckoterminal"
-    }
-  ],
+  "ticker": [],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -796738,8 +796727,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 49.36,
-      "return_pct": -0.50635257,
+      "equity": 49.35,
+      "return_pct": -0.5064513,
       "closed_trades": 1230,
       "win_rate": 0.33658536585365856,
       "realized_pnl": -50.64
@@ -796758,8 +796747,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 19848,
-      "win_rate": 0.8268843208383716,
+      "closed_trades": 19849,
+      "win_rate": 0.8268930424706534,
       "realized_pnl": -100.0
     }
   ],
@@ -796773,24 +796762,54 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
+      "symbol": "P=NIS",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "link": "https://axiom.trade/meme/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump?chain=sol",
+      "reason": "buy/sell 98/108 under 1.05",
+      "gates": 1,
+      "chg_m5": 4.763,
+      "vol_m5": 13908.0,
+      "score": 5.8
+    },
+    {
       "symbol": "QI",
       "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
       "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
-      "reason": "5m volume $1,149 under $5k",
+      "reason": "5m volume $1,203 under $5k",
       "gates": 1,
-      "chg_m5": 5.233,
-      "vol_m5": 1149.0,
-      "score": 8.29
+      "chg_m5": 4.046,
+      "vol_m5": 1203.0,
+      "score": 4.46
     },
     {
-      "symbol": "NAUGHTY",
-      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
-      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
-      "reason": "liquidity $19,608 under $25k · 5m volume $55 under $5k",
+      "symbol": "ZEC",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "link": "https://axiom.trade/meme/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol",
+      "reason": "5m -0.1% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -0.13,
+      "vol_m5": 47101.0,
+      "score": -0.12
+    },
+    {
+      "symbol": "USELESS",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol",
+      "reason": "5m volume $2,401 under $5k · 5m +0.9% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 2.3,
-      "vol_m5": 55.0,
-      "score": 1.12
+      "chg_m5": 0.924,
+      "vol_m5": 2401.0,
+      "score": 5.52
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "link": "https://axiom.trade/meme/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?chain=sol",
+      "reason": "market cap $217,571,346 outside $100k–$100M · 5m +0.5% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.535,
+      "vol_m5": 14474.0,
+      "score": 2.69
     },
     {
       "symbol": "CATE",
@@ -796801,36 +796820,6 @@
       "chg_m5": 0.114,
       "vol_m5": 1693.0,
       "score": 0.98
-    },
-    {
-      "symbol": "QI",
-      "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
-      "link": "https://axiom.trade/meme/9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump?chain=sol",
-      "reason": "5m volume $2,587 under $5k · 5m +0.8% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.753,
-      "vol_m5": 2587.0,
-      "score": 0.92
-    },
-    {
-      "symbol": "TRUMP",
-      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-      "link": "https://axiom.trade/meme/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?chain=sol",
-      "reason": "market cap $217,088,527 outside $100k–$100M · 5m +0.3% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.312,
-      "vol_m5": 11261.0,
-      "score": 0.86
-    },
-    {
-      "symbol": "ACT",
-      "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-      "link": "https://axiom.trade/meme/GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump?chain=sol",
-      "reason": "5m volume $2,770 under $5k · 5m +0.1% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.113,
-      "vol_m5": 2770.0,
-      "score": 0.42
     }
   ],
   "helius_status": "",
@@ -796838,7 +796827,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-05T10:05:33.801542+00:00",
-  "checked_at_london": "05 Dec 2026, 10:05 GMT",
+  "checked_at": "2026-12-05T10:06:13.674117+00:00",
+  "checked_at_london": "05 Dec 2026, 10:06 GMT",
   "who_we_copy": null
 }
