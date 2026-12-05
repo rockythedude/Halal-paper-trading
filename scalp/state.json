@@ -298880,12 +298880,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-05T09:37:24.672964+00:00",
-      "label": "05 Dec 2026, 9:37 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-05T09:38:04.549100+00:00",
       "label": "05 Dec 2026, 9:38 GMT",
       "equity": 0.0,
@@ -301884,21 +301878,15 @@
       "label": "05 Dec 2026, 15:28 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-05T15:28:57.804183+00:00",
+      "label": "05 Dec 2026, 15:28 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-05T05:02:47.136859+00:00",
-      "london": "05 Dec 2026, 5:02 GMT",
-      "hhmm": "05:02",
-      "agent": "RISK",
-      "action": "SELL stop \u22125% $Jesus",
-      "symbol": null,
-      "reason": "SELL stop \u22125% $Jesus",
-      "line": "05:02 RISK: SELL stop \u22125% $Jesus",
-      "tag": "RISK",
-      "message": "05:02 RISK: SELL stop \u22125% $Jesus"
-    },
     {
       "ts": "2026-12-05T05:02:54.941147+00:00",
       "london": "05 Dec 2026, 5:02 GMT",
@@ -306686,6 +306674,18 @@
       "line": "15:25 EXECUTOR: BUY 10% $P=NIS @ 0.000809942 \u2014 5m +4.3% vol $12,371 buys 74/sells 68",
       "tag": "EXECUTOR",
       "message": "15:25 EXECUTOR: BUY 10% $P=NIS @ 0.000809942 \u2014 5m +4.3% vol $12,371 buys 74/sells 68"
+    },
+    {
+      "ts": "2026-12-05T15:28:57.804084+00:00",
+      "london": "05 Dec 2026, 15:28 GMT",
+      "hhmm": "15:28",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 2 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 2 open, equity $0.00",
+      "line": "15:28 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "15:28 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
     }
   ],
   "agents": {
@@ -306786,8 +306786,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 184918,
-  "last_updated": "2026-12-05T15:28:33.906223+00:00",
+  "ticks": 184947,
+  "last_updated": "2026-12-05T15:28:57.800696+00:00",
   "last_updated_london": "05 Dec 2026, 15:28 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -306806,12 +306806,12 @@
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 19922
+    "traded": 19923
   },
   "totals_cumulative": {
-    "scanned": 184918,
+    "scanned": 184947,
     "killed": 0,
-    "traded": 19922
+    "traded": 19923
   },
   "paper_money": true,
   "fills": [
@@ -864635,28 +864635,38 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-05T15:28:33.906223+00:00",
+  "checked_at": "2026-12-05T15:28:57.800696+00:00",
   "checked_at_london": "05 Dec 2026, 15:28 GMT",
   "near_misses": [
     {
       "symbol": "XMAS",
       "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
       "link": "https://axiom.trade/meme/4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump?chain=sol",
-      "reason": "5m volume $1,028 under $5k",
+      "reason": "5m volume $1,057 under $5k",
       "gates": 1,
-      "chg_m5": 2.18,
-      "vol_m5": 1028.0,
-      "score": 10.61
+      "chg_m5": 4.25,
+      "vol_m5": 1057.0,
+      "score": 26.43
+    },
+    {
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $2 under $5k \u00b7 5m +0.0% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.01,
+      "vol_m5": 2.0,
+      "score": 0.01
     },
     {
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $13 under $5k",
-      "gates": 1,
-      "chg_m5": 1.05,
-      "vol_m5": 13.0,
-      "score": 5.12
+      "reason": "5m volume $17 under $5k \u00b7 5m -0.8% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.8,
+      "vol_m5": 17.0,
+      "score": -4.73
     }
   ]
 }
