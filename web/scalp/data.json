@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 185469,
-  "open_count": 1,
+  "open_count": 2,
   "last_updated_london": "05 Dec 2026, 17:00 GMT",
-  "last_updated": "2026-12-05T17:00:03.396723+00:00",
+  "last_updated": "2026-12-05T17:00:43.385678+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "05 Dec 2026, 11:09 GMT",
-      "value": 0.0
-    },
     {
       "label": "05 Dec 2026, 11:10 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "05 Dec 2026, 17:00 GMT",
       "value": 0.0
+    },
+    {
+      "label": "05 Dec 2026, 17:00 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "05 Dec 2026, 17:00 GMT",
+      "hhmm": "17:00",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "17:00 EXECUTOR: BUY 10% $STONK @ 0.0446353 — 5m +1.3% vol $5,620 buys 37/sells 21",
+      "message": "17:00 EXECUTOR: BUY 10% $STONK @ 0.0446353 — 5m +1.3% vol $5,620 buys 37/sells 21",
+      "symbol": null,
+      "action": "BUY 10% $STONK @ 0.0446353 — 5m +1.3% vol $5,620 buys 37/sells 21"
+    },
     {
       "ts": "05 Dec 2026, 16:58 GMT",
       "hhmm": "16:58",
@@ -2451,16 +2461,6 @@
       "message": "16:09 EXECUTOR: BUY 10% $QI @ 0.00250475 — 5m +6.4% vol $5,253 buys 381/sells 245",
       "symbol": null,
       "action": "BUY 10% $QI @ 0.00250475 — 5m +6.4% vol $5,253 buys 381/sells 245"
-    },
-    {
-      "ts": "05 Dec 2026, 16:08 GMT",
-      "hhmm": "16:08",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "16:08 LOGGER: run complete — 29 polls, 0 open, equity $0.00",
-      "message": "16:08 LOGGER: run complete — 29 polls, 0 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 0 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 783.9221288117462,
-      "current_price": 798.4819932648566,
+      "current_price": 804.5073851250758,
       "change_pct": null,
       "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.018573100462388803,
+      "unrealized_pct": 0.026259312700525728,
       "hard_stop": 744.7260223711589,
       "trail_activate": 815.2790139642161,
       "opened_at": "05 Dec 2026, 16:43 GMT",
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol"
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.044635332983388634,
+      "current_price": 0.04441326665013795,
+      "change_pct": null,
+      "price_source": "geckoterminal",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.0424035663342192,
+      "trail_activate": 0.04642074630272418,
+      "opened_at": "05 Dec 2026, 17:00 GMT",
+      "reason": "BUY 10% $STONK @ 0.0446353 — 5m +1.3% vol $5,620 buys 37/sells 21",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f39886",
+      "time": "05 Dec 2026, 17:00 GMT",
+      "ts": "2026-12-05T17:00:27.387740+00:00",
+      "side": "buy",
+      "symbol": "STONK",
+      "name": "STONK",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.044635332983388634,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f39885",
       "time": "05 Dec 2026, 16:58 GMT",
@@ -800304,7 +800346,7 @@
     "win_rate": 0.8277003309597833,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 39885
+    "fills": 39886
   },
   "ok": true,
   "totals_cumulative": {
@@ -800446,7 +800488,14 @@
     {
       "symbol": "ZEC",
       "name": "ZEC",
-      "price": 798.4819932648566,
+      "price": 804.5073851250758,
+      "change_pct": null,
+      "source": "geckoterminal"
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK",
+      "price": 0.04441326665013795,
       "change_pct": null,
       "source": "geckoterminal"
     }
@@ -800499,7 +800548,7 @@
       "id": "btc",
       "name": "BTC Scalper",
       "equity": 48.03,
-      "return_pct": -0.51973836,
+      "return_pct": -0.51972643,
       "closed_trades": 1271,
       "win_rate": 0.33752950432730133,
       "realized_pnl": -51.94
@@ -800536,31 +800585,21 @@
       "symbol": "P=U55Y",
       "mint": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
       "link": "https://axiom.trade/meme/4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump?chain=sol",
-      "reason": "5m volume $4,519 under $5k",
+      "reason": "5m volume $4,047 under $5k",
       "gates": 1,
-      "chg_m5": 12.12,
-      "vol_m5": 4519.0,
-      "score": 9.09
-    },
-    {
-      "symbol": "QI",
-      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-      "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
-      "reason": "5m volume $981 under $5k",
-      "gates": 1,
-      "chg_m5": 2.957,
-      "vol_m5": 981.0,
-      "score": 6.44
+      "chg_m5": 12.79,
+      "vol_m5": 4047.0,
+      "score": 9.59
     },
     {
       "symbol": "JOB",
       "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
       "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m volume $1,898 under $5k",
+      "reason": "5m volume $2,619 under $5k",
       "gates": 1,
-      "chg_m5": 2.64,
-      "vol_m5": 1898.0,
-      "score": 3.8
+      "chg_m5": 3.647,
+      "vol_m5": 2619.0,
+      "score": 7.72
     },
     {
       "symbol": "ACT",
@@ -800576,21 +800615,31 @@
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $23 under $5k",
+      "reason": "5m volume $18 under $5k",
       "gates": 1,
-      "chg_m5": 1.42,
-      "vol_m5": 23.0,
-      "score": 2.14
+      "chg_m5": 1.38,
+      "vol_m5": 18.0,
+      "score": 1.67
     },
     {
       "symbol": "CATE",
       "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
       "link": "https://axiom.trade/meme/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump?chain=sol",
-      "reason": "5m volume $730 under $5k",
+      "reason": "5m volume $1,817 under $5k",
       "gates": 1,
-      "chg_m5": 1.015,
-      "vol_m5": 730.0,
-      "score": 0.37
+      "chg_m5": 1.26,
+      "vol_m5": 1817.0,
+      "score": 1.03
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "link": "https://axiom.trade/meme/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN?chain=sol",
+      "reason": "market cap $210,417,662 outside $100k–$100M",
+      "gates": 1,
+      "chg_m5": 1.339,
+      "vol_m5": 5721.0,
+      "score": 0.8
     }
   ],
   "helius_status": "",
@@ -800598,7 +800647,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-05T17:00:03.396723+00:00",
+  "checked_at": "2026-12-05T17:00:43.385678+00:00",
   "checked_at_london": "05 Dec 2026, 17:00 GMT",
   "who_we_copy": null
 }
