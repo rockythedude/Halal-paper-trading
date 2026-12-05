@@ -5,34 +5,6 @@
   "equity": 0.0,
   "positions": [
     {
-      "symbol": "Pois",
-      "name": "Pois",
-      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-      "pair": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-      "link": "https://axiom.trade/meme/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump?chain=sol",
-      "dex_url": "https://www.geckoterminal.com/solana/pools/3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0016512487918690774,
-      "raw_price": 0.0016430336237503258,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-05T02:03:54.228786+00:00",
-      "opened_at_london": "05 Dec 2026, 2:03 GMT",
-      "high_water": 0.0017478751528504878,
-      "trail_armed": true,
-      "last_price": 0.0017478751528504878,
-      "last_source": "geckoterminal",
-      "reason": "BUY 10% $Pois @ 0.00165125 \u2014 5m +1.2% vol $5,116 buys 34/sells 22",
-      "hard_stop": 0.0015686863522756235,
-      "take_profit": 0.0017833486952186037,
-      "trail_activate": 0.0017172987435438406,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.05851714257549112
-    },
-    {
       "symbol": "ZEC",
       "name": "ZEC",
       "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -294164,15 +294136,24 @@
       "closed_at": "2026-12-05T02:12:56.208139+00:00",
       "closed_at_london": "05 Dec 2026, 2:12 GMT",
       "opened_at": "2026-12-05T02:10:54.032107+00:00"
+    },
+    {
+      "symbol": "Pois",
+      "name": "Pois",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0016512487918690774,
+      "exit_price": 0.00168553,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL trail 2.5% $Pois",
+      "closed_at": "2026-12-05T02:13:12.513718+00:00",
+      "closed_at_london": "05 Dec 2026, 2:13 GMT",
+      "opened_at": "2026-12-05T02:03:54.228786+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-04T20:19:34.602455+00:00",
-      "label": "04 Dec 2026, 20:19 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-04T20:19:58.603972+00:00",
       "label": "04 Dec 2026, 20:19 GMT",
@@ -297172,21 +297153,15 @@
       "label": "05 Dec 2026, 2:13 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-05T02:13:43.995125+00:00",
+      "label": "05 Dec 2026, 2:13 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-04T19:40:16.393720+00:00",
-      "london": "04 Dec 2026, 19:40 GMT",
-      "hhmm": "19:40",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 3 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 3 open, equity $0.00",
-      "line": "19:40 LOGGER: run complete \u2014 29 polls, 3 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "19:40 LOGGER: run complete \u2014 29 polls, 3 open, equity $0.00"
-    },
     {
       "ts": "2026-12-04T19:41:19.695465+00:00",
       "london": "04 Dec 2026, 19:41 GMT",
@@ -301974,6 +301949,18 @@
       "line": "02:13 EXECUTOR: BUY 10% $USELESS @ 0.0674126 \u2014 5m +1.9% vol $5,979 buys 43/sells 2",
       "tag": "EXECUTOR",
       "message": "02:13 EXECUTOR: BUY 10% $USELESS @ 0.0674126 \u2014 5m +1.9% vol $5,979 buys 43/sells 2"
+    },
+    {
+      "ts": "2026-12-05T02:13:12.513772+00:00",
+      "london": "05 Dec 2026, 2:13 GMT",
+      "hhmm": "02:13",
+      "agent": "EXECUTOR",
+      "action": "SELL trail 2.5% $Pois",
+      "symbol": null,
+      "reason": "SELL trail 2.5% $Pois",
+      "line": "02:13 EXECUTOR: SELL trail 2.5% $Pois",
+      "tag": "EXECUTOR",
+      "message": "02:13 EXECUTOR: SELL trail 2.5% $Pois"
     }
   ],
   "agents": {
@@ -301998,8 +301985,8 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "60 pairs \u00b7 1 passed liquidity, age, and 5m momentum",
-      "badge": "1 passed",
+      "activity": "60 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -302046,8 +302033,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "3/6",
+      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -302075,7 +302062,7 @@
     }
   },
   "ticks": 180249,
-  "last_updated": "2026-12-05T02:13:03.987908+00:00",
+  "last_updated": "2026-12-05T02:13:43.995015+00:00",
   "last_updated_london": "05 Dec 2026, 2:13 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -851084,12 +851071,26 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f39213"
+    },
+    {
+      "ts": "2026-12-05T02:13:12.513718+00:00",
+      "london": "05 Dec 2026, 2:13 GMT",
+      "side": "sell",
+      "symbol": "Pois",
+      "name": "Pois",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00168553,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f39214"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-05T02:13:03.987908+00:00",
+  "checked_at": "2026-12-05T02:13:43.995015+00:00",
   "checked_at_london": "05 Dec 2026, 2:13 GMT",
   "near_misses": [
     {
@@ -851136,21 +851137,21 @@
       "symbol": "P=NIS",
       "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
       "link": "https://axiom.trade/meme/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump?chain=sol",
-      "reason": "5m -28.1% outside +1% to +40%",
+      "reason": "5m -22.0% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -28.1,
-      "vol_m5": 107768.0,
-      "score": -29.83
+      "chg_m5": -22.02,
+      "vol_m5": 97841.0,
+      "score": -23.08
     },
     {
       "symbol": "P=SSY",
       "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
       "link": "https://axiom.trade/meme/9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump?chain=sol",
-      "reason": "5m -10.2% outside +1% to +40%",
+      "reason": "5m -25.2% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -10.24,
-      "vol_m5": 10549.0,
-      "score": -30.88
+      "chg_m5": -25.17,
+      "vol_m5": 8462.0,
+      "score": -66.86
     }
   ]
 }
