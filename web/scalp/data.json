@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 190457,
-  "open_count": 0,
-  "last_updated_london": "06 Dec 2026, 7:01 GMT",
-  "last_updated": "2026-12-06T07:01:54.286163+00:00",
+  "open_count": 1,
+  "last_updated_london": "06 Dec 2026, 7:02 GMT",
+  "last_updated": "2026-12-06T07:02:34.345322+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "06 Dec 2026, 1:12 GMT",
-      "value": 0.0
-    },
     {
       "label": "06 Dec 2026, 1:12 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "06 Dec 2026, 7:01 GMT",
       "value": 0.0
+    },
+    {
+      "label": "06 Dec 2026, 7:02 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "06 Dec 2026, 7:02 GMT",
+      "hhmm": "07:02",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "07:02 EXECUTOR: BUY 10% $Pinu @ 0.000180397 — 5m +1.6% vol $7,916 buys 186/sells 130",
+      "message": "07:02 EXECUTOR: BUY 10% $Pinu @ 0.000180397 — 5m +1.6% vol $7,916 buys 186/sells 130",
+      "symbol": null,
+      "action": "BUY 10% $Pinu @ 0.000180397 — 5m +1.6% vol $7,916 buys 186/sells 130"
+    },
     {
       "ts": "06 Dec 2026, 6:59 GMT",
       "hhmm": "06:59",
@@ -2451,16 +2461,6 @@
       "message": "06:06 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "06 Dec 2026, 6:06 GMT",
-      "hhmm": "06:06",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "06:06 RISK: SELL stop −5% $Pinu",
-      "message": "06:06 RISK: SELL stop −5% $Pinu",
-      "symbol": null,
-      "action": "SELL stop −5% $Pinu"
     }
   ],
   "agents": [
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "Pinu",
+      "name": "Pinu",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00018039749999999998,
+      "current_price": 0.0001771,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.01827907814687002,
+      "hard_stop": 0.00017137762499999998,
+      "trail_activate": 0.0001876134,
+      "opened_at": "06 Dec 2026, 7:02 GMT",
+      "reason": "BUY 10% $Pinu @ 0.000180397 — 5m +1.6% vol $7,916 buys 186/sells 130",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f40755",
+      "time": "06 Dec 2026, 7:02 GMT",
+      "ts": "2026-12-06T07:02:02.308370+00:00",
+      "side": "buy",
+      "symbol": "Pinu",
+      "name": "Pinu",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00018039749999999998,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f40754",
       "time": "06 Dec 2026, 6:58 GMT",
@@ -817660,8 +817703,8 @@
     "closed_trades": 20377,
     "win_rate": 0.8313785149923933,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 40754
+    "unrealized_pnl": 0.0,
+    "fills": 40755
   },
   "ok": true,
   "totals_cumulative": {
@@ -817799,7 +817842,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "Pinu",
+      "name": "Pinu",
+      "price": 0.0001771,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -817882,24 +817933,24 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "Pinu",
-      "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
-      "link": "https://axiom.trade/meme/GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump?chain=sol",
-      "reason": "5m -3.4% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -3.38,
-      "vol_m5": 6165.0,
-      "score": -1.5
+      "symbol": "PMC",
+      "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "link": "https://axiom.trade/meme/GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump?chain=sol",
+      "reason": "5m volume $4,189 under $5k · buy/sell 462/649 under 1.05",
+      "gates": 2,
+      "chg_m5": 6.12,
+      "vol_m5": 4189.0,
+      "score": 3.57
     },
     {
-      "symbol": "ZEPE",
-      "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
-      "link": "https://axiom.trade/meme/64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump?chain=sol",
-      "reason": "liquidity $21,579 under $25k · market cap $79,020 outside $100k–$100M",
+      "symbol": "QUANTONK",
+      "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+      "link": "https://axiom.trade/meme/2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump?chain=sol",
+      "reason": "liquidity $24,663 under $25k · 5m volume $3,338 under $5k",
       "gates": 2,
-      "chg_m5": 16.12,
-      "vol_m5": 16844.0,
-      "score": 51.46
+      "chg_m5": 1.19,
+      "vol_m5": 3338.0,
+      "score": 2.63
     },
     {
       "symbol": "MoonBoy",
@@ -817912,24 +817963,24 @@
       "score": 0.07
     },
     {
+      "symbol": "BULLEN",
+      "mint": "BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN",
+      "link": "https://axiom.trade/meme/BULLENxRbvuwjo4DLBKBbh23cNQ4ZbpDeQKuoVXL7exN?chain=sol",
+      "reason": "5m volume $0 under $5k · 5m -0.3% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.31,
+      "vol_m5": null,
+      "score": -0.93
+    },
+    {
       "symbol": "qrBTC",
       "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
       "link": "https://axiom.trade/meme/DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump?chain=sol",
-      "reason": "5m volume $1,680 under $5k · 5m -1.7% outside +1% to +40%",
+      "reason": "5m volume $1,495 under $5k · 5m -1.7% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -1.7,
-      "vol_m5": 1680.0,
-      "score": -2.29
-    },
-    {
-      "symbol": "POGE",
-      "mint": "7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump",
-      "link": "https://axiom.trade/meme/7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump?chain=sol",
-      "reason": "liquidity $21,975 under $25k · 5m -11.5% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -11.47,
-      "vol_m5": 20700.0,
-      "score": -13.13
+      "chg_m5": -1.74,
+      "vol_m5": 1495.0,
+      "score": -2.21
     }
   ],
   "helius_status": "",
@@ -817937,7 +817988,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-06T07:01:54.286163+00:00",
-  "checked_at_london": "06 Dec 2026, 7:01 GMT",
+  "checked_at": "2026-12-06T07:02:34.345322+00:00",
+  "checked_at_london": "06 Dec 2026, 7:02 GMT",
   "who_we_copy": null
 }
