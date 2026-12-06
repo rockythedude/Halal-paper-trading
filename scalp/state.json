@@ -305989,15 +305989,24 @@
       "closed_at": "2026-12-06T08:33:03.559996+00:00",
       "closed_at_london": "06 Dec 2026, 8:33 GMT",
       "opened_at": "2026-12-06T08:27:00.500241+00:00"
+    },
+    {
+      "symbol": "PMC",
+      "name": "PMC",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0006075224999999999,
+      "exit_price": 0.0005654585,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $PMC",
+      "closed_at": "2026-12-06T08:37:36.824401+00:00",
+      "closed_at_london": "06 Dec 2026, 8:37 GMT",
+      "opened_at": "2026-12-06T08:37:04.943694+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-06T02:47:42.202339+00:00",
-      "label": "06 Dec 2026, 2:47 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-06T02:48:22.086803+00:00",
       "label": "06 Dec 2026, 2:48 GMT",
@@ -308997,33 +309006,15 @@
       "label": "06 Dec 2026, 8:36 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T08:37:36.824856+00:00",
+      "label": "06 Dec 2026, 8:37 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-06T01:23:14.674667+00:00",
-      "london": "06 Dec 2026, 1:23 GMT",
-      "hhmm": "01:23",
-      "agent": "EXECUTOR",
-      "action": "BUY 10% $TENDIES @ 0.00036783 \u2014 5m +20.2% vol $39,642 buys 650/sells 394",
-      "symbol": null,
-      "reason": "BUY 10% $TENDIES @ 0.00036783 \u2014 5m +20.2% vol $39,642 buys 650/sells 394",
-      "line": "01:23 EXECUTOR: BUY 10% $TENDIES @ 0.00036783 \u2014 5m +20.2% vol $39,642 buys 650/sells 394",
-      "tag": "EXECUTOR",
-      "message": "01:23 EXECUTOR: BUY 10% $TENDIES @ 0.00036783 \u2014 5m +20.2% vol $39,642 buys 650/sells 394"
-    },
-    {
-      "ts": "2026-12-06T01:24:50.648245+00:00",
-      "london": "06 Dec 2026, 1:24 GMT",
-      "hhmm": "01:24",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $TENDIES",
-      "symbol": null,
-      "reason": "SELL take profit +8% $TENDIES",
-      "line": "01:24 EXECUTOR: SELL take profit +8% $TENDIES",
-      "tag": "EXECUTOR",
-      "message": "01:24 EXECUTOR: SELL take profit +8% $TENDIES"
-    },
     {
       "ts": "2026-12-06T01:24:50.648699+00:00",
       "london": "06 Dec 2026, 1:24 GMT",
@@ -313799,6 +313790,30 @@
       "line": "08:33 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
       "tag": "LOGGER",
       "message": "08:33 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
+    },
+    {
+      "ts": "2026-12-06T08:37:04.943749+00:00",
+      "london": "06 Dec 2026, 8:37 GMT",
+      "hhmm": "08:37",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $PMC @ 0.000607522 \u2014 5m +1.5% vol $5,030 buys 906/sells 353",
+      "symbol": null,
+      "reason": "BUY 10% $PMC @ 0.000607522 \u2014 5m +1.5% vol $5,030 buys 906/sells 353",
+      "line": "08:37 EXECUTOR: BUY 10% $PMC @ 0.000607522 \u2014 5m +1.5% vol $5,030 buys 906/sells 353",
+      "tag": "EXECUTOR",
+      "message": "08:37 EXECUTOR: BUY 10% $PMC @ 0.000607522 \u2014 5m +1.5% vol $5,030 buys 906/sells 353"
+    },
+    {
+      "ts": "2026-12-06T08:37:36.824453+00:00",
+      "london": "06 Dec 2026, 8:37 GMT",
+      "hhmm": "08:37",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $PMC",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $PMC",
+      "line": "08:37 RISK: SELL stop \u22125% $PMC",
+      "tag": "RISK",
+      "message": "08:37 RISK: SELL stop \u22125% $PMC"
     }
   ],
   "agents": {
@@ -313807,8 +313822,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 38 tokens \u00b7 GeckoTerminal 20 pools",
-      "badge": "57 pairs",
+      "activity": "DexScreener 38 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "37 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -313823,7 +313838,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "57 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "37 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -313900,8 +313915,8 @@
     }
   },
   "ticks": 191008,
-  "last_updated": "2026-12-06T08:36:56.840322+00:00",
-  "last_updated_london": "06 Dec 2026, 8:36 GMT",
+  "last_updated": "2026-12-06T08:37:36.824777+00:00",
+  "last_updated_london": "06 Dec 2026, 8:37 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -885099,73 +885114,71 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f40798"
+    },
+    {
+      "ts": "2026-12-06T08:37:04.943694+00:00",
+      "london": "06 Dec 2026, 8:37 GMT",
+      "side": "buy",
+      "symbol": "PMC",
+      "name": "PMC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0006075224999999999,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f40799"
+    },
+    {
+      "ts": "2026-12-06T08:37:36.824401+00:00",
+      "london": "06 Dec 2026, 8:37 GMT",
+      "side": "sell",
+      "symbol": "PMC",
+      "name": "PMC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0005654585,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f40800"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T08:36:56.840322+00:00",
-  "checked_at_london": "06 Dec 2026, 8:36 GMT",
+  "checked_at": "2026-12-06T08:37:36.824777+00:00",
+  "checked_at_london": "06 Dec 2026, 8:37 GMT",
   "near_misses": [
     {
-      "symbol": "P=NIS",
-      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
-      "link": "https://axiom.trade/meme/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump?chain=sol",
-      "reason": "5m volume $3,877 under $5k",
+      "symbol": "PMC",
+      "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "link": "https://axiom.trade/meme/GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump?chain=sol",
+      "reason": "5m -5.1% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 7.927,
-      "vol_m5": 3877.0,
-      "score": 13.93
+      "chg_m5": -5.1,
+      "vol_m5": 5772.0,
+      "score": -10.36
     },
     {
-      "symbol": "JOB",
-      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m volume $4,163 under $5k",
-      "gates": 1,
-      "chg_m5": 1.771,
-      "vol_m5": 4163.0,
-      "score": 3.14
-    },
-    {
-      "symbol": "QAURA",
-      "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
-      "link": "https://axiom.trade/meme/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump?chain=sol",
-      "reason": "5m volume $747 under $5k",
-      "gates": 1,
-      "chg_m5": 1.428,
-      "vol_m5": 747.0,
-      "score": 1.81
-    },
-    {
-      "symbol": "FEPE",
-      "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
-      "link": "https://axiom.trade/meme/5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump?chain=sol",
-      "reason": "5m volume $263 under $5k",
-      "gates": 1,
-      "chg_m5": 1.169,
-      "vol_m5": 263.0,
-      "score": 0.85
-    },
-    {
-      "symbol": "mihao",
-      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "link": "https://axiom.trade/meme/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump?chain=sol",
-      "reason": "5m -2.5% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -2.549,
-      "vol_m5": 5614.0,
-      "score": -22.94
-    },
-    {
-      "symbol": "ELFONT",
-      "mint": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump",
-      "link": "https://axiom.trade/meme/GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump?chain=sol",
-      "reason": "liquidity $18,471 under $25k \u00b7 market cap $74,458 outside $100k\u2013$100M",
+      "symbol": "QUANTONK",
+      "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
+      "link": "https://axiom.trade/meme/2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump?chain=sol",
+      "reason": "liquidity $21,349 under $25k \u00b7 5m volume $1,278 under $5k",
       "gates": 2,
-      "chg_m5": 1.17,
-      "vol_m5": 30615.0,
-      "score": 2.08
+      "chg_m5": 2.89,
+      "vol_m5": 1278.0,
+      "score": 6.04
+    },
+    {
+      "symbol": "FUNNY",
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
+      "reason": "5m volume $40 under $5k \u00b7 buy/sell 131/126 under 1.05",
+      "gates": 2,
+      "chg_m5": 2.16,
+      "vol_m5": 40.0,
+      "score": 0.75
     }
   ]
 }
