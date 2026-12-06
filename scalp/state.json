@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "LAURA",
-      "name": "LAURA",
-      "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
-      "pair": "GuQsbRtgjucbFG21wyvHMAC9zTPSdPJsHS96XoLHt2Rt",
-      "link": "https://axiom.trade/meme/3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/guqsbrtgjucbfg21wyvhmac9ztpsdpjshs96xolht2rt",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.00023848649999999997,
-      "raw_price": 0.0002373,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-06T21:44:14.572065+00:00",
-      "opened_at_london": "06 Dec 2026, 21:44 GMT",
-      "high_water": 0.0002451,
-      "trail_armed": false,
-      "last_price": 0.0002451,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $LAURA @ 0.000238486 \u2014 5m +2.8% vol $24,460 buys 360/sells 286",
-      "hard_stop": 0.00022656217499999995,
-      "take_profit": 0.00025756541999999997,
-      "trail_activate": 0.00024802596,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.027731129434999557
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -310713,15 +310684,24 @@
       "closed_at": "2026-12-06T21:45:10.503760+00:00",
       "closed_at_london": "06 Dec 2026, 21:45 GMT",
       "opened_at": "2026-12-06T21:40:29.897337+00:00"
+    },
+    {
+      "symbol": "LAURA",
+      "name": "LAURA",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.00023848649999999997,
+      "exit_price": 0.00025671,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL take profit +8% $LAURA",
+      "closed_at": "2026-12-06T21:45:18.433025+00:00",
+      "closed_at_london": "06 Dec 2026, 21:45 GMT",
+      "opened_at": "2026-12-06T21:44:14.572065+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-06T15:54:24.079785+00:00",
-      "label": "06 Dec 2026, 15:54 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-06T15:55:27.537591+00:00",
       "label": "06 Dec 2026, 15:55 GMT",
@@ -313721,21 +313701,15 @@
       "label": "06 Dec 2026, 21:45 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T21:45:50.505726+00:00",
+      "label": "06 Dec 2026, 21:45 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-06T16:43:06.225433+00:00",
-      "london": "06 Dec 2026, 16:43 GMT",
-      "hhmm": "16:43",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 1 open, equity $0.00",
-      "line": "16:43 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "16:43 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00"
-    },
     {
       "ts": "2026-12-06T16:44:26.392443+00:00",
       "london": "06 Dec 2026, 16:44 GMT",
@@ -318523,6 +318497,18 @@
       "line": "21:45 EXECUTOR: SELL take profit +8% $Blip",
       "tag": "EXECUTOR",
       "message": "21:45 EXECUTOR: SELL take profit +8% $Blip"
+    },
+    {
+      "ts": "2026-12-06T21:45:18.433072+00:00",
+      "london": "06 Dec 2026, 21:45 GMT",
+      "hhmm": "21:45",
+      "agent": "EXECUTOR",
+      "action": "SELL take profit +8% $LAURA",
+      "symbol": null,
+      "reason": "SELL take profit +8% $LAURA",
+      "line": "21:45 EXECUTOR: SELL take profit +8% $LAURA",
+      "tag": "EXECUTOR",
+      "message": "21:45 EXECUTOR: SELL take profit +8% $LAURA"
     }
   ],
   "agents": {
@@ -318531,8 +318517,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
-      "badge": "41 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "57 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -318547,7 +318533,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "41 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "57 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -318595,8 +318581,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -318624,7 +318610,7 @@
     }
   },
   "ticks": 195677,
-  "last_updated": "2026-12-06T21:45:10.504050+00:00",
+  "last_updated": "2026-12-06T21:45:50.505621+00:00",
   "last_updated_london": "06 Dec 2026, 21:45 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -898601,73 +898587,87 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f41425"
+    },
+    {
+      "ts": "2026-12-06T21:45:18.433025+00:00",
+      "london": "06 Dec 2026, 21:45 GMT",
+      "side": "sell",
+      "symbol": "LAURA",
+      "name": "LAURA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00025671,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f41426"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T21:45:10.504050+00:00",
+  "checked_at": "2026-12-06T21:45:50.505621+00:00",
   "checked_at_london": "06 Dec 2026, 21:45 GMT",
   "near_misses": [
     {
       "symbol": "QBTC",
       "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
       "link": "https://axiom.trade/meme/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump?chain=sol",
-      "reason": "5m volume $1,339 under $5k",
+      "reason": "5m volume $1,945 under $5k",
       "gates": 1,
-      "chg_m5": 10.08,
-      "vol_m5": 1339.0,
-      "score": 10.72
+      "chg_m5": 2.15,
+      "vol_m5": 1945.0,
+      "score": 2.96
     },
     {
-      "symbol": "Blip",
-      "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-      "link": "https://axiom.trade/meme/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump?chain=sol",
-      "reason": "5m volume $2,848 under $5k",
+      "symbol": "LAURA",
+      "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
+      "link": "https://axiom.trade/meme/3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump?chain=sol",
+      "reason": "5m +0.1% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 5.29,
-      "vol_m5": 2848.0,
-      "score": 7.55
+      "chg_m5": 0.12,
+      "vol_m5": 13981.0,
+      "score": 0.03
+    },
+    {
+      "symbol": "MEMESTONK",
+      "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "link": "https://axiom.trade/meme/CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump?chain=sol",
+      "reason": "5m -13.2% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -13.246,
+      "vol_m5": 8670.0,
+      "score": -25.06
+    },
+    {
+      "symbol": "qrBTC",
+      "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+      "link": "https://axiom.trade/meme/DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump?chain=sol",
+      "reason": "5m -8.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -8.359,
+      "vol_m5": 18965.0,
+      "score": -26.29
     },
     {
       "symbol": "VEE2",
       "mint": "BCxcMGm48WrXJeRV9PpsWn8xne3cS5FXpYLdp6bXNsMU",
       "link": "https://axiom.trade/meme/BCxcMGm48WrXJeRV9PpsWn8xne3cS5FXpYLdp6bXNsMU?chain=sol",
-      "reason": "liquidity $0 under $25k \u00b7 market cap $32,555 outside $100k\u2013$100M",
+      "reason": "liquidity $0 under $25k \u00b7 market cap $28,268 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 36.51,
-      "vol_m5": 5790.0,
-      "score": 212.97
+      "chg_m5": 16.33,
+      "vol_m5": 8788.0,
+      "score": 95.18
     },
     {
       "symbol": "s/acc",
       "mint": "3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump",
       "link": "https://axiom.trade/meme/3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump?chain=sol",
-      "reason": "liquidity $18,445 under $25k \u00b7 market cap $79,769 outside $100k\u2013$100M",
+      "reason": "liquidity $17,887 under $25k \u00b7 market cap $75,042 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 35.58,
-      "vol_m5": 39773.0,
-      "score": 80.2
-    },
-    {
-      "symbol": "NYAN",
-      "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump",
-      "link": "https://axiom.trade/meme/9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump?chain=sol",
-      "reason": "5m volume $50 under $5k \u00b7 5m +0.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.17,
-      "vol_m5": 50.0,
-      "score": 1.53
-    },
-    {
-      "symbol": "QROLL",
-      "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
-      "link": "https://axiom.trade/meme/Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump?chain=sol",
-      "reason": "5m volume $2,006 under $5k \u00b7 buy/sell 28/34 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.35,
-      "vol_m5": 2006.0,
-      "score": 0.97
+      "chg_m5": 12.31,
+      "vol_m5": 34307.0,
+      "score": 24.05
     }
   ]
 }
