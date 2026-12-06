@@ -302978,12 +302978,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-05T18:22:48.370222+00:00",
-      "label": "05 Dec 2026, 18:22 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-05T18:23:28.327884+00:00",
       "label": "05 Dec 2026, 18:23 GMT",
       "equity": 0.0,
@@ -305982,21 +305976,15 @@
       "label": "06 Dec 2026, 0:13 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T00:13:24.259279+00:00",
+      "label": "06 Dec 2026, 0:13 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-05T19:23:34.496371+00:00",
-      "london": "05 Dec 2026, 19:23 GMT",
-      "hhmm": "19:23",
-      "agent": "RISK",
-      "action": "SELL stop \u22125% $P=U55Y",
-      "symbol": null,
-      "reason": "SELL stop \u22125% $P=U55Y",
-      "line": "19:23 RISK: SELL stop \u22125% $P=U55Y",
-      "tag": "RISK",
-      "message": "19:23 RISK: SELL stop \u22125% $P=U55Y"
-    },
     {
       "ts": "2026-12-05T19:23:58.480388+00:00",
       "london": "05 Dec 2026, 19:23 GMT",
@@ -310784,6 +310772,18 @@
       "line": "00:11 RISK: SELL time stop 20m $Fartcoin",
       "tag": "RISK",
       "message": "00:11 RISK: SELL time stop 20m $Fartcoin"
+    },
+    {
+      "ts": "2026-12-06T00:13:24.259161+00:00",
+      "london": "06 Dec 2026, 0:13 GMT",
+      "hhmm": "00:13",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 0 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 0 open, equity $0.00",
+      "line": "00:13 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "00:13 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
     }
   ],
   "agents": {
@@ -310884,8 +310884,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 188021,
-  "last_updated": "2026-12-06T00:13:00.177316+00:00",
+  "ticks": 188050,
+  "last_updated": "2026-12-06T00:13:24.256053+00:00",
   "last_updated_london": "06 Dec 2026, 0:13 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -310907,7 +310907,7 @@
     "traded": 20198
   },
   "totals_cumulative": {
-    "scanned": 188021,
+    "scanned": 188050,
     "killed": 0,
     "traded": 20198
   },
@@ -876461,28 +876461,38 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T00:13:00.177316+00:00",
+  "checked_at": "2026-12-06T00:13:24.256053+00:00",
   "checked_at_london": "06 Dec 2026, 0:13 GMT",
   "near_misses": [
     {
-      "symbol": "XMAS",
-      "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-      "link": "https://axiom.trade/meme/4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump?chain=sol",
-      "reason": "5m volume $625 under $5k",
-      "gates": 1,
-      "chg_m5": 1.52,
-      "vol_m5": 625.0,
-      "score": 1.25
+      "symbol": "NAUGHTY",
+      "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+      "link": "https://axiom.trade/meme/24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump?chain=sol",
+      "reason": "liquidity $20,862 under $25k \u00b7 5m volume $39 under $5k",
+      "gates": 2,
+      "chg_m5": 2.5,
+      "vol_m5": 39.0,
+      "score": 6.25
+    },
+    {
+      "symbol": "MoonBoy",
+      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
+      "reason": "5m volume $11 under $5k \u00b7 5m -0.1% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.06,
+      "vol_m5": 11.0,
+      "score": -0.04
     },
     {
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $95 under $5k \u00b7 5m -2.2% outside +1% to +40%",
+      "reason": "5m volume $89 under $5k \u00b7 5m -2.1% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -2.23,
-      "vol_m5": 95.0,
-      "score": -1.01
+      "chg_m5": -2.06,
+      "vol_m5": 89.0,
+      "score": -0.9
     }
   ]
 }
