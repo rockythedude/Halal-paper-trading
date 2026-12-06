@@ -306188,12 +306188,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-06T04:53:01.779997+00:00",
-      "label": "06 Dec 2026, 4:53 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-06T04:54:12.920269+00:00",
       "label": "06 Dec 2026, 4:54 GMT",
       "equity": 0.0,
@@ -309190,6 +309184,12 @@
     {
       "ts": "2026-12-06T10:43:23.616837+00:00",
       "label": "06 Dec 2026, 10:43 GMT",
+      "equity": 0.0,
+      "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T10:44:03.622710+00:00",
+      "label": "06 Dec 2026, 10:44 GMT",
       "equity": 0.0,
       "cash": 0.0
     }
@@ -314002,8 +314002,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
-      "badge": "40 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "60 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -314018,7 +314018,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "40 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "60 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -314095,8 +314095,8 @@
     }
   },
   "ticks": 191762,
-  "last_updated": "2026-12-06T10:43:23.616720+00:00",
-  "last_updated_london": "06 Dec 2026, 10:43 GMT",
+  "last_updated": "2026-12-06T10:44:03.622606+00:00",
+  "last_updated_london": "06 Dec 2026, 10:44 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -885663,9 +885663,29 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T10:43:23.616720+00:00",
-  "checked_at_london": "06 Dec 2026, 10:43 GMT",
+  "checked_at": "2026-12-06T10:44:03.622606+00:00",
+  "checked_at_london": "06 Dec 2026, 10:44 GMT",
   "near_misses": [
+    {
+      "symbol": "FUNNY",
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
+      "reason": "5m volume $145 under $5k",
+      "gates": 1,
+      "chg_m5": 2.4,
+      "vol_m5": 145.0,
+      "score": 3.66
+    },
+    {
+      "symbol": "QI",
+      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
+      "reason": "5m volume $289 under $5k",
+      "gates": 1,
+      "chg_m5": 1.301,
+      "vol_m5": 289.0,
+      "score": 1.85
+    },
     {
       "symbol": "CBUCKS",
       "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -885677,14 +885697,34 @@
       "score": 1.36
     },
     {
-      "symbol": "MoonBoy",
-      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
-      "reason": "5m volume $32 under $5k \u00b7 no 5m change",
+      "symbol": "MEMESTONK",
+      "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "link": "https://axiom.trade/meme/CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump?chain=sol",
+      "reason": "5m -2.5% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -2.533,
+      "vol_m5": 6669.0,
+      "score": -7.99
+    },
+    {
+      "symbol": "Dopameme",
+      "mint": "HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump",
+      "link": "https://axiom.trade/meme/HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump?chain=sol",
+      "reason": "liquidity $10,845 under $25k \u00b7 market cap $33,078 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": null,
-      "vol_m5": 32.0,
-      "score": 0.0
+      "chg_m5": 12.37,
+      "vol_m5": 7645.0,
+      "score": 46.13
+    },
+    {
+      "symbol": "USELESS",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol",
+      "reason": "5m volume $4,491 under $5k \u00b7 5m +0.6% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.614,
+      "vol_m5": 4491.0,
+      "score": 1.15
     }
   ]
 }
