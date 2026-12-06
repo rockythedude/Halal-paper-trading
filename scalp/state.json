@@ -304342,12 +304342,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-05T21:09:29.249815+00:00",
-      "label": "05 Dec 2026, 21:09 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-05T21:10:09.295282+00:00",
       "label": "05 Dec 2026, 21:10 GMT",
       "equity": 0.0,
@@ -307346,21 +307340,15 @@
       "label": "06 Dec 2026, 3:00 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T03:00:30.132550+00:00",
+      "label": "06 Dec 2026, 3:00 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-05T21:56:06.811076+00:00",
-      "london": "05 Dec 2026, 21:56 GMT",
-      "hhmm": "21:56",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 1 open, equity $0.00",
-      "line": "21:56 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "21:56 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00"
-    },
     {
       "ts": "2026-12-05T21:57:13.924898+00:00",
       "london": "05 Dec 2026, 21:57 GMT",
@@ -312148,6 +312136,18 @@
       "line": "02:56 RISK: SELL stop \u22125% $GBTC",
       "tag": "RISK",
       "message": "02:56 RISK: SELL stop \u22125% $GBTC"
+    },
+    {
+      "ts": "2026-12-06T03:00:30.132443+00:00",
+      "london": "06 Dec 2026, 3:00 GMT",
+      "hhmm": "03:00",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 1 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 1 open, equity $0.00",
+      "line": "03:00 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "03:00 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00"
     }
   ],
   "agents": {
@@ -312248,8 +312248,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 189007,
-  "last_updated": "2026-12-06T03:00:06.131696+00:00",
+  "ticks": 189036,
+  "last_updated": "2026-12-06T03:00:30.128979+00:00",
   "last_updated_london": "06 Dec 2026, 3:00 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -312268,12 +312268,12 @@
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 20286
+    "traded": 20288
   },
   "totals_cumulative": {
-    "scanned": 189007,
+    "scanned": 189036,
     "killed": 0,
-    "traded": 20286
+    "traded": 20288
   },
   "paper_money": true,
   "fills": [
@@ -880331,7 +880331,7 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T03:00:06.131696+00:00",
+  "checked_at": "2026-12-06T03:00:30.128979+00:00",
   "checked_at_london": "06 Dec 2026, 3:00 GMT",
   "near_misses": [
     {
@@ -880355,24 +880355,34 @@
       "score": 2.12
     },
     {
+      "symbol": "FUNNY",
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
+      "reason": "5m volume $20 under $5k",
+      "gates": 1,
+      "chg_m5": 1.25,
+      "vol_m5": 20.0,
+      "score": 0.69
+    },
+    {
       "symbol": "GBTC",
       "mint": "Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump",
       "link": "https://axiom.trade/meme/Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump?chain=sol",
-      "reason": "5m -14.2% outside +1% to +40%",
+      "reason": "5m -12.6% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -14.15,
-      "vol_m5": 10790.0,
-      "score": -10.61
+      "chg_m5": -12.56,
+      "vol_m5": 6942.0,
+      "score": -9.42
     },
     {
       "symbol": "Terminal",
       "mint": "termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY",
       "link": "https://axiom.trade/meme/termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY?chain=sol",
-      "reason": "liquidity $0 under $25k \u00b7 market cap $17,234 outside $100k\u2013$100M",
+      "reason": "liquidity $0 under $25k \u00b7 market cap $16,611 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 26.73,
-      "vol_m5": 8833.0,
-      "score": 102.06
+      "chg_m5": 22.4,
+      "vol_m5": 8489.0,
+      "score": 86.83
     },
     {
       "symbol": "STRK",
@@ -880383,16 +880393,6 @@
       "chg_m5": 4.301,
       "vol_m5": 584.0,
       "score": 5.55
-    },
-    {
-      "symbol": "MoonBoy",
-      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
-      "reason": "5m volume $227 under $5k \u00b7 5m +0.6% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.55,
-      "vol_m5": 227.0,
-      "score": 1.71
     }
   ]
 }
