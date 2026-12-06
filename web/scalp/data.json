@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 194024,
-  "open_count": 0,
-  "last_updated_london": "06 Dec 2026, 17:06 GMT",
-  "last_updated": "2026-12-06T17:06:34.595937+00:00",
+  "open_count": 1,
+  "last_updated_london": "06 Dec 2026, 17:07 GMT",
+  "last_updated": "2026-12-06T17:07:14.520040+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "06 Dec 2026, 11:17 GMT",
-      "value": 0.0
-    },
     {
       "label": "06 Dec 2026, 11:17 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "06 Dec 2026, 17:06 GMT",
       "value": 0.0
+    },
+    {
+      "label": "06 Dec 2026, 17:07 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "06 Dec 2026, 17:06 GMT",
+      "hhmm": "17:06",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "17:06 EXECUTOR: BUY 10% $Blip @ 0.000676687 — 5m +14.0% vol $6,999 buys 36/sells 31",
+      "message": "17:06 EXECUTOR: BUY 10% $Blip @ 0.000676687 — 5m +14.0% vol $6,999 buys 36/sells 31",
+      "symbol": null,
+      "action": "BUY 10% $Blip @ 0.000676687 — 5m +14.0% vol $6,999 buys 36/sells 31"
+    },
     {
       "ts": "06 Dec 2026, 17:06 GMT",
       "hhmm": "17:06",
@@ -2451,16 +2461,6 @@
       "message": "16:31 EXECUTOR: BUY 10% $Blip @ 0.000549433 — 5m +19.3% vol $20,650 buys 246/sells 161",
       "symbol": null,
       "action": "BUY 10% $Blip @ 0.000549433 — 5m +19.3% vol $20,650 buys 246/sells 161"
-    },
-    {
-      "ts": "06 Dec 2026, 16:31 GMT",
-      "hhmm": "16:31",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "16:31 EXECUTOR: SELL take profit +8% $Blip",
-      "message": "16:31 EXECUTOR: SELL take profit +8% $Blip",
-      "symbol": null,
-      "action": "SELL take profit +8% $Blip"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "39 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "56 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "39 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "56 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "Blip",
+      "name": "Blip",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0006766874621841198,
+      "current_price": 0.0006733208578946466,
+      "change_pct": null,
+      "price_source": "geckoterminal",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.0006428530890749138,
+      "trail_activate": 0.0007037549606714846,
+      "opened_at": "06 Dec 2026, 17:06 GMT",
+      "reason": "BUY 10% $Blip @ 0.000676687 — 5m +14.0% vol $6,999 buys 36/sells 31",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f41101",
+      "time": "06 Dec 2026, 17:06 GMT",
+      "ts": "2026-12-06T17:06:42.515888+00:00",
+      "side": "buy",
+      "symbol": "Blip",
+      "name": "Blip",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0006766874621841198,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f41100",
       "time": "06 Dec 2026, 17:06 GMT",
@@ -824580,8 +824623,8 @@
     "closed_trades": 20550,
     "win_rate": 0.8327980535279805,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 41100
+    "unrealized_pnl": 0.0,
+    "fills": 41101
   },
   "ok": true,
   "totals_cumulative": {
@@ -824719,7 +824762,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "Blip",
+      "name": "Blip",
+      "price": 0.0006733208578946466,
+      "change_pct": null,
+      "source": "geckoterminal"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -824805,41 +824856,61 @@
       "symbol": "FUNNY",
       "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $601 under $5k",
+      "reason": "5m volume $641 under $5k",
       "gates": 1,
-      "chg_m5": 3.4,
-      "vol_m5": 601.0,
-      "score": 11.2
+      "chg_m5": 3.87,
+      "vol_m5": 641.0,
+      "score": 12.89
     },
     {
-      "symbol": "QROLL",
-      "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
-      "link": "https://axiom.trade/meme/Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump?chain=sol",
-      "reason": "5m +0.4% outside +1% to +40%",
+      "symbol": "P=NIS",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "link": "https://axiom.trade/meme/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump?chain=sol",
+      "reason": "5m volume $299 under $5k",
       "gates": 1,
-      "chg_m5": 0.37,
-      "vol_m5": 5909.0,
-      "score": 0.7
+      "chg_m5": 1.938,
+      "vol_m5": 299.0,
+      "score": 1.83
+    },
+    {
+      "symbol": "TEST",
+      "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+      "link": "https://axiom.trade/meme/Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump?chain=sol",
+      "reason": "5m volume $902 under $5k",
+      "gates": 1,
+      "chg_m5": 3.529,
+      "vol_m5": 902.0,
+      "score": 1.54
     },
     {
       "symbol": "CBUCKS",
       "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $1 under $5k",
+      "reason": "5m volume $5 under $5k",
       "gates": 1,
       "chg_m5": 1.69,
-      "vol_m5": 1.0,
-      "score": 0.63
+      "vol_m5": 5.0,
+      "score": 0.84
     },
     {
-      "symbol": "MoonBoy",
-      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
-      "reason": "5m volume $244 under $5k · 5m -0.7% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -0.68,
-      "vol_m5": 244.0,
-      "score": -0.93
+      "symbol": "QI",
+      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "link": "https://axiom.trade/meme/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ?chain=sol",
+      "reason": "5m volume $66 under $5k",
+      "gates": 1,
+      "chg_m5": 1.14,
+      "vol_m5": 66.0,
+      "score": 0.57
+    },
+    {
+      "symbol": "QROLL",
+      "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
+      "link": "https://axiom.trade/meme/Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump?chain=sol",
+      "reason": "5m -1.6% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -1.58,
+      "vol_m5": 6453.0,
+      "score": -3.01
     }
   ],
   "helius_status": "",
@@ -824847,7 +824918,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-06T17:06:34.595937+00:00",
-  "checked_at_london": "06 Dec 2026, 17:06 GMT",
+  "checked_at": "2026-12-06T17:07:14.520040+00:00",
+  "checked_at_london": "06 Dec 2026, 17:07 GMT",
   "who_we_copy": null
 }
