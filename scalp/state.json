@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "Pinu",
-      "name": "Pinu",
-      "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
-      "pair": "GmQMjy9xxGJ5YbpFdppA7v5jdPcd5WHdSB6X8FjnNV2b",
-      "link": "https://axiom.trade/meme/GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/gmqmjy9xxgj5ybpfdppa7v5jdpcd5whdsb6x8fjnnv2b",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.00018572399999999999,
-      "raw_price": 0.0001848,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-06T06:57:59.127290+00:00",
-      "opened_at_london": "06 Dec 2026, 6:57 GMT",
-      "high_water": 0.00018572399999999999,
-      "trail_armed": false,
-      "last_price": 0.0001848,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $Pinu @ 0.000185724 \u2014 5m +3.6% vol $8,441 buys 184/sells 117",
-      "hard_stop": 0.00017643779999999997,
-      "take_profit": 0.00020058192,
-      "trail_activate": 0.00019315296,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -305673,15 +305644,24 @@
       "closed_at": "2026-12-06T06:56:31.137831+00:00",
       "closed_at_london": "06 Dec 2026, 6:56 GMT",
       "opened_at": "2026-12-06T06:52:29.090697+00:00"
+    },
+    {
+      "symbol": "Pinu",
+      "name": "Pinu",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.00018572399999999999,
+      "exit_price": 0.0001734285,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $Pinu",
+      "closed_at": "2026-12-06T06:58:31.130487+00:00",
+      "closed_at_london": "06 Dec 2026, 6:58 GMT",
+      "opened_at": "2026-12-06T06:57:59.127290+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-06T01:08:45.696175+00:00",
-      "label": "06 Dec 2026, 1:08 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-06T01:09:25.554290+00:00",
       "label": "06 Dec 2026, 1:09 GMT",
@@ -308681,21 +308661,15 @@
       "label": "06 Dec 2026, 6:58 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T06:58:55.133657+00:00",
+      "label": "06 Dec 2026, 6:58 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-06T00:52:39.994484+00:00",
-      "london": "06 Dec 2026, 0:52 GMT",
-      "hhmm": "00:52",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 2 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 2 open, equity $0.00",
-      "line": "00:52 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "00:52 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
-    },
     {
       "ts": "2026-12-06T00:54:01.372977+00:00",
       "london": "06 Dec 2026, 0:54 GMT",
@@ -313483,6 +313457,18 @@
       "line": "06:57 EXECUTOR: BUY 10% $Pinu @ 0.000185724 \u2014 5m +3.6% vol $8,441 buys 184/sells 117",
       "tag": "EXECUTOR",
       "message": "06:57 EXECUTOR: BUY 10% $Pinu @ 0.000185724 \u2014 5m +3.6% vol $8,441 buys 184/sells 117"
+    },
+    {
+      "ts": "2026-12-06T06:58:31.130537+00:00",
+      "london": "06 Dec 2026, 6:58 GMT",
+      "hhmm": "06:58",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $Pinu",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $Pinu",
+      "line": "06:58 RISK: SELL stop \u22125% $Pinu",
+      "tag": "RISK",
+      "message": "06:58 RISK: SELL stop \u22125% $Pinu"
     }
   ],
   "agents": {
@@ -313555,8 +313541,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -313584,7 +313570,7 @@
     }
   },
   "ticks": 190428,
-  "last_updated": "2026-12-06T06:58:15.179737+00:00",
+  "last_updated": "2026-12-06T06:58:55.133549+00:00",
   "last_updated_london": "06 Dec 2026, 6:58 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -884153,23 +884139,37 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f40753"
+    },
+    {
+      "ts": "2026-12-06T06:58:31.130487+00:00",
+      "london": "06 Dec 2026, 6:58 GMT",
+      "side": "sell",
+      "symbol": "Pinu",
+      "name": "Pinu",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0001734285,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f40754"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T06:58:15.179737+00:00",
+  "checked_at": "2026-12-06T06:58:55.133549+00:00",
   "checked_at_london": "06 Dec 2026, 6:58 GMT",
   "near_misses": [
     {
       "symbol": "qrBTC",
       "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
       "link": "https://axiom.trade/meme/DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump?chain=sol",
-      "reason": "5m volume $1,304 under $5k",
+      "reason": "5m volume $1,214 under $5k",
       "gates": 1,
-      "chg_m5": 5.01,
-      "vol_m5": 1304.0,
-      "score": 5.03
+      "chg_m5": 5.35,
+      "vol_m5": 1214.0,
+      "score": 5.09
     },
     {
       "symbol": "QAURA",
@@ -884192,34 +884192,34 @@
       "score": 0.34
     },
     {
-      "symbol": "QUANTONK",
-      "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
-      "link": "https://axiom.trade/meme/2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump?chain=sol",
-      "reason": "liquidity $24,631 under $25k \u00b7 5m volume $3,932 under $5k",
-      "gates": 2,
-      "chg_m5": 3.51,
-      "vol_m5": 3932.0,
-      "score": 7.26
+      "symbol": "Pinu",
+      "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+      "link": "https://axiom.trade/meme/GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump?chain=sol",
+      "reason": "5m -5.0% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -5.05,
+      "vol_m5": 8327.0,
+      "score": -2.67
     },
     {
       "symbol": "ZEPE",
       "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
       "link": "https://axiom.trade/meme/64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump?chain=sol",
-      "reason": "liquidity $19,487 under $25k \u00b7 market cap $66,240 outside $100k\u2013$100M",
+      "reason": "liquidity $19,993 under $25k \u00b7 market cap $69,565 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 1.29,
-      "vol_m5": 16957.0,
-      "score": 3.77
+      "chg_m5": 9.88,
+      "vol_m5": 17398.0,
+      "score": 29.77
     },
     {
-      "symbol": "MoonBoy",
-      "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
-      "link": "https://axiom.trade/meme/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump?chain=sol",
-      "reason": "5m volume $10 under $5k \u00b7 5m +0.8% outside +1% to +40%",
+      "symbol": "P=NIS",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "link": "https://axiom.trade/meme/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump?chain=sol",
+      "reason": "5m volume $2,014 under $5k \u00b7 buy/sell 9/18 under 1.05",
       "gates": 2,
-      "chg_m5": 0.85,
-      "vol_m5": 10.0,
-      "score": 0.64
+      "chg_m5": 1.982,
+      "vol_m5": 2014.0,
+      "score": 0.57
     }
   ]
 }
