@@ -115,34 +115,6 @@
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
       "unrealized_pct": -0.002635941846154899
-    },
-    {
-      "symbol": "TENDIES",
-      "name": "TENDIES",
-      "mint": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
-      "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-      "link": "https://axiom.trade/meme/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/7zgfcrqumiyrm4dnqdtmhptuc7pzqzt4jurcihrpyg4e",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.00035717699999999997,
-      "raw_price": 0.0003554,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-06T01:35:17.901526+00:00",
-      "opened_at_london": "06 Dec 2026, 1:35 GMT",
-      "high_water": 0.00035717699999999997,
-      "trail_armed": false,
-      "last_price": 0.0003506,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $TENDIES @ 0.000357177 \u2014 5m +1.8% vol $17,566 buys 389/sells 282",
-      "hard_stop": 0.00033931814999999996,
-      "take_profit": 0.00038575116,
-      "trail_activate": 0.00037146407999999996,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.01841383963693055
     }
   ],
   "closed_trades": [
@@ -303880,15 +303852,24 @@
       "closed_at": "2026-12-06T01:34:45.995827+00:00",
       "closed_at_london": "06 Dec 2026, 1:34 GMT",
       "opened_at": "2026-12-06T01:34:21.901385+00:00"
+    },
+    {
+      "symbol": "TENDIES",
+      "name": "TENDIES",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.00035717699999999997,
+      "exit_price": 0.00031879799999999997,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $TENDIES",
+      "closed_at": "2026-12-06T01:36:21.959910+00:00",
+      "closed_at_london": "06 Dec 2026, 1:36 GMT",
+      "opened_at": "2026-12-06T01:35:17.901526+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-05T19:45:17.726537+00:00",
-      "label": "05 Dec 2026, 19:45 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-05T19:45:57.732792+00:00",
       "label": "05 Dec 2026, 19:45 GMT",
@@ -306888,21 +306869,15 @@
       "label": "06 Dec 2026, 1:35 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-06T01:36:29.758289+00:00",
+      "label": "06 Dec 2026, 1:36 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-05T21:07:05.604213+00:00",
-      "london": "05 Dec 2026, 21:07 GMT",
-      "hhmm": "21:07",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 4 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 4 open, equity $0.00",
-      "line": "21:07 LOGGER: run complete \u2014 29 polls, 4 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "21:07 LOGGER: run complete \u2014 29 polls, 4 open, equity $0.00"
-    },
     {
       "ts": "2026-12-05T21:08:33.343090+00:00",
       "london": "05 Dec 2026, 21:08 GMT",
@@ -311690,6 +311665,18 @@
       "line": "01:35 EXECUTOR: BUY 10% $TENDIES @ 0.000357177 \u2014 5m +1.8% vol $17,566 buys 389/sells 282",
       "tag": "EXECUTOR",
       "message": "01:35 EXECUTOR: BUY 10% $TENDIES @ 0.000357177 \u2014 5m +1.8% vol $17,566 buys 389/sells 282"
+    },
+    {
+      "ts": "2026-12-06T01:36:21.959964+00:00",
+      "london": "06 Dec 2026, 1:36 GMT",
+      "hhmm": "01:36",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $TENDIES",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $TENDIES",
+      "line": "01:36 RISK: SELL stop \u22125% $TENDIES",
+      "tag": "RISK",
+      "message": "01:36 RISK: SELL stop \u22125% $TENDIES"
     }
   ],
   "agents": {
@@ -311762,8 +311749,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "5 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "5/6",
+      "activity": "4 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "4/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -311791,8 +311778,8 @@
     }
   },
   "ticks": 188514,
-  "last_updated": "2026-12-06T01:35:49.853241+00:00",
-  "last_updated_london": "06 Dec 2026, 1:35 GMT",
+  "last_updated": "2026-12-06T01:36:29.758141+00:00",
+  "last_updated_london": "06 Dec 2026, 1:36 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -878860,24 +878847,28 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f40503"
+    },
+    {
+      "ts": "2026-12-06T01:36:21.959910+00:00",
+      "london": "06 Dec 2026, 1:36 GMT",
+      "side": "sell",
+      "symbol": "TENDIES",
+      "name": "TENDIES",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00031879799999999997,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f40504"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-06T01:35:49.853241+00:00",
-  "checked_at_london": "06 Dec 2026, 1:35 GMT",
+  "checked_at": "2026-12-06T01:36:29.758141+00:00",
+  "checked_at_london": "06 Dec 2026, 1:36 GMT",
   "near_misses": [
-    {
-      "symbol": "FUNNY",
-      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
-      "reason": "5m volume $14 under $5k",
-      "gates": 1,
-      "chg_m5": 2.62,
-      "vol_m5": 14.0,
-      "score": 3.28
-    },
     {
       "symbol": "MoonBoy",
       "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
@@ -878927,6 +878918,16 @@
       "chg_m5": -6.67,
       "vol_m5": 6041.0,
       "score": -8.53
+    },
+    {
+      "symbol": "TENDIES",
+      "mint": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "link": "https://axiom.trade/meme/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5?chain=sol",
+      "reason": "5m -14.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -14.38,
+      "vol_m5": 14871.0,
+      "score": -11.7
     }
   ]
 }
