@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8360843430970327,
-  "wins": 17526,
+  "win_rate": 0.8360999809196719,
+  "wins": 17528,
   "losses": 3436,
-  "closed_trades": 20962,
+  "closed_trades": 20964,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 197504,
-  "open_count": 3,
-  "last_updated_london": "07 Dec 2026, 2:52 GMT",
-  "last_updated": "2026-12-07T02:52:50.542252+00:00",
+  "open_count": 2,
+  "last_updated_london": "07 Dec 2026, 2:54 GMT",
+  "last_updated": "2026-12-07T02:54:01.466678+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "06 Dec 2026, 21:01 GMT",
-      "value": 0.0
-    },
     {
       "label": "06 Dec 2026, 21:02 GMT",
       "value": 0.0
@@ -2058,10 +2054,44 @@
     {
       "label": "07 Dec 2026, 2:52 GMT",
       "value": 0.0
+    },
+    {
+      "label": "07 Dec 2026, 2:54 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "07 Dec 2026, 2:54 GMT",
+      "hhmm": "02:54",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "02:54 EXECUTOR: BUY 10% $LAURA @ 0.00503405 — 5m +15.2% vol $8,756 buys 398/sells 174",
+      "message": "02:54 EXECUTOR: BUY 10% $LAURA @ 0.00503405 — 5m +15.2% vol $8,756 buys 398/sells 174",
+      "symbol": null,
+      "action": "BUY 10% $LAURA @ 0.00503405 — 5m +15.2% vol $8,756 buys 398/sells 174"
+    },
+    {
+      "ts": "07 Dec 2026, 2:54 GMT",
+      "hhmm": "02:54",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "02:54 RISK: SELL stop −5% $BITCOINER",
+      "message": "02:54 RISK: SELL stop −5% $BITCOINER",
+      "symbol": null,
+      "action": "SELL stop −5% $BITCOINER"
+    },
+    {
+      "ts": "07 Dec 2026, 2:54 GMT",
+      "hhmm": "02:54",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "02:54 EXECUTOR: SELL take profit +8% $LAURA",
+      "message": "02:54 EXECUTOR: SELL take profit +8% $LAURA",
+      "symbol": null,
+      "action": "SELL take profit +8% $LAURA"
+    },
     {
       "ts": "07 Dec 2026, 2:52 GMT",
       "hhmm": "02:52",
@@ -2431,36 +2461,6 @@
       "message": "02:37 EXECUTOR: BUY 10% $SCHROD @ 0.000320394 — 5m +24.6% vol $8,719 buys 217/sells 33",
       "symbol": null,
       "action": "BUY 10% $SCHROD @ 0.000320394 — 5m +24.6% vol $8,719 buys 217/sells 33"
-    },
-    {
-      "ts": "07 Dec 2026, 2:37 GMT",
-      "hhmm": "02:37",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "02:37 RISK: SELL stop −5% $AVA",
-      "message": "02:37 RISK: SELL stop −5% $AVA",
-      "symbol": null,
-      "action": "SELL stop −5% $AVA"
-    },
-    {
-      "ts": "07 Dec 2026, 2:37 GMT",
-      "hhmm": "02:37",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "02:37 RISK: SELL stop −5% $BITCOINER",
-      "message": "02:37 RISK: SELL stop −5% $BITCOINER",
-      "symbol": null,
-      "action": "SELL stop −5% $BITCOINER"
-    },
-    {
-      "ts": "07 Dec 2026, 2:37 GMT",
-      "hhmm": "02:37",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "02:37 EXECUTOR: BUY 10% $AVA @ 0.00912688 — 5m +2.6% vol $127,339 buys 415/sells 291",
-      "message": "02:37 EXECUTOR: BUY 10% $AVA @ 0.00912688 — 5m +2.6% vol $127,339 buys 415/sells 291",
-      "symbol": null,
-      "action": "BUY 10% $AVA @ 0.00912688 — 5m +2.6% vol $127,339 buys 415/sells 291"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "57 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "77 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "57 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "77 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "3/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,28 +2575,6 @@
   ],
   "positions": [
     {
-      "symbol": "LAURA",
-      "name": "LAURA",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.00439587,
-      "current_price": 0.004719,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.07350763330125787,
-      "hard_stop": 0.0041760765,
-      "trail_activate": 0.0045717048,
-      "opened_at": "07 Dec 2026, 2:50 GMT",
-      "reason": "BUY 10% $LAURA @ 0.00439587 — 5m +1.5% vol $19,665 buys 407/sells 210",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol"
-    },
-    {
       "symbol": "AVA",
       "name": "AVA",
       "asset_class": "crypto",
@@ -2604,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.00900279,
-      "current_price": 0.009015644645334385,
+      "current_price": 0.008939732275725277,
       "change_pct": null,
       "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.0014278512921421793,
+      "unrealized_pct": -0.007004242493129698,
       "hard_stop": 0.0085526505,
       "trail_activate": 0.009362901600000001,
       "opened_at": "07 Dec 2026, 2:52 GMT",
@@ -2619,29 +2597,89 @@
       "link": "https://axiom.trade/meme/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump?chain=sol"
     },
     {
-      "symbol": "BITCOINER",
-      "name": "BITCOINER",
+      "symbol": "LAURA",
+      "name": "LAURA",
       "asset_class": "crypto",
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.0004010955,
-      "current_price": 0.0003991,
+      "entry_price": 0.005034045,
+      "current_price": 0.005009,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943,
-      "hard_stop": 0.00038104072499999995,
-      "trail_activate": 0.00041713932,
-      "opened_at": "07 Dec 2026, 2:52 GMT",
-      "reason": "BUY 10% $BITCOINER @ 0.000401095 — 5m +4.3% vol $11,304 buys 223/sells 122",
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.00478234275,
+      "trail_activate": 0.0052354068,
+      "opened_at": "07 Dec 2026, 2:54 GMT",
+      "reason": "BUY 10% $LAURA @ 0.00503405 — 5m +15.2% vol $8,756 buys 398/sells 174",
       "score": null,
       "tag": "",
       "venue": "",
-      "link": "https://axiom.trade/meme/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH?chain=sol"
+      "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f41930",
+      "time": "07 Dec 2026, 2:54 GMT",
+      "ts": "2026-12-07T02:54:01.466597+00:00",
+      "side": "buy",
+      "symbol": "LAURA",
+      "name": "LAURA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.005034045,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f41929",
+      "time": "07 Dec 2026, 2:54 GMT",
+      "ts": "2026-12-07T02:54:01.465843+00:00",
+      "side": "sell",
+      "symbol": "BITCOINER",
+      "name": "BITCOINER",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00034825,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f41928",
+      "time": "07 Dec 2026, 2:54 GMT",
+      "ts": "2026-12-07T02:54:01.465730+00:00",
+      "side": "sell",
+      "symbol": "LAURA",
+      "name": "LAURA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.004983955,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f41927",
       "time": "07 Dec 2026, 2:52 GMT",
@@ -841184,11 +841222,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 20962,
-    "win_rate": 0.8360843430970327,
+    "closed_trades": 20964,
+    "win_rate": 0.8360999809196719,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 41927
+    "fills": 41930
   },
   "ok": true,
   "totals_cumulative": {
@@ -841197,16 +841235,6 @@
     "traded": 20965
   },
   "events": [
-    {
-      "hhmm": "02:29",
-      "ts": "2026-12-07T02:29:17.540555+00:00",
-      "london": "07 Dec 2026, 2:29 GMT",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $LAURA",
-      "symbol": "",
-      "reason": "SELL take profit +8% $LAURA",
-      "line": "02:29 EXECUTOR: SELL take profit +8% $LAURA"
-    },
     {
       "hhmm": "02:29",
       "ts": "2026-12-07T02:29:17.540604+00:00",
@@ -841316,6 +841344,16 @@
       "symbol": "",
       "reason": "SELL take profit +8% $PumpFrog",
       "line": "02:47 EXECUTOR: SELL take profit +8% $PumpFrog"
+    },
+    {
+      "hhmm": "02:54",
+      "ts": "2026-12-07T02:54:01.465807+00:00",
+      "london": "07 Dec 2026, 2:54 GMT",
+      "agent": "EXECUTOR",
+      "action": "SELL take profit +8% $LAURA",
+      "symbol": "",
+      "reason": "SELL take profit +8% $LAURA",
+      "line": "02:54 EXECUTOR: SELL take profit +8% $LAURA"
     }
   ],
   "role_colors": {
@@ -841328,23 +841366,16 @@
   },
   "ticker": [
     {
-      "symbol": "LAURA",
-      "name": "LAURA",
-      "price": 0.004719,
-      "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
       "symbol": "AVA",
       "name": "AVA",
-      "price": 0.009015644645334385,
+      "price": 0.008939732275725277,
       "change_pct": null,
       "source": "geckoterminal"
     },
     {
-      "symbol": "BITCOINER",
-      "name": "BITCOINER",
-      "price": 0.0003991,
+      "symbol": "LAURA",
+      "name": "LAURA",
+      "price": 0.005009,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -841397,7 +841428,7 @@
       "id": "btc",
       "name": "BTC Scalper",
       "equity": 48.03,
-      "return_pct": -0.51971887,
+      "return_pct": -0.51968216,
       "closed_trades": 1374,
       "win_rate": 0.3508005822416303,
       "realized_pnl": -51.94
@@ -841416,8 +841447,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 20962,
-      "win_rate": 0.8360843430970327,
+      "closed_trades": 20964,
+      "win_rate": 0.8360999809196719,
       "realized_pnl": -100.0
     }
   ],
@@ -841434,31 +841465,21 @@
       "symbol": "PumpFrog",
       "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
       "link": "https://axiom.trade/meme/ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump?chain=sol",
-      "reason": "buy/sell 711/771 under 1.05",
+      "reason": "buy/sell 836/923 under 1.05",
       "gates": 1,
-      "chg_m5": 13.0,
-      "vol_m5": 10337.0,
-      "score": 3.0
+      "chg_m5": 5.45,
+      "vol_m5": 12894.0,
+      "score": 1.23
     },
     {
-      "symbol": "SCHROD",
-      "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
-      "link": "https://axiom.trade/meme/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump?chain=sol",
-      "reason": "5m volume $3,321 under $5k",
+      "symbol": "BITCOINER",
+      "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+      "link": "https://axiom.trade/meme/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH?chain=sol",
+      "reason": "5m -8.3% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 1.6,
-      "vol_m5": 3321.0,
-      "score": 1.45
-    },
-    {
-      "symbol": "QROLL",
-      "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
-      "link": "https://axiom.trade/meme/Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump?chain=sol",
-      "reason": "5m volume $199 under $5k",
-      "gates": 1,
-      "chg_m5": 1.76,
-      "vol_m5": 199.0,
-      "score": 0.73
+      "chg_m5": -8.31,
+      "vol_m5": 12297.0,
+      "score": -5.49
     },
     {
       "symbol": "STONK",
@@ -841471,13 +841492,23 @@
       "score": -6.02
     },
     {
-      "symbol": "jellyjelly",
-      "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-      "link": "https://axiom.trade/meme/FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump?chain=sol",
-      "reason": "5m volume $649 under $5k · 5m +0.0% outside +1% to +40%",
+      "symbol": "QBTC",
+      "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+      "link": "https://axiom.trade/meme/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump?chain=sol",
+      "reason": "5m volume $52 under $5k · 5m +0.7% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.039,
-      "vol_m5": 649.0,
+      "chg_m5": 0.73,
+      "vol_m5": 52.0,
+      "score": 0.55
+    },
+    {
+      "symbol": "FUNNY",
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "link": "https://axiom.trade/meme/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump?chain=sol",
+      "reason": "5m volume $46 under $5k · 5m +0.1% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.1,
+      "vol_m5": 46.0,
       "score": 0.03
     },
     {
@@ -841496,7 +841527,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-07T02:52:50.542252+00:00",
-  "checked_at_london": "07 Dec 2026, 2:52 GMT",
+  "checked_at": "2026-12-07T02:54:01.466678+00:00",
+  "checked_at_london": "07 Dec 2026, 2:54 GMT",
   "who_we_copy": null
 }
