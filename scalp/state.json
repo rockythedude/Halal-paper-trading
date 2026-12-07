@@ -321020,12 +321020,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-07T09:20:36.478507+00:00",
-      "label": "07 Dec 2026, 9:20 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-07T09:21:16.439514+00:00",
       "label": "07 Dec 2026, 9:21 GMT",
       "equity": 0.0,
@@ -324024,21 +324018,15 @@
       "label": "07 Dec 2026, 15:15 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-07T15:15:35.027948+00:00",
+      "label": "07 Dec 2026, 15:15 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-07T09:12:05.927507+00:00",
-      "london": "07 Dec 2026, 9:12 GMT",
-      "hhmm": "09:12",
-      "agent": "EXECUTOR",
-      "action": "SELL trail 2.5% $BITCOINER",
-      "symbol": null,
-      "reason": "SELL trail 2.5% $BITCOINER",
-      "line": "09:12 EXECUTOR: SELL trail 2.5% $BITCOINER",
-      "tag": "EXECUTOR",
-      "message": "09:12 EXECUTOR: SELL trail 2.5% $BITCOINER"
-    },
     {
       "ts": "2026-12-07T09:13:09.928090+00:00",
       "london": "07 Dec 2026, 9:13 GMT",
@@ -328826,6 +328814,18 @@
       "line": "15:11 RISK: SELL time stop 20m $mihao",
       "tag": "RISK",
       "message": "15:11 RISK: SELL time stop 20m $mihao"
+    },
+    {
+      "ts": "2026-12-07T15:15:35.027824+00:00",
+      "london": "07 Dec 2026, 15:15 GMT",
+      "hhmm": "15:15",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 2 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 2 open, equity $0.00",
+      "line": "15:15 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "15:15 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
     }
   ],
   "agents": {
@@ -328926,8 +328926,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 201825,
-  "last_updated": "2026-12-07T15:15:11.163059+00:00",
+  "ticks": 201854,
+  "last_updated": "2026-12-07T15:15:35.023558+00:00",
   "last_updated_london": "07 Dec 2026, 15:15 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -328949,7 +328949,7 @@
     "traded": 21399
   },
   "totals_cumulative": {
-    "scanned": 201825,
+    "scanned": 201854,
     "killed": 0,
     "traded": 21399
   },
@@ -928103,38 +928103,48 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-07T15:15:11.163059+00:00",
+  "checked_at": "2026-12-07T15:15:35.023558+00:00",
   "checked_at_london": "07 Dec 2026, 15:15 GMT",
   "near_misses": [
-    {
-      "symbol": "LAURA",
-      "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-      "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol",
-      "reason": "5m volume $1,911 under $5k",
-      "gates": 1,
-      "chg_m5": 3.23,
-      "vol_m5": 1911.0,
-      "score": 2.57
-    },
     {
       "symbol": "Jesus",
       "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
       "link": "https://axiom.trade/meme/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?chain=sol",
-      "reason": "5m volume $566 under $5k \u00b7 buy/sell 9/13 under 1.05",
+      "reason": "5m volume $562 under $5k",
+      "gates": 1,
+      "chg_m5": 5.15,
+      "vol_m5": 562.0,
+      "score": 1.88
+    },
+    {
+      "symbol": "LAURA",
+      "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+      "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol",
+      "reason": "5m volume $1,442 under $5k",
+      "gates": 1,
+      "chg_m5": 2.9,
+      "vol_m5": 1442.0,
+      "score": 1.85
+    },
+    {
+      "symbol": "CelebrityGPT",
+      "mint": "BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump",
+      "link": "https://axiom.trade/meme/BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump?chain=sol",
+      "reason": "liquidity $16,024 under $25k \u00b7 market cap $65,034 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 4.33,
-      "vol_m5": 566.0,
-      "score": 0.98
+      "chg_m5": 6.46,
+      "vol_m5": 8601.0,
+      "score": 12.23
     },
     {
       "symbol": "Suzy",
       "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
       "link": "https://axiom.trade/meme/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump?chain=sol",
-      "reason": "5m volume $41 under $5k \u00b7 buy/sell 1/2 under 1.05",
+      "reason": "5m volume $32 under $5k \u00b7 buy/sell 1/1 under 1.05",
       "gates": 2,
-      "chg_m5": 1.6,
-      "vol_m5": 41.0,
-      "score": 0.2
+      "chg_m5": 1.74,
+      "vol_m5": 32.0,
+      "score": 0.43
     },
     {
       "symbol": "Chadmas",
