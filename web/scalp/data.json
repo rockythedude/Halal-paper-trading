@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 199679,
-  "open_count": 0,
-  "last_updated_london": "07 Dec 2026, 9:05 GMT",
-  "last_updated": "2026-12-07T09:05:41.474931+00:00",
+  "open_count": 1,
+  "last_updated_london": "07 Dec 2026, 9:06 GMT",
+  "last_updated": "2026-12-07T09:06:21.572023+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "07 Dec 2026, 3:12 GMT",
-      "value": 0.0
-    },
     {
       "label": "07 Dec 2026, 3:13 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "07 Dec 2026, 9:05 GMT",
       "value": 0.0
+    },
+    {
+      "label": "07 Dec 2026, 9:06 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "07 Dec 2026, 9:06 GMT",
+      "hhmm": "09:06",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "09:06 EXECUTOR: BUY 10% $SATINU @ 0.00070551 — 5m +1.7% vol $6,046 buys 741/sells 535",
+      "message": "09:06 EXECUTOR: BUY 10% $SATINU @ 0.00070551 — 5m +1.7% vol $6,046 buys 741/sells 535",
+      "symbol": null,
+      "action": "BUY 10% $SATINU @ 0.00070551 — 5m +1.7% vol $6,046 buys 741/sells 535"
+    },
     {
       "ts": "07 Dec 2026, 9:03 GMT",
       "hhmm": "09:03",
@@ -2451,16 +2461,6 @@
       "message": "08:26 RISK: SELL stop −5% $TERELAC",
       "symbol": null,
       "action": "SELL stop −5% $TERELAC"
-    },
-    {
-      "ts": "07 Dec 2026, 8:26 GMT",
-      "hhmm": "08:26",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "08:26 RISK: SELL stop −5% $SATINU",
-      "message": "08:26 RISK: SELL stop −5% $SATINU",
-      "symbol": null,
-      "action": "SELL stop −5% $SATINU"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "57 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "38 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "57 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "38 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SATINU",
+      "name": "SATINU",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.00070551,
+      "current_price": 0.000702,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.0006702345,
+      "trail_activate": 0.0007337304000000001,
+      "opened_at": "07 Dec 2026, 9:06 GMT",
+      "reason": "BUY 10% $SATINU @ 0.00070551 — 5m +1.7% vol $6,046 buys 741/sells 535",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f42467",
+      "time": "07 Dec 2026, 9:06 GMT",
+      "ts": "2026-12-07T09:06:21.571903+00:00",
+      "side": "buy",
+      "symbol": "SATINU",
+      "name": "SATINU",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00070551,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f42466",
       "time": "07 Dec 2026, 9:02 GMT",
@@ -851900,8 +851943,8 @@
     "closed_trades": 21233,
     "win_rate": 0.8381764234917346,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 42466
+    "unrealized_pnl": 0.0,
+    "fills": 42467
   },
   "ok": true,
   "totals_cumulative": {
@@ -852039,7 +852082,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "SATINU",
+      "name": "SATINU",
+      "price": 0.000702,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -852087,8 +852138,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 48.26,
-      "return_pct": -0.51740818,
+      "equity": 48.23,
+      "return_pct": -0.51770295,
       "closed_trades": 1396,
       "win_rate": 0.3545845272206304,
       "realized_pnl": -51.74
@@ -852122,64 +852173,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "LAURA",
-      "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-      "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol",
-      "reason": "5m volume $2,557 under $5k",
-      "gates": 1,
-      "chg_m5": 6.01,
-      "vol_m5": 2557.0,
-      "score": 6.97
-    },
-    {
       "symbol": "SCHROD",
       "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
       "link": "https://axiom.trade/meme/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump?chain=sol",
-      "reason": "5m volume $1,396 under $5k",
+      "reason": "5m volume $1,560 under $5k",
       "gates": 1,
-      "chg_m5": 3.36,
-      "vol_m5": 1396.0,
-      "score": 6.32
+      "chg_m5": 2.92,
+      "vol_m5": 1560.0,
+      "score": 6.1
     },
     {
-      "symbol": "Suzy",
-      "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-      "link": "https://axiom.trade/meme/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump?chain=sol",
-      "reason": "5m volume $267 under $5k",
-      "gates": 1,
-      "chg_m5": 1.658,
-      "vol_m5": 267.0,
-      "score": 5.39
+      "symbol": "TERELAC",
+      "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+      "link": "https://axiom.trade/meme/3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump?chain=sol",
+      "reason": "liquidity $20,383 under $25k · market cap $89,788 outside $100k–$100M",
+      "gates": 2,
+      "chg_m5": 14.24,
+      "vol_m5": 8249.0,
+      "score": 26.73
     },
     {
-      "symbol": "QBTC",
-      "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
-      "link": "https://axiom.trade/meme/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump?chain=sol",
-      "reason": "5m volume $235 under $5k",
-      "gates": 1,
-      "chg_m5": 3.093,
-      "vol_m5": 235.0,
-      "score": 1.16
+      "symbol": "LAURA",
+      "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+      "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol",
+      "reason": "5m volume $3,158 under $5k · 5m +0.1% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.11,
+      "vol_m5": 3158.0,
+      "score": 0.15
     },
     {
-      "symbol": "ZEC",
-      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-      "link": "https://axiom.trade/meme/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol",
-      "reason": "5m -0.2% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -0.187,
-      "vol_m5": 9294.0,
-      "score": -0.07
+      "symbol": "PumpFrog",
+      "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
+      "link": "https://axiom.trade/meme/ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump?chain=sol",
+      "reason": "buy/sell 625/685 under 1.05 · 5m -0.4% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.38,
+      "vol_m5": 5311.0,
+      "score": -0.4
     },
     {
-      "symbol": "SATINU",
-      "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
-      "link": "https://axiom.trade/meme/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump?chain=sol",
-      "reason": "5m -3.0% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -2.98,
-      "vol_m5": 6688.0,
-      "score": -3.14
+      "symbol": "MEME",
+      "mint": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+      "link": "https://axiom.trade/meme/6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump?chain=sol",
+      "reason": "5m volume $2,111 under $5k · 5m -5.0% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -4.97,
+      "vol_m5": 2111.0,
+      "score": -6.82
+    },
+    {
+      "symbol": "Jesus",
+      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "link": "https://axiom.trade/meme/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?chain=sol",
+      "reason": "5m volume $1,799 under $5k · 5m -7.1% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -7.12,
+      "vol_m5": 1799.0,
+      "score": -44.95
     }
   ],
   "helius_status": "",
@@ -852187,7 +852238,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-07T09:05:41.474931+00:00",
-  "checked_at_london": "07 Dec 2026, 9:05 GMT",
+  "checked_at": "2026-12-07T09:06:21.572023+00:00",
+  "checked_at_london": "07 Dec 2026, 9:06 GMT",
   "who_we_copy": null
 }
