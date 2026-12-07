@@ -5,34 +5,6 @@
   "equity": 0.0,
   "positions": [
     {
-      "symbol": "LOU",
-      "name": "LOU",
-      "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
-      "pair": "GMbZn88Vc4XjVgEmtp65sqXknUDp8n9amyNVmQCtNkNX",
-      "link": "https://axiom.trade/meme/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/gmbzn88vc4xjvgemtp65sqxknudp8n9amynvmqctnknx",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.000578277,
-      "raw_price": 0.0005754,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-07T14:22:03.839366+00:00",
-      "opened_at_london": "07 Dec 2026, 14:22 GMT",
-      "high_water": 0.0005913,
-      "trail_armed": false,
-      "last_price": 0.0005913,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $LOU @ 0.000578277 \u2014 5m +12.5% vol $16,536 buys 850/sells 142",
-      "hard_stop": 0.0005493631499999999,
-      "take_profit": 0.00062453916,
-      "trail_activate": 0.00060140808,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.02252034924439328
-    },
-    {
       "symbol": "PumpFrog",
       "name": "PumpFrog",
       "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
@@ -320506,15 +320478,24 @@
       "closed_at": "2026-12-07T14:22:27.615608+00:00",
       "closed_at_london": "07 Dec 2026, 14:22 GMT",
       "opened_at": "2026-12-07T14:21:55.648471+00:00"
+    },
+    {
+      "symbol": "LOU",
+      "name": "LOU",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.000578277,
+      "exit_price": 0.0005352105,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $LOU",
+      "closed_at": "2026-12-07T14:23:07.570565+00:00",
+      "closed_at_london": "07 Dec 2026, 14:23 GMT",
+      "opened_at": "2026-12-07T14:22:03.839366+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-07T08:27:44.366673+00:00",
-      "label": "07 Dec 2026, 8:27 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-07T08:28:08.406264+00:00",
       "label": "07 Dec 2026, 8:28 GMT",
@@ -323514,21 +323495,15 @@
       "label": "07 Dec 2026, 14:22 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-07T14:23:15.557238+00:00",
+      "label": "07 Dec 2026, 14:23 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-07T07:59:28.730476+00:00",
-      "london": "07 Dec 2026, 7:59 GMT",
-      "hhmm": "07:59",
-      "agent": "EXECUTOR",
-      "action": "BUY 10% $TERELAC @ 0.000147634 \u2014 5m +5.2% vol $11,385 buys 186/sells 50",
-      "symbol": null,
-      "reason": "BUY 10% $TERELAC @ 0.000147634 \u2014 5m +5.2% vol $11,385 buys 186/sells 50",
-      "line": "07:59 EXECUTOR: BUY 10% $TERELAC @ 0.000147634 \u2014 5m +5.2% vol $11,385 buys 186/sells 50",
-      "tag": "EXECUTOR",
-      "message": "07:59 EXECUTOR: BUY 10% $TERELAC @ 0.000147634 \u2014 5m +5.2% vol $11,385 buys 186/sells 50"
-    },
     {
       "ts": "2026-12-07T07:59:28.730503+00:00",
       "london": "07 Dec 2026, 7:59 GMT",
@@ -328316,6 +328291,18 @@
       "line": "14:22 RISK: SELL stop \u22125% $Pseudonymous",
       "tag": "RISK",
       "message": "14:22 RISK: SELL stop \u22125% $Pseudonymous"
+    },
+    {
+      "ts": "2026-12-07T14:23:07.570619+00:00",
+      "london": "07 Dec 2026, 14:23 GMT",
+      "hhmm": "14:23",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $LOU",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $LOU",
+      "line": "14:23 RISK: SELL stop \u22125% $LOU",
+      "tag": "RISK",
+      "message": "14:23 RISK: SELL stop \u22125% $LOU"
     }
   ],
   "agents": {
@@ -328388,8 +328375,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -328417,8 +328404,8 @@
     }
   },
   "ticks": 201535,
-  "last_updated": "2026-12-07T14:22:35.646124+00:00",
-  "last_updated_london": "07 Dec 2026, 14:22 GMT",
+  "last_updated": "2026-12-07T14:23:15.557094+00:00",
+  "last_updated_london": "07 Dec 2026, 14:23 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -926636,23 +926623,37 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f42728"
+    },
+    {
+      "ts": "2026-12-07T14:23:07.570565+00:00",
+      "london": "07 Dec 2026, 14:23 GMT",
+      "side": "sell",
+      "symbol": "LOU",
+      "name": "LOU",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0005352105,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f42729"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-07T14:22:35.646124+00:00",
-  "checked_at_london": "07 Dec 2026, 14:22 GMT",
+  "checked_at": "2026-12-07T14:23:15.557094+00:00",
+  "checked_at_london": "07 Dec 2026, 14:23 GMT",
   "near_misses": [
     {
       "symbol": "SCHROD",
       "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
       "link": "https://axiom.trade/meme/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump?chain=sol",
-      "reason": "5m volume $3,475 under $5k",
+      "reason": "5m volume $3,796 under $5k",
       "gates": 1,
-      "chg_m5": 1.87,
-      "vol_m5": 3475.0,
-      "score": 4.6
+      "chg_m5": 3.0,
+      "vol_m5": 3796.0,
+      "score": 8.0
     },
     {
       "symbol": "BITCOINER",
@@ -926665,14 +926666,34 @@
       "score": 2.01
     },
     {
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $25 under $5k",
+      "gates": 1,
+      "chg_m5": 1.63,
+      "vol_m5": 25.0,
+      "score": 0.81
+    },
+    {
+      "symbol": "LOU",
+      "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
+      "link": "https://axiom.trade/meme/2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump?chain=sol",
+      "reason": "5m -8.1% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -8.12,
+      "vol_m5": 18488.0,
+      "score": -18.66
+    },
+    {
       "symbol": "Pseudonymous",
       "mint": "9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump",
       "link": "https://axiom.trade/meme/9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump?chain=sol",
-      "reason": "5m -10.2% outside +1% to +40%",
+      "reason": "5m -13.8% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -10.2,
-      "vol_m5": 117950.0,
-      "score": -27.22
+      "chg_m5": -13.83,
+      "vol_m5": 127530.0,
+      "score": -40.11
     },
     {
       "symbol": "QST",
@@ -926683,26 +926704,6 @@
       "chg_m5": 6.474,
       "vol_m5": 3469.0,
       "score": 6.47
-    },
-    {
-      "symbol": "PQC",
-      "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-      "link": "https://axiom.trade/meme/7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh?chain=sol",
-      "reason": "5m volume $100 under $5k \u00b7 5m +0.6% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.628,
-      "vol_m5": 100.0,
-      "score": 0.47
-    },
-    {
-      "symbol": "Pois",
-      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-      "link": "https://axiom.trade/meme/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump?chain=sol",
-      "reason": "5m volume $786 under $5k \u00b7 5m +0.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.171,
-      "vol_m5": 786.0,
-      "score": 0.11
     }
   ]
 }
