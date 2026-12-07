@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8360687022900763,
-  "wins": 17524,
+  "win_rate": 0.8360765230666476,
+  "wins": 17525,
   "losses": 3436,
-  "closed_trades": 20960,
+  "closed_trades": 20961,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -21,8 +21,8 @@
   },
   "ticks": 197475,
   "open_count": 1,
-  "last_updated_london": "07 Dec 2026, 2:47 GMT",
-  "last_updated": "2026-12-07T02:47:54.566446+00:00",
+  "last_updated_london": "07 Dec 2026, 2:49 GMT",
+  "last_updated": "2026-12-07T02:49:06.661295+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "06 Dec 2026, 20:56 GMT",
-      "value": 0.0
-    },
     {
       "label": "06 Dec 2026, 20:57 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "07 Dec 2026, 2:47 GMT",
       "value": 0.0
+    },
+    {
+      "label": "07 Dec 2026, 2:49 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "07 Dec 2026, 2:49 GMT",
+      "hhmm": "02:49",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "02:49 EXECUTOR: BUY 10% $AVA @ 0.00900559 — 5m +7.6% vol $20,549 buys 123/sells 43",
+      "message": "02:49 EXECUTOR: BUY 10% $AVA @ 0.00900559 — 5m +7.6% vol $20,549 buys 123/sells 43",
+      "symbol": null,
+      "action": "BUY 10% $AVA @ 0.00900559 — 5m +7.6% vol $20,549 buys 123/sells 43"
+    },
+    {
+      "ts": "07 Dec 2026, 2:49 GMT",
+      "hhmm": "02:49",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "02:49 RISK: SELL stop −5% $SCHROD",
+      "message": "02:49 RISK: SELL stop −5% $SCHROD",
+      "symbol": null,
+      "action": "SELL stop −5% $SCHROD"
+    },
     {
       "ts": "07 Dec 2026, 2:47 GMT",
       "hhmm": "02:47",
@@ -2441,26 +2461,6 @@
       "message": "02:36 EXECUTOR: BUY 10% $SCHROD @ 0.000276877 — 5m +24.5% vol $6,852 buys 193/sells 23",
       "symbol": null,
       "action": "BUY 10% $SCHROD @ 0.000276877 — 5m +24.5% vol $6,852 buys 193/sells 23"
-    },
-    {
-      "ts": "07 Dec 2026, 2:36 GMT",
-      "hhmm": "02:36",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "02:36 EXECUTOR: BUY 10% $PumpFrog @ 0.000803598 — 5m +26.6% vol $44,400 buys 1503/sells 436",
-      "message": "02:36 EXECUTOR: BUY 10% $PumpFrog @ 0.000803598 — 5m +26.6% vol $44,400 buys 1503/sells 436",
-      "symbol": null,
-      "action": "BUY 10% $PumpFrog @ 0.000803598 — 5m +26.6% vol $44,400 buys 1503/sells 436"
-    },
-    {
-      "ts": "07 Dec 2026, 2:36 GMT",
-      "hhmm": "02:36",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "02:36 EXECUTOR: SELL take profit +8% $SCHROD",
-      "message": "02:36 EXECUTOR: SELL take profit +8% $SCHROD",
-      "symbol": null,
-      "action": "SELL take profit +8% $SCHROD"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "58 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "78 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "58 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "78 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,29 +2575,69 @@
   ],
   "positions": [
     {
-      "symbol": "SCHROD",
-      "name": "SCHROD",
+      "symbol": "AVA",
+      "name": "AVA",
       "asset_class": "crypto",
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.00041426099999999997,
-      "current_price": 0.0004122,
+      "entry_price": 0.0090055945445161,
+      "current_price": 0.008960790591558309,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943,
-      "hard_stop": 0.00039354794999999995,
-      "trail_activate": 0.00043083144,
-      "opened_at": "07 Dec 2026, 2:47 GMT",
-      "reason": "BUY 10% $SCHROD @ 0.000414261 — 5m +9.0% vol $5,426 buys 148/sells 59",
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.008555314817290294,
+      "trail_activate": 0.009365818326296743,
+      "opened_at": "07 Dec 2026, 2:49 GMT",
+      "reason": "BUY 10% $AVA @ 0.00900559 — 5m +7.6% vol $20,549 buys 123/sells 43",
       "score": null,
       "tag": "",
       "venue": "",
-      "link": "https://axiom.trade/meme/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump?chain=sol"
+      "link": "https://axiom.trade/meme/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f41923",
+      "time": "07 Dec 2026, 2:49 GMT",
+      "ts": "2026-12-07T02:49:06.661214+00:00",
+      "side": "buy",
+      "symbol": "AVA",
+      "name": "AVA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0090055945445161,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f41922",
+      "time": "07 Dec 2026, 2:49 GMT",
+      "ts": "2026-12-07T02:49:06.660501+00:00",
+      "side": "sell",
+      "symbol": "SCHROD",
+      "name": "SCHROD",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00038804999999999997,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f41921",
       "time": "07 Dec 2026, 2:47 GMT",
@@ -841020,11 +841060,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 20960,
-    "win_rate": 0.8360687022900763,
+    "closed_trades": 20961,
+    "win_rate": 0.8360765230666476,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 41921
+    "fills": 41923
   },
   "ok": true,
   "totals_cumulative": {
@@ -841164,11 +841204,11 @@
   },
   "ticker": [
     {
-      "symbol": "SCHROD",
-      "name": "SCHROD",
-      "price": 0.0004122,
+      "symbol": "AVA",
+      "name": "AVA",
+      "price": 0.008960790591558309,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -841238,8 +841278,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 20960,
-      "win_rate": 0.8360687022900763,
+      "closed_trades": 20961,
+      "win_rate": 0.8360765230666476,
       "realized_pnl": -100.0
     }
   ],
@@ -841253,64 +841293,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "Jesus",
-      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "link": "https://axiom.trade/meme/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?chain=sol",
-      "reason": "5m volume $1,187 under $5k",
+      "symbol": "NYAN",
+      "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump",
+      "link": "https://axiom.trade/meme/9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump?chain=sol",
+      "reason": "5m volume $2 under $5k",
       "gates": 1,
-      "chg_m5": 9.997,
-      "vol_m5": 1187.0,
-      "score": 15.12
+      "chg_m5": 1.8,
+      "vol_m5": 2.0,
+      "score": 4.8
     },
     {
       "symbol": "PumpFrog",
       "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
       "link": "https://axiom.trade/meme/ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump?chain=sol",
-      "reason": "buy/sell 724/729 under 1.05",
+      "reason": "buy/sell 800/891 under 1.05",
       "gates": 1,
-      "chg_m5": 12.96,
-      "vol_m5": 7256.0,
-      "score": 3.22
+      "chg_m5": 6.29,
+      "vol_m5": 8386.0,
+      "score": 1.41
     },
     {
-      "symbol": "NYAN",
-      "mint": "9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump",
-      "link": "https://axiom.trade/meme/9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump?chain=sol",
-      "reason": "5m volume $1 under $5k",
+      "symbol": "SCHROD",
+      "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+      "link": "https://axiom.trade/meme/467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump?chain=sol",
+      "reason": "5m -3.6% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 1.8,
-      "vol_m5": 1.0,
-      "score": 2.36
+      "chg_m5": -3.65,
+      "vol_m5": 7020.0,
+      "score": -5.24
     },
     {
       "symbol": "BITCOINER",
       "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
       "link": "https://axiom.trade/meme/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH?chain=sol",
-      "reason": "5m -4.7% outside +1% to +40%",
+      "reason": "5m -6.7% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -4.73,
-      "vol_m5": 21438.0,
-      "score": -3.54
-    },
-    {
-      "symbol": "AVA",
-      "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
-      "link": "https://axiom.trade/meme/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump?chain=sol",
-      "reason": "5m -4.0% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -3.969,
-      "vol_m5": 86610.0,
-      "score": -8.4
+      "chg_m5": -6.69,
+      "vol_m5": 21695.0,
+      "score": -5.99
     },
     {
       "symbol": "LAURA",
       "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
       "link": "https://axiom.trade/meme/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump?chain=sol",
-      "reason": "5m -11.2% outside +1% to +40%",
+      "reason": "5m -9.3% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -11.2,
-      "vol_m5": 13552.0,
-      "score": -16.45
+      "chg_m5": -9.33,
+      "vol_m5": 17374.0,
+      "score": -18.2
+    },
+    {
+      "symbol": "MONA",
+      "mint": "2hJ5dHwaM6R8dKsD4X9vkDdTo6P5vWBZZLmwJPuptCrR",
+      "link": "https://axiom.trade/meme/2hJ5dHwaM6R8dKsD4X9vkDdTo6P5vWBZZLmwJPuptCrR?chain=sol",
+      "reason": "market cap $76,348 outside $100k–$100M · age 2m under 10m",
+      "gates": 2,
+      "chg_m5": 4.041,
+      "vol_m5": 20209.0,
+      "score": 36.37
     }
   ],
   "helius_status": "",
@@ -841318,7 +841358,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-07T02:47:54.566446+00:00",
-  "checked_at_london": "07 Dec 2026, 2:47 GMT",
+  "checked_at": "2026-12-07T02:49:06.661295+00:00",
+  "checked_at_london": "07 Dec 2026, 2:49 GMT",
   "who_we_copy": null
 }
