@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8400446906568596,
-  "wins": 18045,
+  "win_rate": 0.8400595819950659,
+  "wins": 18047,
   "losses": 3436,
-  "closed_trades": 21481,
+  "closed_trades": 21483,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 203246,
-  "open_count": 2,
-  "last_updated_london": "08 Dec 2026, 5:15 GMT",
-  "last_updated": "2026-12-08T05:15:34.166384+00:00",
+  "open_count": 1,
+  "last_updated_london": "08 Dec 2026, 16:45 GMT",
+  "last_updated": "2026-12-08T16:45:07.389182+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "07 Dec 2026, 13:19 GMT",
-      "value": 0.0
-    },
     {
       "label": "07 Dec 2026, 13:19 GMT",
       "value": 0.0
@@ -2058,10 +2054,44 @@
     {
       "label": "08 Dec 2026, 5:15 GMT",
       "value": 0.0
+    },
+    {
+      "label": "08 Dec 2026, 16:45 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "08 Dec 2026, 16:45 GMT",
+      "hhmm": "16:45",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "16:45 EXECUTOR: BUY 10% $Shitcoin @ 0.000218788 — 5m +10.6% vol $39,915 buys 755/sells 573",
+      "message": "16:45 EXECUTOR: BUY 10% $Shitcoin @ 0.000218788 — 5m +10.6% vol $39,915 buys 755/sells 573",
+      "symbol": null,
+      "action": "BUY 10% $Shitcoin @ 0.000218788 — 5m +10.6% vol $39,915 buys 755/sells 573"
+    },
+    {
+      "ts": "08 Dec 2026, 16:45 GMT",
+      "hhmm": "16:45",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "16:45 RISK: SELL stop −5% $MIM",
+      "message": "16:45 RISK: SELL stop −5% $MIM",
+      "symbol": null,
+      "action": "SELL stop −5% $MIM"
+    },
+    {
+      "ts": "08 Dec 2026, 16:45 GMT",
+      "hhmm": "16:45",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "16:45 RISK: SELL stop −5% $GRINDOOR",
+      "message": "16:45 RISK: SELL stop −5% $GRINDOOR",
+      "symbol": null,
+      "action": "SELL stop −5% $GRINDOOR"
+    },
     {
       "ts": "08 Dec 2026, 5:15 GMT",
       "hhmm": "05:15",
@@ -2431,36 +2461,6 @@
       "message": "18:53 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "07 Dec 2026, 18:51 GMT",
-      "hhmm": "18:51",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "18:51 EXECUTOR: BUY 10% $SANTAHAT @ 0.000325519 — 5m +20.4% vol $61,043 buys 1085/sells 795",
-      "message": "18:51 EXECUTOR: BUY 10% $SANTAHAT @ 0.000325519 — 5m +20.4% vol $61,043 buys 1085/sells 795",
-      "symbol": null,
-      "action": "BUY 10% $SANTAHAT @ 0.000325519 — 5m +20.4% vol $61,043 buys 1085/sells 795"
-    },
-    {
-      "ts": "07 Dec 2026, 18:50 GMT",
-      "hhmm": "18:50",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "18:50 RISK: SELL stop −5% $Poppy",
-      "message": "18:50 RISK: SELL stop −5% $Poppy",
-      "symbol": null,
-      "action": "SELL stop −5% $Poppy"
-    },
-    {
-      "ts": "07 Dec 2026, 18:48 GMT",
-      "hhmm": "18:48",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "18:48 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "message": "18:48 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 1 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 38 tokens · GeckoTerminal unreachable",
-      "badge": "37 pairs",
+      "activity": "DexScreener 37 tokens · GeckoTerminal 40 pools",
+      "badge": "77 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "37 pairs · 1 passed liquidity, age, and 5m momentum",
+      "activity": "77 pairs · 1 passed liquidity, age, and 5m momentum",
       "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,51 +2575,89 @@
   ],
   "positions": [
     {
-      "symbol": "GRINDOOR",
-      "name": "GRINDOOR",
+      "symbol": "Shitcoin",
+      "name": "Shitcoin",
       "asset_class": "crypto",
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.00046430999999999995,
-      "current_price": 0.0004699,
+      "entry_price": 0.0002187885,
+      "current_price": 0.0002177,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.012039370248325465,
-      "hard_stop": 0.00044109449999999996,
-      "trail_activate": 0.0004828824,
-      "opened_at": "08 Dec 2026, 5:12 GMT",
-      "reason": "BUY 10% $GRINDOOR @ 0.00046431 — 5m +6.8% vol $5,606 buys 539/sells 176",
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.00020784907499999997,
+      "trail_activate": 0.00022754003999999998,
+      "opened_at": "08 Dec 2026, 16:45 GMT",
+      "reason": "BUY 10% $Shitcoin @ 0.000218788 — 5m +10.6% vol $39,915 buys 755/sells 573",
       "score": null,
       "tag": "",
       "venue": "",
-      "link": "https://axiom.trade/meme/HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump?chain=sol"
-    },
-    {
-      "symbol": "MIM",
-      "name": "MIM",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0001797945,
-      "current_price": 0.0001789,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943,
-      "hard_stop": 0.000170804775,
-      "trail_activate": 0.00018698628,
-      "opened_at": "08 Dec 2026, 5:15 GMT",
-      "reason": "BUY 10% $MIM @ 0.000179795 — 5m +29.5% vol $44,548 buys 1598/sells 431",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump?chain=sol"
+      "link": "https://axiom.trade/meme/26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f42967",
+      "time": "08 Dec 2026, 16:45 GMT",
+      "ts": "2026-12-08T16:45:07.389126+00:00",
+      "side": "buy",
+      "symbol": "Shitcoin",
+      "name": "Shitcoin",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0002187885,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f42966",
+      "time": "08 Dec 2026, 16:45 GMT",
+      "ts": "2026-12-08T16:45:07.388691+00:00",
+      "side": "sell",
+      "symbol": "MIM",
+      "name": "MIM",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 1.5332949999999999e-06,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f42965",
+      "time": "08 Dec 2026, 16:45 GMT",
+      "ts": "2026-12-08T16:45:07.388597+00:00",
+      "side": "sell",
+      "symbol": "GRINDOOR",
+      "name": "GRINDOOR",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.000217109,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f42964",
       "time": "08 Dec 2026, 5:15 GMT",
@@ -861902,11 +861940,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 21481,
-    "win_rate": 0.8400446906568596,
+    "closed_trades": 21483,
+    "win_rate": 0.8400595819950659,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 42964
+    "fills": 42967
   },
   "ok": true,
   "totals_cumulative": {
@@ -862046,16 +862084,9 @@
   },
   "ticker": [
     {
-      "symbol": "GRINDOOR",
-      "name": "GRINDOOR",
-      "price": 0.0004699,
-      "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
-      "symbol": "MIM",
-      "name": "MIM",
-      "price": 0.0001789,
+      "symbol": "Shitcoin",
+      "name": "Shitcoin",
+      "price": 0.0002177,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -862116,8 +862147,8 @@
     {
       "id": "wallets",
       "name": "Wallet copy",
-      "equity": 27022.04,
-      "return_pct": 269.22039684,
+      "equity": 27361.5,
+      "return_pct": 272.61496595,
       "closed_trades": 72,
       "win_rate": 0.2777777777777778,
       "realized_pnl": 27035.92
@@ -862127,8 +862158,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 21481,
-      "win_rate": 0.8400446906568596,
+      "closed_trades": 21483,
+      "win_rate": 0.8400595819950659,
       "realized_pnl": -100.0
     }
   ],
@@ -862142,14 +862173,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "Flokimas",
-      "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
-      "link": "https://axiom.trade/meme/8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump?chain=sol",
-      "reason": "5m volume $1,470 under $5k",
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $414 under $5k",
       "gates": 1,
-      "chg_m5": 2.75,
-      "vol_m5": 1470.0,
-      "score": 6.69
+      "chg_m5": 2.56,
+      "vol_m5": 414.0,
+      "score": 9.39
+    },
+    {
+      "symbol": "LIANG",
+      "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+      "link": "https://axiom.trade/meme/h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump?chain=sol",
+      "reason": "5m -5.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -5.409,
+      "vol_m5": 12416.0,
+      "score": -7.15
+    },
+    {
+      "symbol": "hug",
+      "mint": "6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump",
+      "link": "https://axiom.trade/meme/6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump?chain=sol",
+      "reason": "liquidity $14,787 under $25k · market cap $54,841 outside $100k–$100M",
+      "gates": 2,
+      "chg_m5": 33.87,
+      "vol_m5": 37294.0,
+      "score": 190.9
+    },
+    {
+      "symbol": "SATOSHIT",
+      "mint": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+      "link": "https://axiom.trade/meme/GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump?chain=sol",
+      "reason": "liquidity $24,934 under $25k · 5m volume $1,371 under $5k",
+      "gates": 2,
+      "chg_m5": 7.71,
+      "vol_m5": 1371.0,
+      "score": 12.7
+    },
+    {
+      "symbol": "BITCOINER",
+      "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+      "link": "https://axiom.trade/meme/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH?chain=sol",
+      "reason": "5m volume $4,455 under $5k · buy/sell 54/53 under 1.05",
+      "gates": 2,
+      "chg_m5": 6.649,
+      "vol_m5": 4455.0,
+      "score": 12.11
+    },
+    {
+      "symbol": "TENDIES",
+      "mint": "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5",
+      "link": "https://axiom.trade/meme/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5?chain=sol",
+      "reason": "liquidity $24,361 under $25k · 5m volume $159 under $5k",
+      "gates": 2,
+      "chg_m5": 2.52,
+      "vol_m5": 159.0,
+      "score": 5.47
     }
   ],
   "helius_status": "",
@@ -862157,7 +862238,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-08T05:15:34.166384+00:00",
-  "checked_at_london": "08 Dec 2026, 5:15 GMT",
+  "checked_at": "2026-12-08T16:45:07.389182+00:00",
+  "checked_at_london": "08 Dec 2026, 16:45 GMT",
   "who_we_copy": null
 }
