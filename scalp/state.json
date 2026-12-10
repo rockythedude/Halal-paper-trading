@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "BITPE",
-      "name": "BITPE",
-      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
-      "pair": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
-      "link": "https://axiom.trade/meme/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump?chain=sol",
-      "dex_url": "https://dexscreener.com/solana/bmjsp7h1terxaipu2sakiew2t1nnrivhhyfsek3cz5ds",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0007030979999999999,
-      "raw_price": 0.0006996,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-10T18:54:57.676277+00:00",
-      "opened_at_london": "10 Dec 2026, 18:54 GMT",
-      "high_water": 0.0007030979999999999,
-      "trail_armed": false,
-      "last_price": 0.0006996,
-      "last_source": "dexscreener",
-      "reason": "BUY 10% $BITPE @ 0.000703098 \u2014 5m +22.6% vol $38,546 buys 1017/sells 421",
-      "hard_stop": 0.0006679430999999999,
-      "take_profit": 0.0007593458399999999,
-      "trail_activate": 0.0007312219199999999,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.004975124378109319
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -322608,15 +322579,24 @@
       "closed_at": "2026-12-10T18:54:57.675963+00:00",
       "closed_at_london": "10 Dec 2026, 18:54 GMT",
       "opened_at": "2026-12-10T18:54:09.700322+00:00"
+    },
+    {
+      "symbol": "BITPE",
+      "name": "BITPE",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0007030979999999999,
+      "exit_price": 0.0006335165,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $BITPE",
+      "closed_at": "2026-12-10T18:56:01.693238+00:00",
+      "closed_at_london": "10 Dec 2026, 18:56 GMT",
+      "opened_at": "2026-12-10T18:54:57.676277+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-07T13:41:49.182203+00:00",
-      "label": "07 Dec 2026, 13:41 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-07T13:42:29.117824+00:00",
       "label": "07 Dec 2026, 13:42 GMT",
@@ -325616,21 +325596,15 @@
       "label": "10 Dec 2026, 18:55 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-10T18:56:01.693765+00:00",
+      "label": "10 Dec 2026, 18:56 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-07T13:50:42.582282+00:00",
-      "london": "07 Dec 2026, 13:50 GMT",
-      "hhmm": "13:50",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 3 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 3 open, equity $0.00",
-      "line": "13:50 LOGGER: run complete \u2014 29 polls, 3 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "13:50 LOGGER: run complete \u2014 29 polls, 3 open, equity $0.00"
-    },
     {
       "ts": "2026-12-07T13:55:26.593030+00:00",
       "london": "07 Dec 2026, 13:55 GMT",
@@ -330418,6 +330392,18 @@
       "line": "18:54 EXECUTOR: BUY 10% $BITPE @ 0.000703098 \u2014 5m +22.6% vol $38,546 buys 1017/sells 421",
       "tag": "EXECUTOR",
       "message": "18:54 EXECUTOR: BUY 10% $BITPE @ 0.000703098 \u2014 5m +22.6% vol $38,546 buys 1017/sells 421"
+    },
+    {
+      "ts": "2026-12-10T18:56:01.693288+00:00",
+      "london": "10 Dec 2026, 18:56 GMT",
+      "hhmm": "18:56",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $BITPE",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $BITPE",
+      "line": "18:56 RISK: SELL stop \u22125% $BITPE",
+      "tag": "RISK",
+      "message": "18:56 RISK: SELL stop \u22125% $BITPE"
     }
   ],
   "agents": {
@@ -330490,8 +330476,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -330519,8 +330505,8 @@
     }
   },
   "ticks": 203362,
-  "last_updated": "2026-12-10T18:55:21.629094+00:00",
-  "last_updated_london": "10 Dec 2026, 18:55 GMT",
+  "last_updated": "2026-12-10T18:56:01.693680+00:00",
+  "last_updated_london": "10 Dec 2026, 18:56 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -932700,73 +932686,87 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f43011"
+    },
+    {
+      "ts": "2026-12-10T18:56:01.693238+00:00",
+      "london": "10 Dec 2026, 18:56 GMT",
+      "side": "sell",
+      "symbol": "BITPE",
+      "name": "BITPE",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0006335165,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f43012"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-10T18:55:21.629094+00:00",
-  "checked_at_london": "10 Dec 2026, 18:55 GMT",
+  "checked_at": "2026-12-10T18:56:01.693680+00:00",
+  "checked_at_london": "10 Dec 2026, 18:56 GMT",
   "near_misses": [
     {
       "symbol": "PQC",
       "mint": "ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump",
       "link": "https://axiom.trade/meme/ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump?chain=sol",
-      "reason": "5m +94.0% outside +1% to +40%",
+      "reason": "5m +246.0% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 94.05,
-      "vol_m5": 33229.0,
-      "score": 128.47
-    },
-    {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $771 under $5k",
-      "gates": 1,
-      "chg_m5": 1.37,
-      "vol_m5": 771.0,
-      "score": 12.33
-    },
-    {
-      "symbol": "Mittens",
-      "mint": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
-      "link": "https://axiom.trade/meme/2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump?chain=sol",
-      "reason": "5m volume $3,910 under $5k",
-      "gates": 1,
-      "chg_m5": 10.11,
-      "vol_m5": 3910.0,
-      "score": 7.58
+      "chg_m5": 246.0,
+      "vol_m5": 50628.0,
+      "score": 508.0
     },
     {
       "symbol": "TWO",
       "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "link": "https://axiom.trade/meme/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?chain=sol",
-      "reason": "buy/sell 73/89 under 1.05",
+      "reason": "buy/sell 91/111 under 1.05",
       "gates": 1,
-      "chg_m5": 2.45,
-      "vol_m5": 15261.0,
-      "score": 3.63
+      "chg_m5": 3.74,
+      "vol_m5": 17571.0,
+      "score": 6.1
+    },
+    {
+      "symbol": "Mittens",
+      "mint": "2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump",
+      "link": "https://axiom.trade/meme/2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump?chain=sol",
+      "reason": "5m volume $4,843 under $5k",
+      "gates": 1,
+      "chg_m5": 4.55,
+      "vol_m5": 4843.0,
+      "score": 3.74
     },
     {
       "symbol": "QLAUDIA",
       "mint": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
       "link": "https://axiom.trade/meme/5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump?chain=sol",
-      "reason": "5m -13.1% outside +1% to +40%",
+      "reason": "5m -5.3% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -13.08,
-      "vol_m5": 12090.0,
-      "score": -13.13
+      "chg_m5": -5.3,
+      "vol_m5": 7521.0,
+      "score": -3.53
     },
     {
       "symbol": "qrBTC",
       "mint": "8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
       "link": "https://axiom.trade/meme/8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump?chain=sol",
-      "reason": "5m volume $3,675 under $5k \u00b7 5m -6.0% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -6.03,
-      "vol_m5": 3675.0,
-      "score": -2.21
+      "reason": "5m -11.4% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -11.43,
+      "vol_m5": 5280.0,
+      "score": -4.26
+    },
+    {
+      "symbol": "BITPE",
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "link": "https://axiom.trade/meme/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump?chain=sol",
+      "reason": "5m -12.6% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -12.62,
+      "vol_m5": 27137.0,
+      "score": -24.59
     }
   ]
 }
