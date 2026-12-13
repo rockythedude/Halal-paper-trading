@@ -3,7 +3,36 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "zk256",
+      "name": "zk256",
+      "mint": "Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump",
+      "pair": "CeGTW8UpPfBedBfXLABrbwSxMEFn5XmVfiuxcrZLjRtg",
+      "link": "https://axiom.trade/meme/Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump?chain=sol",
+      "dex_url": "https://dexscreener.com/solana/cegtw8uppfbedbfxlabrbwsxmefn5xmvfiuxcrzljrtg",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "entry_price": 0.00015577499999999998,
+      "raw_price": 0.000155,
+      "entry_fee": 0.0,
+      "cost_basis": 0.0,
+      "opened_at": "2026-12-13T07:31:17.971854+00:00",
+      "opened_at_london": "13 Dec 2026, 7:31 GMT",
+      "high_water": 0.00015577499999999998,
+      "trail_armed": false,
+      "last_price": 0.000155,
+      "last_source": "dexscreener",
+      "reason": "BUY 10% $zk256 @ 0.000155775 \u2014 5m +12.3% vol $36,717 buys 1694/sells 932",
+      "hard_stop": 0.00014798624999999997,
+      "take_profit": 0.00016823699999999998,
+      "trail_activate": 0.000162006,
+      "market_value": 0.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -322868,12 +322897,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-07T14:19:33.631499+00:00",
-      "label": "07 Dec 2026, 14:19 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-07T14:20:13.584663+00:00",
       "label": "07 Dec 2026, 14:20 GMT",
       "equity": 0.0,
@@ -325872,21 +325895,15 @@
       "label": "13 Dec 2026, 7:31 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-13T07:31:41.977206+00:00",
+      "label": "13 Dec 2026, 7:31 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-07T14:20:29.630366+00:00",
-      "london": "07 Dec 2026, 14:20 GMT",
-      "hhmm": "14:20",
-      "agent": "RISK",
-      "action": "SELL time stop 20m $PumpFrog",
-      "symbol": null,
-      "reason": "SELL time stop 20m $PumpFrog",
-      "line": "14:20 RISK: SELL time stop 20m $PumpFrog",
-      "tag": "RISK",
-      "message": "14:20 RISK: SELL time stop 20m $PumpFrog"
-    },
     {
       "ts": "2026-12-07T14:20:37.595025+00:00",
       "london": "07 Dec 2026, 14:20 GMT",
@@ -330674,6 +330691,18 @@
       "line": "19:28 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
       "tag": "LOGGER",
       "message": "19:28 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
+    },
+    {
+      "ts": "2026-12-13T07:31:17.971909+00:00",
+      "london": "13 Dec 2026, 7:31 GMT",
+      "hhmm": "07:31",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $zk256 @ 0.000155775 \u2014 5m +12.3% vol $36,717 buys 1694/sells 932",
+      "symbol": null,
+      "reason": "BUY 10% $zk256 @ 0.000155775 \u2014 5m +12.3% vol $36,717 buys 1694/sells 932",
+      "line": "07:31 EXECUTOR: BUY 10% $zk256 @ 0.000155775 \u2014 5m +12.3% vol $36,717 buys 1694/sells 932",
+      "tag": "EXECUTOR",
+      "message": "07:31 EXECUTOR: BUY 10% $zk256 @ 0.000155775 \u2014 5m +12.3% vol $36,717 buys 1694/sells 932"
     }
   ],
   "agents": {
@@ -330682,8 +330711,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 40 pools",
-      "badge": "75 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "39 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -330698,7 +330727,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "75 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "39 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -330746,8 +330775,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -330775,7 +330804,7 @@
     }
   },
   "ticks": 203594,
-  "last_updated": "2026-12-13T07:31:02.070887+00:00",
+  "last_updated": "2026-12-13T07:31:41.977093+00:00",
   "last_updated_london": "13 Dec 2026, 7:31 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -933474,73 +933503,37 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f43048"
+    },
+    {
+      "ts": "2026-12-13T07:31:17.971854+00:00",
+      "london": "13 Dec 2026, 7:31 GMT",
+      "side": "buy",
+      "symbol": "zk256",
+      "name": "zk256",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00015577499999999998,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f43049"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-13T07:31:02.070887+00:00",
+  "checked_at": "2026-12-13T07:31:41.977093+00:00",
   "checked_at_london": "13 Dec 2026, 7:31 GMT",
   "near_misses": [
     {
-      "symbol": "LAURA",
-      "mint": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-      "link": "https://axiom.trade/meme/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH?chain=sol",
-      "reason": "5m volume $1,085 under $5k",
-      "gates": 1,
-      "chg_m5": 1.609,
-      "vol_m5": 1085.0,
-      "score": 8.64
-    },
-    {
-      "symbol": "JOB",
-      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
-      "reason": "5m volume $1,097 under $5k",
-      "gates": 1,
-      "chg_m5": 2.091,
-      "vol_m5": 1097.0,
-      "score": 0.97
-    },
-    {
-      "symbol": "zk256",
-      "mint": "Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump",
-      "link": "https://axiom.trade/meme/Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump?chain=sol",
-      "reason": "5m -0.6% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -0.57,
-      "vol_m5": 51982.0,
-      "score": -2.21
-    },
-    {
-      "symbol": "CALYPSO",
-      "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
-      "link": "https://axiom.trade/meme/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump?chain=sol",
-      "reason": "5m -5.2% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -5.182,
-      "vol_m5": 8633.0,
-      "score": -33.16
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
-      "reason": "5m volume $3,377 under $5k \u00b7 buy/sell 6/12 under 1.05",
+      "symbol": "hacked",
+      "mint": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+      "link": "https://axiom.trade/meme/FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump?chain=sol",
+      "reason": "5m volume $502 under $5k \u00b7 5m -2.7% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 1.671,
-      "vol_m5": 3377.0,
-      "score": 1.25
-    },
-    {
-      "symbol": "TA",
-      "mint": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
-      "link": "https://axiom.trade/meme/Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU?chain=sol",
-      "reason": "5m volume $734 under $5k \u00b7 buy/sell 4/8 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.707,
-      "vol_m5": 734.0,
-      "score": 0.49
+      "chg_m5": -2.68,
+      "vol_m5": 502.0,
+      "score": -2.48
     }
   ]
 }
