@@ -2,7 +2,7 @@
   "paper_money": true,
   "starting_capital": 100.0,
   "target": 6000.0,
-  "cash": 13782.93,
+  "cash": 11263.42,
   "equity": 24945.69,
   "equity_multiple": 249.4569,
   "profit": 24845.69,
@@ -20,9 +20,9 @@
     "pnl_pct": 58.38672167504063
   },
   "ticks": 3227,
-  "open_count": 5,
+  "open_count": 6,
   "last_updated_london": "16 Dec 2026, 7:43 GMT",
-  "last_updated": "2026-12-16T07:43:39.862319+00:00",
+  "last_updated": "2026-12-16T07:43:54.158317+00:00",
   "session_status": "afterhours",
   "session_asof_ny": "11 Nov 2026, 20:45 EST",
   "session_open": false,
@@ -783,6 +783,26 @@
   ],
   "activity": [
     {
+      "ts": "16 Dec 2026, 7:43 GMT",
+      "hhmm": "07:43",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "07:43 EXECUTOR: filled $BOAR wallet amount 4.152e+07 · delay 1.2s (notify 0.3s, fetch 0.8s, quote 0.1s)",
+      "message": "07:43 EXECUTOR: filled $BOAR wallet amount 4.152e+07 · delay 1.2s (notify 0.3s, fetch 0.8s, quote 0.1s)",
+      "symbol": null,
+      "action": "filled $BOAR wallet amount 4.152e+07 · delay 1.2s (notify 0.3s, fetch 0.8s, quote 0.1s)"
+    },
+    {
+      "ts": "16 Dec 2026, 7:43 GMT",
+      "hhmm": "07:43",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "07:43 EXECUTOR: COPY BUY $BOAR after clukz G6fU…ZC (30d +273.34 SOL)",
+      "message": "07:43 EXECUTOR: COPY BUY $BOAR after clukz G6fU…ZC (30d +273.34 SOL)",
+      "symbol": null,
+      "action": "COPY BUY $BOAR after clukz G6fU…ZC (30d +273.34 SOL)"
+    },
+    {
       "ts": "16 Dec 2026, 7:21 GMT",
       "hhmm": "07:21",
       "tag": "SCOUT",
@@ -1161,26 +1181,6 @@
       "message": "16:44 EXECUTOR: skip $ASASKED — already in the book",
       "symbol": null,
       "action": "skip $ASASKED — already in the book"
-    },
-    {
-      "ts": "15 Dec 2026, 16:44 GMT",
-      "hhmm": "16:44",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "16:44 EXECUTOR: filled $ASASKED wallet amount 1.217e+06 · delay 1.5s (notify 0.6s, fetch 0.8s, quote 0.1s)",
-      "message": "16:44 EXECUTOR: filled $ASASKED wallet amount 1.217e+06 · delay 1.5s (notify 0.6s, fetch 0.8s, quote 0.1s)",
-      "symbol": null,
-      "action": "filled $ASASKED wallet amount 1.217e+06 · delay 1.5s (notify 0.6s, fetch 0.8s, quote 0.1s)"
-    },
-    {
-      "ts": "15 Dec 2026, 16:44 GMT",
-      "hhmm": "16:44",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "16:44 EXECUTOR: COPY BUY $ASASKED after CookDoc Dvbv…Rv (30d +113.14 SOL) · pump.fun curve",
-      "message": "16:44 EXECUTOR: COPY BUY $ASASKED after CookDoc Dvbv…Rv (30d +113.14 SOL) · pump.fun curve",
-      "symbol": null,
-      "action": "COPY BUY $ASASKED after CookDoc Dvbv…Rv (30d +113.14 SOL) · pump.fun curve"
     }
   ],
   "agents": [
@@ -1403,9 +1403,51 @@
       "tag": "pump.fun curve",
       "venue": "pump",
       "link": ""
+    },
+    {
+      "symbol": "BOAR",
+      "name": "BOAR",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 171731874.5400161,
+      "qty_display": "171,731,874.54",
+      "entry_price": 1.4525952693882277e-05,
+      "current_price": 1.4525952693882277e-05,
+      "change_pct": null,
+      "price_source": "jupiter",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "hard_stop": 1.0894464520411707e-05,
+      "trail_activate": null,
+      "opened_at": "16 Dec 2026, 7:43 GMT",
+      "reason": "COPY BUY $BOAR after clukz G6fU…ZC (30d +273.34 SOL)",
+      "score": null,
+      "tag": "",
+      "venue": "dex",
+      "link": ""
     }
   ],
   "fills": [
+    {
+      "id": "f0204",
+      "time": "16 Dec 2026, 7:43 GMT",
+      "ts": "2026-12-16T07:43:54.157867+00:00",
+      "side": "buy",
+      "symbol": "BOAR",
+      "name": "BOAR",
+      "asset_class": "crypto",
+      "qty": 171731874.5400161,
+      "qty_display": "171,731,874.54",
+      "price": 1.4525952693882277e-05,
+      "value": 2494.57,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": 1.16,
+      "notify_lag_s": 0.28,
+      "fetch_s": 0.8,
+      "quote_s": 0.08
+    },
     {
       "id": "f0203",
       "time": "16 Dec 2026, 0:50 GMT",
@@ -5472,7 +5514,7 @@
     "win_rate": 0.2727272727272727,
     "realized_pnl": 25259.71,
     "unrealized_pnl": -414.02,
-    "fills": 203
+    "fills": 204
   },
   "ok": true,
   "totals_cumulative": {
@@ -5555,6 +5597,13 @@
       "price": 6.442631440474614e-06,
       "change_pct": null,
       "source": "pump.fun curve"
+    },
+    {
+      "symbol": "BOAR",
+      "name": "BOAR",
+      "price": 1.4525952693882277e-05,
+      "change_pct": null,
+      "source": "jupiter"
     }
   ],
   "desk": "wallets",
@@ -6103,11 +6152,11 @@
   ],
   "near_misses": [],
   "helius_status": "live",
-  "avg_copy_delay_s": null,
-  "last_copy_delay_s": null,
-  "last_event_at": "2026-12-16T05:18:42Z",
-  "last_event_london": "16 Dec 2026, 5:18 GMT",
-  "checked_at": "2026-12-16T07:43:39.862319+00:00",
+  "avg_copy_delay_s": 1.16,
+  "last_copy_delay_s": 1.16,
+  "last_event_at": "2026-12-16T07:43:53Z",
+  "last_event_london": "16 Dec 2026, 7:43 GMT",
+  "checked_at": "2026-12-16T07:43:54.158317+00:00",
   "checked_at_london": "16 Dec 2026, 7:43 GMT",
   "who_we_copy": null
 }
