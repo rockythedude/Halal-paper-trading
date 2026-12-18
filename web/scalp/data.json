@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 205624,
-  "open_count": 0,
+  "open_count": 1,
   "last_updated_london": "18 Dec 2026, 14:55 GMT",
-  "last_updated": "2026-12-18T14:55:07.831112+00:00",
+  "last_updated": "2026-12-18T14:55:47.833515+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "12 Dec 2026, 19:25 GMT",
-      "value": 0.0
-    },
     {
       "label": "12 Dec 2026, 19:25 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "18 Dec 2026, 14:55 GMT",
       "value": 0.0
+    },
+    {
+      "label": "18 Dec 2026, 14:55 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "18 Dec 2026, 14:55 GMT",
+      "hhmm": "14:55",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "14:55 EXECUTOR: BUY 10% $SAKURA @ 0.000978795 — 5m +11.8% vol $23,268 buys 264/sells 241",
+      "message": "14:55 EXECUTOR: BUY 10% $SAKURA @ 0.000978795 — 5m +11.8% vol $23,268 buys 264/sells 241",
+      "symbol": null,
+      "action": "BUY 10% $SAKURA @ 0.000978795 — 5m +11.8% vol $23,268 buys 264/sells 241"
+    },
     {
       "ts": "18 Dec 2026, 14:53 GMT",
       "hhmm": "14:53",
@@ -2451,16 +2461,6 @@
       "message": "11:47 EXECUTOR: BUY 10% $Punch @ 0.00115997 — 5m +2.7% vol $5,129 buys 30/sells 18",
       "symbol": null,
       "action": "BUY 10% $Punch @ 0.00115997 — 5m +2.7% vol $5,129 buys 30/sells 18"
-    },
-    {
-      "ts": "18 Dec 2026, 11:30 GMT",
-      "hhmm": "11:30",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "11:30 LOGGER: run complete — 29 polls, 0 open, equity $0.00",
-      "message": "11:30 LOGGER: run complete — 29 polls, 0 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 0 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 35 tokens · GeckoTerminal 20 pools",
-      "badge": "54 pairs",
+      "activity": "DexScreener 35 tokens · GeckoTerminal unreachable",
+      "badge": "35 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "54 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "35 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SAKURA",
+      "name": "SAKURA",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0009787954386006135,
+      "current_price": 0.000968,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.011029310287804073,
+      "hard_stop": 0.0009298556666705827,
+      "trail_activate": 0.001017947256144638,
+      "opened_at": "18 Dec 2026, 14:55 GMT",
+      "reason": "BUY 10% $SAKURA @ 0.000978795 — 5m +11.8% vol $23,268 buys 264/sells 241",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f43315",
+      "time": "18 Dec 2026, 14:55 GMT",
+      "ts": "2026-12-18T14:55:15.810487+00:00",
+      "side": "buy",
+      "symbol": "SAKURA",
+      "name": "SAKURA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0009787954386006135,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f43314",
       "time": "18 Dec 2026, 14:53 GMT",
@@ -868860,8 +868903,8 @@
     "closed_trades": 21657,
     "win_rate": 0.8413445998984163,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 43314
+    "unrealized_pnl": 0.0,
+    "fills": 43315
   },
   "ok": true,
   "totals_cumulative": {
@@ -868999,7 +869042,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "SAKURA",
+      "name": "SAKURA",
+      "price": 0.000968,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -869082,64 +869133,44 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "SAKURA",
-      "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-      "link": "https://axiom.trade/meme/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump?chain=sol",
-      "reason": "buy/sell 208/213 under 1.05",
+      "symbol": "EARTH",
+      "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+      "link": "https://axiom.trade/meme/HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump?chain=sol",
+      "reason": "5m volume $3,091 under $5k",
       "gates": 1,
-      "chg_m5": 10.466,
-      "vol_m5": 20149.0,
-      "score": 23.66
+      "chg_m5": 7.79,
+      "vol_m5": 3091.0,
+      "score": 10.51
     },
     {
-      "symbol": "Achi",
-      "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "link": "https://axiom.trade/meme/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump?chain=sol",
-      "reason": "5m volume $932 under $5k",
-      "gates": 1,
-      "chg_m5": 4.748,
-      "vol_m5": 932.0,
-      "score": 15.72
+      "symbol": "LIPREADER",
+      "mint": "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump",
+      "link": "https://axiom.trade/meme/Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump?chain=sol",
+      "reason": "liquidity $16,550 under $25k · market cap $72,056 outside $100k–$100M",
+      "gates": 2,
+      "chg_m5": 25.23,
+      "vol_m5": 32067.0,
+      "score": 94.73
     },
     {
       "symbol": "ZOGE",
       "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $18 under $5k",
-      "gates": 1,
-      "chg_m5": 2.11,
-      "vol_m5": 18.0,
-      "score": 4.92
+      "reason": "5m volume $7 under $5k · 5m +0.3% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.28,
+      "vol_m5": 7.0,
+      "score": 0.24
     },
     {
       "symbol": "SLUSH",
       "mint": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
       "link": "https://axiom.trade/meme/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump?chain=sol",
-      "reason": "5m volume $543 under $5k",
-      "gates": 1,
-      "chg_m5": 1.96,
-      "vol_m5": 543.0,
-      "score": 1.49
-    },
-    {
-      "symbol": "TWO",
-      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "link": "https://axiom.trade/meme/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?chain=sol",
-      "reason": "5m +0.2% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 0.224,
-      "vol_m5": 5830.0,
-      "score": 0.42
-    },
-    {
-      "symbol": "SKYNET",
-      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-      "link": "https://axiom.trade/meme/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC?chain=sol",
-      "reason": "5m volume $2,245 under $5k · buy/sell 11/16 under 1.05",
+      "reason": "5m volume $399 under $5k · 5m +0.4% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 5.18,
-      "vol_m5": 2245.0,
-      "score": 3.2
+      "chg_m5": 0.44,
+      "vol_m5": 399.0,
+      "score": 0.22
     }
   ],
   "helius_status": "",
@@ -869147,7 +869178,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-18T14:55:07.831112+00:00",
+  "checked_at": "2026-12-18T14:55:47.833515+00:00",
   "checked_at_london": "18 Dec 2026, 14:55 GMT",
   "who_we_copy": null
 }

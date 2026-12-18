@@ -3,7 +3,36 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SAKURA",
+      "name": "SAKURA",
+      "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+      "pair": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+      "link": "https://axiom.trade/meme/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump?chain=sol",
+      "dex_url": "https://www.geckoterminal.com/solana/pools/9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "entry_price": 0.0009787954386006135,
+      "raw_price": 0.0009739258095528494,
+      "entry_fee": 0.0,
+      "cost_basis": 0.0,
+      "opened_at": "2026-12-18T14:55:15.810487+00:00",
+      "opened_at_london": "18 Dec 2026, 14:55 GMT",
+      "high_water": 0.0009787954386006135,
+      "trail_armed": false,
+      "last_price": 0.000968,
+      "last_source": "dexscreener",
+      "reason": "BUY 10% $SAKURA @ 0.000978795 \u2014 5m +11.8% vol $23,268 buys 264/sells 241",
+      "hard_stop": 0.0009298556666705827,
+      "take_profit": 0.0010570990736886625,
+      "trail_activate": 0.001017947256144638,
+      "market_value": 0.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.011029310287804073
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -324863,12 +324892,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-12T19:25:01.608257+00:00",
-      "label": "12 Dec 2026, 19:25 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-12T19:25:41.497243+00:00",
       "label": "12 Dec 2026, 19:25 GMT",
       "equity": 0.0,
@@ -327867,21 +327890,15 @@
       "label": "18 Dec 2026, 14:55 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-18T14:55:47.833609+00:00",
+      "label": "18 Dec 2026, 14:55 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-10T05:23:32.761068+00:00",
-      "london": "10 Dec 2026, 5:23 GMT",
-      "hhmm": "05:23",
-      "agent": "RISK",
-      "action": "SELL stop \u22125% $UEI",
-      "symbol": null,
-      "reason": "SELL stop \u22125% $UEI",
-      "line": "05:23 RISK: SELL stop \u22125% $UEI",
-      "tag": "RISK",
-      "message": "05:23 RISK: SELL stop \u22125% $UEI"
-    },
     {
       "ts": "2026-12-10T05:23:32.761123+00:00",
       "london": "10 Dec 2026, 5:23 GMT",
@@ -332669,6 +332686,18 @@
       "line": "14:53 EXECUTOR: SELL take profit +8% $SAKURA",
       "tag": "EXECUTOR",
       "message": "14:53 EXECUTOR: SELL take profit +8% $SAKURA"
+    },
+    {
+      "ts": "2026-12-18T14:55:15.810536+00:00",
+      "london": "18 Dec 2026, 14:55 GMT",
+      "hhmm": "14:55",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $SAKURA @ 0.000978795 \u2014 5m +11.8% vol $23,268 buys 264/sells 241",
+      "symbol": null,
+      "reason": "BUY 10% $SAKURA @ 0.000978795 \u2014 5m +11.8% vol $23,268 buys 264/sells 241",
+      "line": "14:55 EXECUTOR: BUY 10% $SAKURA @ 0.000978795 \u2014 5m +11.8% vol $23,268 buys 264/sells 241",
+      "tag": "EXECUTOR",
+      "message": "14:55 EXECUTOR: BUY 10% $SAKURA @ 0.000978795 \u2014 5m +11.8% vol $23,268 buys 264/sells 241"
     }
   ],
   "agents": {
@@ -332677,8 +332706,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 35 tokens \u00b7 GeckoTerminal 20 pools",
-      "badge": "54 pairs",
+      "activity": "DexScreener 35 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "35 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -332693,7 +332722,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "54 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "35 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -332741,8 +332770,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -332770,7 +332799,7 @@
     }
   },
   "ticks": 205624,
-  "last_updated": "2026-12-18T14:55:07.831112+00:00",
+  "last_updated": "2026-12-18T14:55:47.833515+00:00",
   "last_updated_london": "18 Dec 2026, 14:55 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -939193,73 +939222,67 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f43314"
+    },
+    {
+      "ts": "2026-12-18T14:55:15.810487+00:00",
+      "london": "18 Dec 2026, 14:55 GMT",
+      "side": "buy",
+      "symbol": "SAKURA",
+      "name": "SAKURA",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0009787954386006135,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f43315"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-18T14:55:07.831112+00:00",
+  "checked_at": "2026-12-18T14:55:47.833515+00:00",
   "checked_at_london": "18 Dec 2026, 14:55 GMT",
   "near_misses": [
     {
-      "symbol": "SAKURA",
-      "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-      "link": "https://axiom.trade/meme/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump?chain=sol",
-      "reason": "buy/sell 208/213 under 1.05",
+      "symbol": "EARTH",
+      "mint": "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump",
+      "link": "https://axiom.trade/meme/HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump?chain=sol",
+      "reason": "5m volume $3,091 under $5k",
       "gates": 1,
-      "chg_m5": 10.466,
-      "vol_m5": 20149.0,
-      "score": 23.66
+      "chg_m5": 7.79,
+      "vol_m5": 3091.0,
+      "score": 10.51
     },
     {
-      "symbol": "Achi",
-      "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "link": "https://axiom.trade/meme/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump?chain=sol",
-      "reason": "5m volume $932 under $5k",
-      "gates": 1,
-      "chg_m5": 4.748,
-      "vol_m5": 932.0,
-      "score": 15.72
+      "symbol": "LIPREADER",
+      "mint": "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump",
+      "link": "https://axiom.trade/meme/Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump?chain=sol",
+      "reason": "liquidity $16,550 under $25k \u00b7 market cap $72,056 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 25.23,
+      "vol_m5": 32067.0,
+      "score": 94.73
     },
     {
       "symbol": "ZOGE",
       "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $18 under $5k",
-      "gates": 1,
-      "chg_m5": 2.11,
-      "vol_m5": 18.0,
-      "score": 4.92
+      "reason": "5m volume $7 under $5k \u00b7 5m +0.3% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.28,
+      "vol_m5": 7.0,
+      "score": 0.24
     },
     {
       "symbol": "SLUSH",
       "mint": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
       "link": "https://axiom.trade/meme/HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump?chain=sol",
-      "reason": "5m volume $543 under $5k",
-      "gates": 1,
-      "chg_m5": 1.96,
-      "vol_m5": 543.0,
-      "score": 1.49
-    },
-    {
-      "symbol": "TWO",
-      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "link": "https://axiom.trade/meme/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?chain=sol",
-      "reason": "5m +0.2% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 0.224,
-      "vol_m5": 5830.0,
-      "score": 0.42
-    },
-    {
-      "symbol": "SKYNET",
-      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-      "link": "https://axiom.trade/meme/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC?chain=sol",
-      "reason": "5m volume $2,245 under $5k \u00b7 buy/sell 11/16 under 1.05",
+      "reason": "5m volume $399 under $5k \u00b7 5m +0.4% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 5.18,
-      "vol_m5": 2245.0,
-      "score": 3.2
+      "chg_m5": 0.44,
+      "vol_m5": 399.0,
+      "score": 0.22
     }
   ]
 }
