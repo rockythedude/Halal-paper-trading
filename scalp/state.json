@@ -20,9 +20,9 @@
       "cost_basis": 0.0,
       "opened_at": "2026-12-18T22:07:18.385643+00:00",
       "opened_at_london": "18 Dec 2026, 22:07 GMT",
-      "high_water": 0.0003231,
+      "high_water": 0.0003316,
       "trail_armed": false,
-      "last_price": 0.0003231,
+      "last_price": 0.0003316,
       "last_source": "dexscreener",
       "reason": "BUY 10% $JIMMY @ 0.000322806 \u2014 5m +2.7% vol $14,103 buys 97/sells 69",
       "hard_stop": 0.00030666569999999993,
@@ -30,7 +30,7 @@
       "trail_activate": 0.00033571824,
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.0009107637404510704
+      "unrealized_pct": 0.027242368481378954
     },
     {
       "symbol": "BAWK",
@@ -48,9 +48,9 @@
       "cost_basis": 0.0,
       "opened_at": "2026-12-18T22:07:18.385766+00:00",
       "opened_at_london": "18 Dec 2026, 22:07 GMT",
-      "high_water": 0.00019,
-      "trail_armed": false,
-      "last_price": 0.00019,
+      "high_water": 0.0001962,
+      "trail_armed": true,
+      "last_price": 0.0001962,
       "last_source": "dexscreener",
       "reason": "BUY 10% $BAWK @ 0.000184216 \u2014 5m +10.4% vol $5,468 buys 125/sells 75",
       "hard_stop": 0.00017500567499999998,
@@ -58,7 +58,7 @@
       "trail_activate": 0.00019158516,
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.03139512475809725
+      "unrealized_pct": 0.06505117619757184
     }
   ],
   "closed_trades": [
@@ -325550,12 +325550,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-17T21:24:37.393662+00:00",
-      "label": "17 Dec 2026, 21:24 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-17T21:25:01.414726+00:00",
       "label": "17 Dec 2026, 21:25 GMT",
       "equity": 0.0,
@@ -328552,6 +328546,12 @@
     {
       "ts": "2026-12-18T22:07:58.256804+00:00",
       "label": "18 Dec 2026, 22:07 GMT",
+      "equity": 0.0,
+      "cash": 0.0
+    },
+    {
+      "ts": "2026-12-18T22:08:38.329703+00:00",
+      "label": "18 Dec 2026, 22:08 GMT",
       "equity": 0.0,
       "cash": 0.0
     }
@@ -333364,8 +333364,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
-      "badge": "37 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "57 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -333380,7 +333380,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "37 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "57 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -333457,8 +333457,8 @@
     }
   },
   "ticks": 206233,
-  "last_updated": "2026-12-18T22:07:58.256665+00:00",
-  "last_updated_london": "18 Dec 2026, 22:07 GMT",
+  "last_updated": "2026-12-18T22:08:38.329555+00:00",
+  "last_updated_london": "18 Dec 2026, 22:08 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -941089,9 +941089,19 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-18T22:07:58.256665+00:00",
-  "checked_at_london": "18 Dec 2026, 22:07 GMT",
+  "checked_at": "2026-12-18T22:08:38.329555+00:00",
+  "checked_at_london": "18 Dec 2026, 22:08 GMT",
   "near_misses": [
+    {
+      "symbol": "Punch",
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "link": "https://axiom.trade/meme/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump?chain=sol",
+      "reason": "5m volume $2,750 under $5k",
+      "gates": 1,
+      "chg_m5": 2.157,
+      "vol_m5": 2750.0,
+      "score": 5.25
+    },
     {
       "symbol": "FINE",
       "mint": "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH",
@@ -941106,31 +941116,41 @@
       "symbol": "CLANKER",
       "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
       "link": "https://axiom.trade/meme/G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump?chain=sol",
-      "reason": "5m -13.5% outside +1% to +40%",
+      "reason": "5m -33.1% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -13.47,
-      "vol_m5": 10630.0,
-      "score": -10.95
+      "chg_m5": -33.12,
+      "vol_m5": 17655.0,
+      "score": -46.5
+    },
+    {
+      "symbol": "TRD",
+      "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
+      "link": "https://axiom.trade/meme/Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump?chain=sol",
+      "reason": "liquidity $16,351 under $25k \u00b7 market cap $70,057 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 22.0,
+      "vol_m5": 21041.0,
+      "score": 53.22
     },
     {
       "symbol": "three",
       "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
       "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
-      "reason": "5m volume $606 under $5k \u00b7 5m +0.5% outside +1% to +40%",
+      "reason": "5m volume $696 under $5k \u00b7 5m +0.5% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.5,
-      "vol_m5": 606.0,
-      "score": 1.26
+      "chg_m5": 0.46,
+      "vol_m5": 696.0,
+      "score": 1.24
     },
     {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $173 under $5k \u00b7 5m -0.8% outside +1% to +40%",
+      "symbol": "SAKURA",
+      "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+      "link": "https://axiom.trade/meme/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump?chain=sol",
+      "reason": "5m volume $551 under $5k \u00b7 5m +0.3% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.79,
-      "vol_m5": 173.0,
-      "score": -6.09
+      "chg_m5": 0.331,
+      "vol_m5": 551.0,
+      "score": 0.24
     }
   ]
 }
