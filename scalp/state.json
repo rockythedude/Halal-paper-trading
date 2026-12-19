@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "RATTLE",
-      "name": "RATTLE",
-      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-      "pair": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-      "link": "https://axiom.trade/meme/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump?chain=sol",
-      "dex_url": "https://www.geckoterminal.com/solana/pools/AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0003780090391234408,
-      "raw_price": 0.0003761283971377521,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-19T15:01:05.783924+00:00",
-      "opened_at_london": "19 Dec 2026, 15:01 GMT",
-      "high_water": 0.0003780090391234408,
-      "trail_armed": false,
-      "last_price": 0.00036531326040711615,
-      "last_source": "geckoterminal",
-      "reason": "BUY 10% $RATTLE @ 0.000378009 \u2014 5m +2.8% vol $5,969 buys 58/sells 33",
-      "hard_stop": 0.00035910858716726876,
-      "take_profit": 0.0004082497622533161,
-      "trail_activate": 0.00039312940068837846,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.03358591303997571
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -327258,15 +327229,24 @@
       "closed_at": "2026-12-19T15:01:29.818872+00:00",
       "closed_at_london": "19 Dec 2026, 15:01 GMT",
       "opened_at": "2026-12-19T15:00:25.809958+00:00"
+    },
+    {
+      "symbol": "RATTLE",
+      "name": "RATTLE",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0003780090391234408,
+      "exit_price": 0.0003557125,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $RATTLE",
+      "closed_at": "2026-12-19T15:19:33.773243+00:00",
+      "closed_at_london": "19 Dec 2026, 15:19 GMT",
+      "opened_at": "2026-12-19T15:01:05.783924+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-18T14:36:07.647976+00:00",
-      "label": "18 Dec 2026, 14:36 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-18T14:36:31.583067+00:00",
       "label": "18 Dec 2026, 14:36 GMT",
@@ -330266,21 +330246,15 @@
       "label": "19 Dec 2026, 15:19 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-19T15:19:41.742157+00:00",
+      "label": "19 Dec 2026, 15:19 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-18T13:55:15.180841+00:00",
-      "london": "18 Dec 2026, 13:55 GMT",
-      "hhmm": "13:55",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 1 open, equity $0.00",
-      "line": "13:55 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "13:55 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00"
-    },
     {
       "ts": "2026-12-18T14:12:01.718796+00:00",
       "london": "18 Dec 2026, 14:12 GMT",
@@ -335068,6 +335042,18 @@
       "line": "15:01 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00",
       "tag": "LOGGER",
       "message": "15:01 LOGGER: run complete \u2014 29 polls, 1 open, equity $0.00"
+    },
+    {
+      "ts": "2026-12-19T15:19:33.773295+00:00",
+      "london": "19 Dec 2026, 15:19 GMT",
+      "hhmm": "15:19",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $RATTLE",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $RATTLE",
+      "line": "15:19 RISK: SELL stop \u22125% $RATTLE",
+      "tag": "RISK",
+      "message": "15:19 RISK: SELL stop \u22125% $RATTLE"
     }
   ],
   "agents": {
@@ -335140,8 +335126,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -335169,7 +335155,7 @@
     }
   },
   "ticks": 207683,
-  "last_updated": "2026-12-19T15:19:01.760588+00:00",
+  "last_updated": "2026-12-19T15:19:41.742047+00:00",
   "last_updated_london": "19 Dec 2026, 15:19 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -946030,23 +946016,47 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f43631"
+    },
+    {
+      "ts": "2026-12-19T15:19:33.773243+00:00",
+      "london": "19 Dec 2026, 15:19 GMT",
+      "side": "sell",
+      "symbol": "RATTLE",
+      "name": "RATTLE",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0003557125,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f43632"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-19T15:19:01.760588+00:00",
+  "checked_at": "2026-12-19T15:19:41.742047+00:00",
   "checked_at_london": "19 Dec 2026, 15:19 GMT",
   "near_misses": [
     {
       "symbol": "INUTILITY",
       "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
       "link": "https://axiom.trade/meme/595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8?chain=sol",
-      "reason": "buy/sell 45/65 under 1.05",
+      "reason": "buy/sell 66/68 under 1.05",
       "gates": 1,
-      "chg_m5": 12.39,
-      "vol_m5": 6515.0,
-      "score": 8.61
+      "chg_m5": 10.14,
+      "vol_m5": 7553.0,
+      "score": 11.3
+    },
+    {
+      "symbol": "three",
+      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
+      "reason": "5m volume $3,360 under $5k",
+      "gates": 1,
+      "chg_m5": 3.03,
+      "vol_m5": 3360.0,
+      "score": 3.93
     },
     {
       "symbol": "TWO",
@@ -946057,16 +946067,6 @@
       "chg_m5": 1.209,
       "vol_m5": 175.0,
       "score": 0.91
-    },
-    {
-      "symbol": "TAYA",
-      "mint": "CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump",
-      "link": "https://axiom.trade/meme/CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump?chain=sol",
-      "reason": "liquidity $21,515 under $25k \u00b7 5m +41.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 41.23,
-      "vol_m5": 21455.0,
-      "score": 58.23
     },
     {
       "symbol": "EARTH",
