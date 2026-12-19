@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8422405876951331,
-  "wins": 18344,
+  "win_rate": 0.8422478306781139,
+  "wins": 18345,
   "losses": 3436,
-  "closed_trades": 21780,
+  "closed_trades": 21781,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 207248,
-  "open_count": 3,
+  "open_count": 2,
   "last_updated_london": "19 Dec 2026, 10:09 GMT",
-  "last_updated": "2026-12-19T10:09:05.947641+00:00",
+  "last_updated": "2026-12-19T10:09:46.153128+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "18 Dec 2026, 9:26 GMT",
-      "value": 0.0
-    },
     {
       "label": "18 Dec 2026, 9:27 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "19 Dec 2026, 10:09 GMT",
       "value": 0.0
+    },
+    {
+      "label": "19 Dec 2026, 10:09 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "19 Dec 2026, 10:09 GMT",
+      "hhmm": "10:09",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "10:09 RISK: SELL time stop 20m $AgenC",
+      "message": "10:09 RISK: SELL time stop 20m $AgenC",
+      "symbol": null,
+      "action": "SELL time stop 20m $AgenC"
+    },
     {
       "ts": "19 Dec 2026, 10:08 GMT",
       "hhmm": "10:08",
@@ -2451,16 +2461,6 @@
       "message": "07:04 EXECUTOR: SELL take profit +8% $SCLAUDE",
       "symbol": null,
       "action": "SELL take profit +8% $SCLAUDE"
-    },
-    {
-      "ts": "19 Dec 2026, 7:03 GMT",
-      "hhmm": "07:03",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "07:03 RISK: SELL stop −5% $three",
-      "message": "07:03 RISK: SELL stop −5% $three",
-      "symbol": null,
-      "action": "SELL stop −5% $three"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "59 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "41 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "59 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "41 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "3 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "3/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,28 +2575,6 @@
   ],
   "positions": [
     {
-      "symbol": "AgenC",
-      "name": "AgenC",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0038284434036676535,
-      "current_price": 0.003811710138338439,
-      "change_pct": null,
-      "price_source": "geckoterminal",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.004370775159738272,
-      "hard_stop": 0.003637021233484271,
-      "trail_activate": 0.003981581139814359,
-      "opened_at": "19 Dec 2026, 9:49 GMT",
-      "reason": "BUY 10% $AgenC @ 0.00382844 — 5m +1.5% vol $6,852 buys 57/sells 24",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump?chain=sol"
-    },
-    {
       "symbol": "three",
       "name": "three",
       "asset_class": "crypto",
@@ -2604,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0007009415445648629,
-      "current_price": 0.0007263095063851698,
+      "current_price": 0.0007181,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.036191265900860525,
+      "unrealized_pct": 0.024479153173591506,
       "hard_stop": 0.0006658944673366197,
       "trail_activate": 0.0007289792063474574,
       "opened_at": "19 Dec 2026, 9:50 GMT",
@@ -2626,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.00029084699999999995,
-      "current_price": 0.0003057,
+      "current_price": 0.0003131,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.05106808734489299,
+      "unrealized_pct": 0.07651101782036629,
       "hard_stop": 0.00027630464999999995,
       "trail_activate": 0.00030248087999999994,
       "opened_at": "19 Dec 2026, 10:08 GMT",
@@ -2642,6 +2620,26 @@
     }
   ],
   "fills": [
+    {
+      "id": "f43564",
+      "time": "19 Dec 2026, 10:09 GMT",
+      "ts": "2026-12-19T10:09:29.944940+00:00",
+      "side": "sell",
+      "symbol": "AgenC",
+      "name": "AgenC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0037781501895955915,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f43563",
       "time": "19 Dec 2026, 10:08 GMT",
@@ -873904,11 +873902,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 21780,
-    "win_rate": 0.8422405876951331,
+    "closed_trades": 21781,
+    "win_rate": 0.8422478306781139,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 43563
+    "fills": 43564
   },
   "ok": true,
   "totals_cumulative": {
@@ -874048,23 +874046,16 @@
   },
   "ticker": [
     {
-      "symbol": "AgenC",
-      "name": "AgenC",
-      "price": 0.003811710138338439,
-      "change_pct": null,
-      "source": "geckoterminal"
-    },
-    {
       "symbol": "three",
       "name": "three",
-      "price": 0.0007263095063851698,
+      "price": 0.0007181,
       "change_pct": null,
-      "source": "geckoterminal"
+      "source": "dexscreener"
     },
     {
       "symbol": "SANTAMUS",
       "name": "SANTAMUS",
-      "price": 0.0003057,
+      "price": 0.0003131,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -874136,8 +874127,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 21780,
-      "win_rate": 0.8422405876951331,
+      "closed_trades": 21781,
+      "win_rate": 0.8422478306781139,
       "realized_pnl": -100.0
     }
   ],
@@ -874154,61 +874145,51 @@
       "symbol": "Santa",
       "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
       "link": "https://axiom.trade/meme/EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump?chain=sol",
-      "reason": "5m volume $1,144 under $5k",
+      "reason": "5m volume $1,839 under $5k",
       "gates": 1,
-      "chg_m5": 9.343,
-      "vol_m5": 1144.0,
-      "score": 4.45
+      "chg_m5": 9.28,
+      "vol_m5": 1839.0,
+      "score": 5.85
+    },
+    {
+      "symbol": "$XMAS",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "link": "https://axiom.trade/meme/7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump?chain=sol",
+      "reason": "liquidity $21,406 under $25k · 5m volume $4 under $5k",
+      "gates": 2,
+      "chg_m5": 2.05,
+      "vol_m5": 4.0,
+      "score": 3.49
+    },
+    {
+      "symbol": "BAWK",
+      "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+      "link": "https://axiom.trade/meme/8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump?chain=sol",
+      "reason": "5m volume $3,377 under $5k · 5m +0.2% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.24,
+      "vol_m5": 3377.0,
+      "score": 0.37
+    },
+    {
+      "symbol": "ZOGE",
+      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
+      "reason": "5m volume $84 under $5k · 5m -0.5% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.45,
+      "vol_m5": 84.0,
+      "score": -1.25
     },
     {
       "symbol": "CLAV",
       "mint": "nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump",
       "link": "https://axiom.trade/meme/nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump?chain=sol",
-      "reason": "buy/sell 155/155 under 1.05",
-      "gates": 1,
-      "chg_m5": 6.74,
-      "vol_m5": 15726.0,
-      "score": 2.02
-    },
-    {
-      "symbol": "USELESS",
-      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-      "link": "https://axiom.trade/meme/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk?chain=sol",
-      "reason": "5m volume $3,754 under $5k · 5m +0.5% outside +1% to +40%",
+      "reason": "buy/sell 159/171 under 1.05 · 5m -7.6% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.483,
-      "vol_m5": 3754.0,
-      "score": 3.78
-    },
-    {
-      "symbol": "pixel",
-      "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
-      "link": "https://axiom.trade/meme/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump?chain=sol",
-      "reason": "5m volume $219 under $5k · buy/sell 4/5 under 1.05",
-      "gates": 2,
-      "chg_m5": 2.093,
-      "vol_m5": 219.0,
-      "score": 0.68
-    },
-    {
-      "symbol": "TWO",
-      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "link": "https://axiom.trade/meme/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?chain=sol",
-      "reason": "5m volume $485 under $5k · 5m +0.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.249,
-      "vol_m5": 485.0,
-      "score": 0.41
-    },
-    {
-      "symbol": "JIMMY",
-      "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-      "link": "https://axiom.trade/meme/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump?chain=sol",
-      "reason": "5m volume $15 under $5k · buy/sell 1/1 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.266,
-      "vol_m5": 15.0,
-      "score": 0.32
+      "chg_m5": -7.59,
+      "vol_m5": 16596.0,
+      "score": -2.3
     }
   ],
   "helius_status": "",
@@ -874216,7 +874197,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-19T10:09:05.947641+00:00",
+  "checked_at": "2026-12-19T10:09:46.153128+00:00",
   "checked_at_london": "19 Dec 2026, 10:09 GMT",
   "who_we_copy": null
 }
