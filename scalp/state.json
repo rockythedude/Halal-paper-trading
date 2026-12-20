@@ -329161,12 +329161,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-19T03:17:29.174499+00:00",
-      "label": "19 Dec 2026, 3:17 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-19T03:18:09.194067+00:00",
       "label": "19 Dec 2026, 3:18 GMT",
       "equity": 0.0,
@@ -332165,21 +332159,15 @@
       "label": "20 Dec 2026, 3:44 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-20T03:44:39.683187+00:00",
+      "label": "20 Dec 2026, 3:44 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-19T07:05:48.340304+00:00",
-      "london": "19 Dec 2026, 7:05 GMT",
-      "hhmm": "07:05",
-      "agent": "RISK",
-      "action": "SELL stop \u22125% $SCLAUDE",
-      "symbol": null,
-      "reason": "SELL stop \u22125% $SCLAUDE",
-      "line": "07:05 RISK: SELL stop \u22125% $SCLAUDE",
-      "tag": "RISK",
-      "message": "07:05 RISK: SELL stop \u22125% $SCLAUDE"
-    },
     {
       "ts": "2026-12-19T07:05:48.340523+00:00",
       "london": "19 Dec 2026, 7:05 GMT",
@@ -336967,6 +336955,18 @@
       "line": "03:44 EXECUTOR: BUY 10% $DECLAUDE @ 0.000234466 \u2014 5m +1.9% vol $6,970 buys 698/sells 421",
       "tag": "EXECUTOR",
       "message": "03:44 EXECUTOR: BUY 10% $DECLAUDE @ 0.000234466 \u2014 5m +1.9% vol $6,970 buys 698/sells 421"
+    },
+    {
+      "ts": "2026-12-20T03:44:39.683058+00:00",
+      "london": "20 Dec 2026, 3:44 GMT",
+      "hhmm": "03:44",
+      "agent": "LOGGER",
+      "action": "run complete \u2014 29 polls, 4 open, equity $0.00",
+      "symbol": null,
+      "reason": "run complete \u2014 29 polls, 4 open, equity $0.00",
+      "line": "03:44 LOGGER: run complete \u2014 29 polls, 4 open, equity $0.00",
+      "tag": "LOGGER",
+      "message": "03:44 LOGGER: run complete \u2014 29 polls, 4 open, equity $0.00"
     }
   ],
   "agents": {
@@ -336991,8 +336991,8 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "59 pairs \u00b7 1 passed liquidity, age, and 5m momentum",
-      "badge": "1 passed",
+      "activity": "59 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -337067,8 +337067,8 @@
       "open_positions": 0
     }
   },
-  "ticks": 208698,
-  "last_updated": "2026-12-20T03:44:15.706489+00:00",
+  "ticks": 208727,
+  "last_updated": "2026-12-20T03:44:39.679168+00:00",
   "last_updated_london": "20 Dec 2026, 3:44 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -337087,12 +337087,12 @@
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 21935
+    "traded": 21940
   },
   "totals_cumulative": {
-    "scanned": 208698,
+    "scanned": 208727,
     "killed": 0,
-    "traded": 21935
+    "traded": 21940
   },
   "paper_money": true,
   "fills": [
@@ -951364,7 +951364,7 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-20T03:44:15.706489+00:00",
+  "checked_at": "2026-12-20T03:44:39.679168+00:00",
   "checked_at_london": "20 Dec 2026, 3:44 GMT",
   "near_misses": [
     {
@@ -951401,11 +951401,21 @@
       "symbol": "Claudn't",
       "mint": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
       "link": "https://axiom.trade/meme/GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump?chain=sol",
-      "reason": "5m -12.9% outside +1% to +40%",
+      "reason": "5m -16.6% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -12.88,
-      "vol_m5": 12620.0,
-      "score": -32.56
+      "chg_m5": -16.62,
+      "vol_m5": 12570.0,
+      "score": -43.91
+    },
+    {
+      "symbol": "Ultimate",
+      "mint": "9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump",
+      "link": "https://axiom.trade/meme/9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump?chain=sol",
+      "reason": "liquidity $12,176 under $25k \u00b7 market cap $40,929 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 31.86,
+      "vol_m5": 5768.0,
+      "score": 128.48
     },
     {
       "symbol": "TRUMPMAS",
@@ -951416,16 +951426,6 @@
       "chg_m5": 27.63,
       "vol_m5": 11027.0,
       "score": 97.52
-    },
-    {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $424 under $5k \u00b7 5m +0.5% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.48,
-      "vol_m5": 424.0,
-      "score": 2.62
     }
   ]
 }
