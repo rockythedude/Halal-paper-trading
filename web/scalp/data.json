@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8452391676425547,
-  "wins": 18766,
+  "win_rate": 0.8452461379092915,
+  "wins": 18767,
   "losses": 3436,
-  "closed_trades": 22202,
+  "closed_trades": 22203,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -22,7 +22,7 @@
   "ticks": 212236,
   "open_count": 1,
   "last_updated_london": "21 Dec 2026, 22:40 GMT",
-  "last_updated": "2026-12-21T22:40:19.017360+00:00",
+  "last_updated": "2026-12-21T22:40:59.010038+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "20 Dec 2026, 22:14 GMT",
-      "value": 0.0
-    },
     {
       "label": "20 Dec 2026, 22:15 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "21 Dec 2026, 22:40 GMT",
       "value": 0.0
+    },
+    {
+      "label": "21 Dec 2026, 22:40 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "21 Dec 2026, 22:40 GMT",
+      "hhmm": "22:40",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "22:40 EXECUTOR: BUY 10% $MISANTHROPIC @ 0.00017698 — 5m +27.1% vol $86,414 buys 1096/sells 894",
+      "message": "22:40 EXECUTOR: BUY 10% $MISANTHROPIC @ 0.00017698 — 5m +27.1% vol $86,414 buys 1096/sells 894",
+      "symbol": null,
+      "action": "BUY 10% $MISANTHROPIC @ 0.00017698 — 5m +27.1% vol $86,414 buys 1096/sells 894"
+    },
+    {
+      "ts": "21 Dec 2026, 22:40 GMT",
+      "hhmm": "22:40",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "22:40 EXECUTOR: SELL take profit +8% $MISANTHROPIC",
+      "message": "22:40 EXECUTOR: SELL take profit +8% $MISANTHROPIC",
+      "symbol": null,
+      "action": "SELL take profit +8% $MISANTHROPIC"
+    },
     {
       "ts": "21 Dec 2026, 22:40 GMT",
       "hhmm": "22:40",
@@ -2441,26 +2461,6 @@
       "message": "20:59 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 2 open, equity $0.00"
-    },
-    {
-      "ts": "21 Dec 2026, 20:58 GMT",
-      "hhmm": "20:58",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "20:58 EXECUTOR: BUY 10% $MISANTHROPIC @ 0.000318716 — 5m +17.1% vol $86,333 buys 588/sells 510",
-      "message": "20:58 EXECUTOR: BUY 10% $MISANTHROPIC @ 0.000318716 — 5m +17.1% vol $86,333 buys 588/sells 510",
-      "symbol": null,
-      "action": "BUY 10% $MISANTHROPIC @ 0.000318716 — 5m +17.1% vol $86,333 buys 588/sells 510"
-    },
-    {
-      "ts": "21 Dec 2026, 20:58 GMT",
-      "hhmm": "20:58",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "20:58 EXECUTOR: SELL take profit +8% $MISANTHROPIC",
-      "message": "20:58 EXECUTOR: SELL take profit +8% $MISANTHROPIC",
-      "symbol": null,
-      "action": "SELL take profit +8% $MISANTHROPIC"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
-      "badge": "59 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "40 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "59 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "40 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2581,16 +2581,16 @@
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.00016015771092918723,
-      "current_price": 0.00015936090639720124,
+      "entry_price": 0.00017698049999999998,
+      "current_price": 0.0001761,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
       "unrealized_pct": -0.004975124378109319,
-      "hard_stop": 0.00015214982538272787,
-      "trail_activate": 0.00016656401936635472,
+      "hard_stop": 0.00016813147499999997,
+      "trail_activate": 0.00018405971999999998,
       "opened_at": "21 Dec 2026, 22:40 GMT",
-      "reason": "BUY 10% $MISANTHROPIC @ 0.000160158 — 5m +29.0% vol $76,222 buys 1049/sells 823",
+      "reason": "BUY 10% $MISANTHROPIC @ 0.00017698 — 5m +27.1% vol $86,414 buys 1096/sells 894",
       "score": null,
       "tag": "",
       "venue": "",
@@ -2598,6 +2598,46 @@
     }
   ],
   "fills": [
+    {
+      "id": "f44407",
+      "time": "21 Dec 2026, 22:40 GMT",
+      "ts": "2026-12-21T22:40:59.009987+00:00",
+      "side": "buy",
+      "symbol": "MISANTHROPIC",
+      "name": "MISANTHROPIC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00017698049999999998,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f44406",
+      "time": "21 Dec 2026, 22:40 GMT",
+      "ts": "2026-12-21T22:40:59.009634+00:00",
+      "side": "sell",
+      "symbol": "MISANTHROPIC",
+      "name": "MISANTHROPIC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00017521949999999998,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f44405",
       "time": "21 Dec 2026, 22:40 GMT",
@@ -890700,11 +890740,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 22202,
-    "win_rate": 0.8452391676425547,
+    "closed_trades": 22203,
+    "win_rate": 0.8452461379092915,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 44405
+    "fills": 44407
   },
   "ok": true,
   "totals_cumulative": {
@@ -890713,16 +890753,6 @@
     "traded": 22201
   },
   "events": [
-    {
-      "hhmm": "20:55",
-      "ts": "2026-12-21T20:55:21.635545+00:00",
-      "london": "21 Dec 2026, 20:55 GMT",
-      "agent": "EXECUTOR",
-      "action": "SELL take profit +8% $CC",
-      "symbol": "",
-      "reason": "SELL take profit +8% $CC",
-      "line": "20:55 EXECUTOR: SELL take profit +8% $CC"
-    },
     {
       "hhmm": "20:55",
       "ts": "2026-12-21T20:55:21.635581+00:00",
@@ -890832,6 +890862,16 @@
       "symbol": "",
       "reason": "SELL take profit +8% $MISANTHROPIC",
       "line": "22:40 EXECUTOR: SELL take profit +8% $MISANTHROPIC"
+    },
+    {
+      "hhmm": "22:40",
+      "ts": "2026-12-21T22:40:59.009686+00:00",
+      "london": "21 Dec 2026, 22:40 GMT",
+      "agent": "EXECUTOR",
+      "action": "SELL take profit +8% $MISANTHROPIC",
+      "symbol": "",
+      "reason": "SELL take profit +8% $MISANTHROPIC",
+      "line": "22:40 EXECUTOR: SELL take profit +8% $MISANTHROPIC"
     }
   ],
   "role_colors": {
@@ -890846,9 +890886,9 @@
     {
       "symbol": "MISANTHROPIC",
       "name": "MISANTHROPIC",
-      "price": 0.00015936090639720124,
+      "price": 0.0001761,
       "change_pct": null,
-      "source": "geckoterminal"
+      "source": "dexscreener"
     }
   ],
   "desk": "axiom",
@@ -890918,8 +890958,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 22202,
-      "win_rate": 0.8452391676425547,
+      "closed_trades": 22203,
+      "win_rate": 0.8452461379092915,
       "realized_pnl": -100.0
     }
   ],
@@ -890933,64 +890973,54 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "INSTAR",
-      "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-      "link": "https://axiom.trade/meme/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump?chain=sol",
-      "reason": "5m volume $3,974 under $5k",
+      "symbol": "CC",
+      "mint": "9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump",
+      "link": "https://axiom.trade/meme/9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump?chain=sol",
+      "reason": "5m -5.0% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 13.343,
-      "vol_m5": 3974.0,
-      "score": 47.01
-    },
-    {
-      "symbol": "AgenC",
-      "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-      "link": "https://axiom.trade/meme/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump?chain=sol",
-      "reason": "buy/sell 18/23 under 1.05",
-      "gates": 1,
-      "chg_m5": 4.923,
-      "vol_m5": 7623.0,
-      "score": 11.56
-    },
-    {
-      "symbol": "ZOL",
-      "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
-      "link": "https://axiom.trade/meme/UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL?chain=sol",
-      "reason": "buy/sell 133/147 under 1.05",
-      "gates": 1,
-      "chg_m5": 14.462,
-      "vol_m5": 10642.0,
-      "score": 3.27
-    },
-    {
-      "symbol": "Cheese",
-      "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-      "link": "https://axiom.trade/meme/5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump?chain=sol",
-      "reason": "5m volume $4,363 under $5k",
-      "gates": 1,
-      "chg_m5": 1.502,
-      "vol_m5": 4363.0,
-      "score": 0.67
-    },
-    {
-      "symbol": "SLOP",
-      "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
-      "link": "https://axiom.trade/meme/H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump?chain=sol",
-      "reason": "5m -10.4% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -10.417,
-      "vol_m5": 7355.0,
-      "score": -8.14
-    },
-    {
-      "symbol": "SOLC",
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "link": "https://axiom.trade/meme/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC?chain=sol",
-      "reason": "5m -6.8% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -6.831,
-      "vol_m5": 98600.0,
+      "chg_m5": -5.03,
+      "vol_m5": 8489.0,
       "score": -10.81
+    },
+    {
+      "symbol": "YOKAI",
+      "mint": "9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump",
+      "link": "https://axiom.trade/meme/9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump?chain=sol",
+      "reason": "5m -17.8% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -17.79,
+      "vol_m5": 9731.0,
+      "score": -23.34
+    },
+    {
+      "symbol": "CBUCKS",
+      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
+      "reason": "5m volume $1,680 under $5k · buy/sell 6/13 under 1.05",
+      "gates": 2,
+      "chg_m5": 3.53,
+      "vol_m5": 1680.0,
+      "score": 4.89
+    },
+    {
+      "symbol": "Jesus",
+      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "link": "https://axiom.trade/meme/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?chain=sol",
+      "reason": "5m volume $97 under $5k · 5m +0.8% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.78,
+      "vol_m5": 97.0,
+      "score": 0.58
+    },
+    {
+      "symbol": "ZOGE",
+      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
+      "reason": "5m volume $9 under $5k · 5m +0.2% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.23,
+      "vol_m5": 9.0,
+      "score": 0.16
     }
   ],
   "helius_status": "",
@@ -890998,7 +891028,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-21T22:40:19.017360+00:00",
+  "checked_at": "2026-12-21T22:40:59.010038+00:00",
   "checked_at_london": "21 Dec 2026, 22:40 GMT",
   "who_we_copy": null
 }
