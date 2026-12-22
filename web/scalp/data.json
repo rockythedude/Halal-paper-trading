@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 213860,
-  "open_count": 0,
+  "ticks": 213889,
+  "open_count": 1,
   "last_updated_london": "22 Dec 2026, 17:58 GMT",
-  "last_updated": "2026-12-22T17:58:16.795917+00:00",
+  "last_updated": "2026-12-22T17:58:40.816688+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 22379,
+  "traded": 22381,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 22379,
+    "traded": 22381,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "21 Dec 2026, 17:30 GMT",
-      "value": 0.0
-    },
     {
       "label": "21 Dec 2026, 17:31 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "22 Dec 2026, 17:58 GMT",
       "value": 0.0
+    },
+    {
+      "label": "22 Dec 2026, 17:58 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "22 Dec 2026, 17:58 GMT",
+      "hhmm": "17:58",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "17:58 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "message": "17:58 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 1 open, equity $0.00"
+    },
+    {
+      "ts": "22 Dec 2026, 17:58 GMT",
+      "hhmm": "17:58",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "17:58 EXECUTOR: BUY 10% $SWEENY @ 0.000612949 — 5m +4.3% vol $16,422 buys 1271/sells 70",
+      "message": "17:58 EXECUTOR: BUY 10% $SWEENY @ 0.000612949 — 5m +4.3% vol $16,422 buys 1271/sells 70",
+      "symbol": null,
+      "action": "BUY 10% $SWEENY @ 0.000612949 — 5m +4.3% vol $16,422 buys 1271/sells 70"
+    },
     {
       "ts": "22 Dec 2026, 17:58 GMT",
       "hhmm": "17:58",
@@ -2441,26 +2461,6 @@
       "message": "16:54 EXECUTOR: BUY 10% $Grinch @ 0.000801605 — 5m +1.8% vol $10,600 buys 177/sells 122",
       "symbol": null,
       "action": "BUY 10% $Grinch @ 0.000801605 — 5m +1.8% vol $10,600 buys 177/sells 122"
-    },
-    {
-      "ts": "22 Dec 2026, 16:54 GMT",
-      "hhmm": "16:54",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "16:54 EXECUTOR: BUY 10% $SOLC @ 0.00273174 — 5m +5.7% vol $16,452 buys 123/sells 90",
-      "message": "16:54 EXECUTOR: BUY 10% $SOLC @ 0.00273174 — 5m +5.7% vol $16,452 buys 123/sells 90",
-      "symbol": null,
-      "action": "BUY 10% $SOLC @ 0.00273174 — 5m +5.7% vol $16,452 buys 123/sells 90"
-    },
-    {
-      "ts": "22 Dec 2026, 16:54 GMT",
-      "hhmm": "16:54",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "16:54 EXECUTOR: BUY 10% $SPILLY @ 0.000729064 — 5m +21.7% vol $24,910 buys 1031/sells 289",
-      "message": "16:54 EXECUTOR: BUY 10% $SPILLY @ 0.000729064 — 5m +21.7% vol $24,910 buys 1031/sells 289",
-      "symbol": null,
-      "action": "BUY 10% $SPILLY @ 0.000729064 — 5m +21.7% vol $24,910 buys 1031/sells 289"
     }
   ],
   "agents": [
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "55 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "55 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SWEENY",
+      "name": "SWEENY",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0006129495,
+      "current_price": 0.0006099,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.0005823020249999999,
+      "trail_activate": 0.00063746748,
+      "opened_at": "22 Dec 2026, 17:58 GMT",
+      "reason": "BUY 10% $SWEENY @ 0.000612949 — 5m +4.3% vol $16,422 buys 1271/sells 70",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f44761",
+      "time": "22 Dec 2026, 17:58 GMT",
+      "ts": "2026-12-22T17:58:40.816597+00:00",
+      "side": "buy",
+      "symbol": "SWEENY",
+      "name": "SWEENY",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0006129495,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f44760",
       "time": "22 Dec 2026, 17:58 GMT",
@@ -897780,14 +897823,14 @@
     "closed_trades": 22380,
     "win_rate": 0.8464700625558534,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 44760
+    "unrealized_pnl": 0.0,
+    "fills": 44761
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 213860,
+    "scanned": 213889,
     "killed": 0,
-    "traded": 22379
+    "traded": 22381
   },
   "events": [
     {
@@ -897919,7 +897962,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "SWEENY",
+      "name": "SWEENY",
+      "price": 0.0006099,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -898007,9 +898058,19 @@
       "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
       "reason": "5m volume $272 under $5k",
       "gates": 1,
-      "chg_m5": 1.42,
+      "chg_m5": 1.58,
       "vol_m5": 272.0,
-      "score": 11.71
+      "score": 13.82
+    },
+    {
+      "symbol": "MEOWCIA",
+      "mint": "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
+      "link": "https://axiom.trade/meme/rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump?chain=sol",
+      "reason": "5m volume $915 under $5k",
+      "gates": 1,
+      "chg_m5": 2.27,
+      "vol_m5": 915.0,
+      "score": 3.36
     },
     {
       "symbol": "Cheese",
@@ -898022,34 +898083,24 @@
       "score": 1.69
     },
     {
-      "symbol": "USERZERO",
-      "mint": "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump",
-      "link": "https://axiom.trade/meme/5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump?chain=sol",
-      "reason": "liquidity $23,616 under $25k",
-      "gates": 1,
-      "chg_m5": 2.06,
-      "vol_m5": 13006.0,
-      "score": 1.23
-    },
-    {
-      "symbol": "SWEENY",
-      "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
-      "link": "https://axiom.trade/meme/GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump?chain=sol",
-      "reason": "5m -10.1% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -10.12,
-      "vol_m5": 28264.0,
-      "score": -38.15
-    },
-    {
       "symbol": "CBUCKS",
       "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
       "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $540 under $5k · buy/sell 1/3 under 1.05",
+      "reason": "5m volume $393 under $5k · buy/sell 1/1 under 1.05",
       "gates": 2,
-      "chg_m5": 1.16,
-      "vol_m5": 540.0,
-      "score": 1.16
+      "chg_m5": 1.47,
+      "vol_m5": 393.0,
+      "score": 3.71
+    },
+    {
+      "symbol": "Rizzmas",
+      "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+      "link": "https://axiom.trade/meme/85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg?chain=sol",
+      "reason": "5m volume $0 under $5k · 5m -0.1% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.06,
+      "vol_m5": null,
+      "score": -0.18
     },
     {
       "symbol": "SOLC",
@@ -898067,7 +898118,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-22T17:58:16.795917+00:00",
+  "checked_at": "2026-12-22T17:58:40.816688+00:00",
   "checked_at_london": "22 Dec 2026, 17:58 GMT",
   "who_we_copy": null
 }
