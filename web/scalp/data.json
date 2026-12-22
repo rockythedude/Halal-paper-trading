@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 213541,
-  "open_count": 1,
+  "ticks": 213570,
+  "open_count": 2,
   "last_updated_london": "22 Dec 2026, 14:11 GMT",
-  "last_updated": "2026-12-22T14:11:09.781435+00:00",
+  "last_updated": "2026-12-22T14:11:33.665635+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 22306,
+  "traded": 22312,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 22306,
+    "traded": 22312,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "21 Dec 2026, 13:43 GMT",
-      "value": 0.0
-    },
     {
       "label": "21 Dec 2026, 13:44 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "22 Dec 2026, 14:11 GMT",
       "value": 0.0
+    },
+    {
+      "label": "22 Dec 2026, 14:11 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "22 Dec 2026, 14:11 GMT",
+      "hhmm": "14:11",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "14:11 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
+      "message": "14:11 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 2 open, equity $0.00"
+    },
+    {
+      "ts": "22 Dec 2026, 14:11 GMT",
+      "hhmm": "14:11",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "14:11 EXECUTOR: BUY 10% $SOLC @ 0.00220528 — 5m +2.1% vol $39,932 buys 302/sells 210",
+      "message": "14:11 EXECUTOR: BUY 10% $SOLC @ 0.00220528 — 5m +2.1% vol $39,932 buys 302/sells 210",
+      "symbol": null,
+      "action": "BUY 10% $SOLC @ 0.00220528 — 5m +2.1% vol $39,932 buys 302/sells 210"
+    },
     {
       "ts": "22 Dec 2026, 14:10 GMT",
       "hhmm": "14:10",
@@ -2441,26 +2461,6 @@
       "message": "12:48 RISK: SELL stop −5% $Grinch",
       "symbol": null,
       "action": "SELL stop −5% $Grinch"
-    },
-    {
-      "ts": "22 Dec 2026, 12:47 GMT",
-      "hhmm": "12:47",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "12:47 EXECUTOR: BUY 10% $Grinch @ 0.000154167 — 5m +21.8% vol $23,318 buys 644/sells 362",
-      "message": "12:47 EXECUTOR: BUY 10% $Grinch @ 0.000154167 — 5m +21.8% vol $23,318 buys 644/sells 362",
-      "symbol": null,
-      "action": "BUY 10% $Grinch @ 0.000154167 — 5m +21.8% vol $23,318 buys 644/sells 362"
-    },
-    {
-      "ts": "22 Dec 2026, 12:47 GMT",
-      "hhmm": "12:47",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "12:47 EXECUTOR: BUY 10% $fomo @ 0.000336373 — 5m +13.9% vol $9,765 buys 402/sells 54",
-      "message": "12:47 EXECUTOR: BUY 10% $fomo @ 0.000336373 — 5m +13.9% vol $9,765 buys 402/sells 54",
-      "symbol": null,
-      "action": "BUY 10% $fomo @ 0.000336373 — 5m +13.9% vol $9,765 buys 402/sells 54"
     }
   ],
   "agents": [
@@ -2471,7 +2471,7 @@
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
       "activity": "DexScreener 33 tokens · GeckoTerminal unreachable",
-      "badge": "34 pairs",
+      "badge": "35 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "34 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "35 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0008517374999999998,
-      "current_price": 0.0008289,
+      "current_price": 0.0008366,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.026812838462554223,
+      "unrealized_pct": -0.01777249445985396,
       "hard_stop": 0.0008091506249999998,
       "trail_activate": 0.0008858069999999998,
       "opened_at": "22 Dec 2026, 14:10 GMT",
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump?chain=sol"
+    },
+    {
+      "symbol": "SOLC",
+      "name": "SOLC",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.002205282465519822,
+      "current_price": 0.002204,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.0005815425188718804,
+      "hard_stop": 0.002095018342243831,
+      "trail_activate": 0.002293493764140615,
+      "opened_at": "22 Dec 2026, 14:11 GMT",
+      "reason": "BUY 10% $SOLC @ 0.00220528 — 5m +2.1% vol $39,932 buys 302/sells 210",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f44622",
+      "time": "22 Dec 2026, 14:11 GMT",
+      "ts": "2026-12-22T14:11:25.626010+00:00",
+      "side": "buy",
+      "symbol": "SOLC",
+      "name": "SOLC",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.002205282465519822,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f44621",
       "time": "22 Dec 2026, 14:10 GMT",
@@ -895024,13 +895066,13 @@
     "win_rate": 0.845988346033169,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 44621
+    "fills": 44622
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 213541,
+    "scanned": 213570,
     "killed": 0,
-    "traded": 22306
+    "traded": 22312
   },
   "events": [
     {
@@ -895166,7 +895208,14 @@
     {
       "symbol": "BANTHROPIC",
       "name": "BANTHROPIC",
-      "price": 0.0008289,
+      "price": 0.0008366,
+      "change_pct": null,
+      "source": "dexscreener"
+    },
+    {
+      "symbol": "SOLC",
+      "name": "SOLC",
+      "price": 0.002204,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -895308,7 +895357,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-22T14:11:09.781435+00:00",
+  "checked_at": "2026-12-22T14:11:33.665635+00:00",
   "checked_at_london": "22 Dec 2026, 14:11 GMT",
   "who_we_copy": null
 }
