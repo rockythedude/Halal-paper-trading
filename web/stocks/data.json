@@ -3,7 +3,7 @@
   "paper_money": true,
   "desk": "stocks",
   "sandbox_note": "Paper money only. Long stocks from the SPUS screen. Not a fatwa.",
-  "lag_note": "Outside 14:30\u201321:00 London (22 Dec 2026, 2:52 GMT). No new scan.",
+  "lag_note": "NYSE open. London 22 Dec 2026, 19:51 GMT.",
   "screening_method": "SPUS official holdings, plus the SPUS and HLAL ETFs",
   "screen_dropped": [
     {
@@ -25,21 +25,21 @@
   ],
   "starting_capital": 200.0,
   "target": 200.0,
-  "cash": 200.0,
-  "equity": 200.0,
-  "profit": 0.0,
-  "equity_multiple": 1.0,
+  "cash": 99.99,
+  "equity": 199.96,
+  "profit": -0.04,
+  "equity_multiple": 0.9998,
   "wins": 0,
   "losses": 0,
   "win_rate": null,
-  "checked_at": "2026-12-22T02:52:36.264141+00:00",
-  "checked_at_london": "22 Dec 2026, 2:52 GMT",
-  "last_updated": "2026-12-22T02:52:36.264151+00:00",
-  "last_updated_london": "22 Dec 2026, 2:52 GMT",
-  "scanned": 0,
+  "checked_at": "2026-12-22T19:52:05.351827+00:00",
+  "checked_at_london": "22 Dec 2026, 19:52 GMT",
+  "last_updated": "2026-12-22T19:52:05.351832+00:00",
+  "last_updated_london": "22 Dec 2026, 19:52 GMT",
+  "scanned": 36,
   "totals": {
-    "scanned": 0,
-    "traded": 0
+    "scanned": 36,
+    "traded": 1
   },
   "totals_cumulative": {
     "traded": 0
@@ -91,8 +91,59 @@
       "name": "Logger"
     }
   ],
-  "why_they_died": [],
+  "why_they_died": [
+    {
+      "reason": "5m trend is not up",
+      "count": 23
+    },
+    {
+      "reason": "volume under 2x",
+      "count": 9
+    },
+    {
+      "reason": "signal bar was not green",
+      "count": 1
+    },
+    {
+      "reason": "1m or 15m trend is not up",
+      "count": 1
+    },
+    {
+      "reason": "not enough 5m bars",
+      "count": 1
+    }
+  ],
   "events": [
+    {
+      "ts": "2026-12-22T19:52:05.351795+00:00",
+      "london": "22 Dec 2026, 19:52 GMT",
+      "hhmm": "19:52",
+      "agent": "LOGGER",
+      "tag": "LOGGER",
+      "action": "equity 199.96 \u00b7 open 1",
+      "symbol": null,
+      "line": "19:52 LOGGER: equity 199.96 \u00b7 open 1"
+    },
+    {
+      "ts": "2026-12-22T19:52:05.345710+00:00",
+      "london": "22 Dec 2026, 19:52 GMT",
+      "hhmm": "19:52",
+      "agent": "EXECUTOR",
+      "tag": "EXECUTOR",
+      "action": "LONG $GILD 0.6185 @ 161.6854",
+      "symbol": "GILD",
+      "line": "19:52 EXECUTOR: LONG $GILD 0.6185 @ 161.6854"
+    },
+    {
+      "ts": "2026-12-22T19:52:05.339032+00:00",
+      "london": "22 Dec 2026, 19:52 GMT",
+      "hhmm": "19:52",
+      "agent": "SCOUT",
+      "tag": "SCOUT",
+      "action": "Yahoo 1m bars for 36 of 36 names",
+      "symbol": null,
+      "line": "19:52 SCOUT: Yahoo 1m bars for 36 of 36 names"
+    },
     {
       "ts": "2026-12-22T02:52:36.264091+00:00",
       "london": "22 Dec 2026, 2:52 GMT",
@@ -462,43 +513,362 @@
       "action": "Outside 14:30\u201321:00 London (19 Nov 2026, 2:41 GMT). No new scan.",
       "symbol": null,
       "line": "02:41 LOGGER: Outside 14:30\u201321:00 London (19 Nov 2026, 2:41 GMT). No new scan."
-    },
-    {
-      "ts": "2026-11-18T21:18:10.918137+00:00",
-      "london": "18 Nov 2026, 21:18 GMT",
-      "hhmm": "21:18",
-      "agent": "LOGGER",
-      "tag": "LOGGER",
-      "action": "Outside 14:30\u201321:00 London (18 Nov 2026, 21:18 GMT). No new scan.",
-      "symbol": null,
-      "line": "21:18 LOGGER: Outside 14:30\u201321:00 London (18 Nov 2026, 21:18 GMT). No new scan."
-    },
-    {
-      "ts": "2026-11-18T03:09:27.288422+00:00",
-      "london": "18 Nov 2026, 3:09 GMT",
-      "hhmm": "03:09",
-      "agent": "LOGGER",
-      "tag": "LOGGER",
-      "action": "Outside 14:30\u201321:00 London (18 Nov 2026, 3:09 GMT). No new scan.",
-      "symbol": null,
-      "line": "03:09 LOGGER: Outside 14:30\u201321:00 London (18 Nov 2026, 3:09 GMT). No new scan."
-    },
-    {
-      "ts": "2026-11-17T21:39:11.064552+00:00",
-      "london": "17 Nov 2026, 21:39 GMT",
-      "hhmm": "21:39",
-      "agent": "LOGGER",
-      "tag": "LOGGER",
-      "action": "Outside 14:30\u201321:00 London (17 Nov 2026, 21:39 GMT). No new scan.",
-      "symbol": null,
-      "line": "21:39 LOGGER: Outside 14:30\u201321:00 London (17 Nov 2026, 21:39 GMT). No new scan."
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences Inc",
+      "asset_class": "stock",
+      "agent": "Executor",
+      "qty": 0.6184850283135211,
+      "qty_display": "0.6185",
+      "entry_price": 161.68540129852295,
+      "current_price": 161.63499450683594,
+      "unrealized_pnl": -0.03736069626686929,
+      "unrealized_pct": -0.0003117584598373302,
+      "hard_stop": 159.6643337822914,
+      "trail_activate": 165.727536330986,
+      "tag": "LONG"
+    }
+  ],
   "fills": [],
   "closed_log": [],
-  "signals_today": [],
-  "watching": [],
+  "signals_today": [
+    {
+      "symbol": "GILD",
+      "time": "22 Dec 2026, 19:45 GMT",
+      "close": 161.60459899902344,
+      "volume_ratio": 2.43,
+      "result": "filled"
+    }
+  ],
+  "watching": [
+    {
+      "symbol": "NVDA",
+      "last": 135.2899932861328,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.16,
+      "name": "NVIDIA Corp"
+    },
+    {
+      "symbol": "TSLA",
+      "last": 392.18499755859375,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 0.85,
+      "name": "Tesla Inc"
+    },
+    {
+      "symbol": "AMD",
+      "last": 471.3800048828125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.29,
+      "name": "Advanced Micro Devices Inc"
+    },
+    {
+      "symbol": "AAPL",
+      "last": 341.7049865722656,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "up",
+      "volume_ratio": 0.61,
+      "name": "Apple Inc"
+    },
+    {
+      "symbol": "MSFT",
+      "last": 457.55499267578125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.96,
+      "name": "Microsoft Corp"
+    },
+    {
+      "symbol": "AVGO",
+      "last": 388.260009765625,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 1.5,
+      "name": "Broadcom Inc"
+    },
+    {
+      "symbol": "CRM",
+      "last": 154.3699951171875,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 2.0,
+      "name": "Salesforce Inc"
+    },
+    {
+      "symbol": "ADBE",
+      "last": 204.77139282226562,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 1.18,
+      "name": "Adobe Inc"
+    },
+    {
+      "symbol": "ORCL",
+      "last": 117.5250015258789,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.13,
+      "name": "Oracle Corp"
+    },
+    {
+      "symbol": "QCOM",
+      "last": 162.1300048828125,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 2.0,
+      "name": "QUALCOMM Inc"
+    },
+    {
+      "symbol": "TXN",
+      "last": 290.1499938964844,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 1.25,
+      "name": "Texas Instruments Inc"
+    },
+    {
+      "symbol": "AMAT",
+      "last": 299.2300109863281,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.35,
+      "name": "Applied Materials Inc"
+    },
+    {
+      "symbol": "LRCX",
+      "last": 179.91000366210938,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 1.03,
+      "name": "Lam Research Corp"
+    },
+    {
+      "symbol": "MU",
+      "last": 769.1300048828125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.67,
+      "name": "Micron Technology Inc"
+    },
+    {
+      "symbol": "JNJ",
+      "last": 254.5800018310547,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.25,
+      "name": "Johnson & Johnson"
+    },
+    {
+      "symbol": "PG",
+      "last": 174.17999267578125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.01,
+      "name": "Procter & Gamble Co/The"
+    },
+    {
+      "symbol": "HD",
+      "last": 329.32000732421875,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.23,
+      "name": "Home Depot Inc/The"
+    },
+    {
+      "symbol": "LLY",
+      "last": 1320.0999755859375,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.86,
+      "name": "Eli Lilly & Co"
+    },
+    {
+      "symbol": "ABBV",
+      "last": 288.2200012207031,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.73,
+      "name": "AbbVie Inc"
+    },
+    {
+      "symbol": "NKE",
+      "last": 32.345001220703125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.02,
+      "name": "NIKE Inc"
+    },
+    {
+      "symbol": "SPUS",
+      "last": 54.399898529052734,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "\u2014",
+      "volume_ratio": 0.02,
+      "name": "SP Funds S&P 500 Sharia ETF"
+    },
+    {
+      "symbol": "HLAL",
+      "last": 67.86000061035156,
+      "trend_1m": "down",
+      "trend_5m": "\u2014",
+      "trend_15m": "\u2014",
+      "volume_ratio": null,
+      "name": "Wahed FTSE USA Shariah ETF"
+    },
+    {
+      "symbol": "GOOGL",
+      "last": 289.4200134277344,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 0.8,
+      "name": "Alphabet Inc"
+    },
+    {
+      "symbol": "XOM",
+      "last": 158.8300018310547,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 0.77,
+      "name": "ExxonMobil Holdings Corp"
+    },
+    {
+      "symbol": "CSCO",
+      "last": 129.5399932861328,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.01,
+      "name": "Cisco Systems Inc"
+    },
+    {
+      "symbol": "PANW",
+      "last": 491.510009765625,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.74,
+      "name": "Palo Alto Networks Inc"
+    },
+    {
+      "symbol": "MRK",
+      "last": 136.72999572753906,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.99,
+      "name": "Merck & Co Inc"
+    },
+    {
+      "symbol": "TMO",
+      "last": 717.4149780273438,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.96,
+      "name": "Thermo Fisher Scientific Inc"
+    },
+    {
+      "symbol": "IBM",
+      "last": 280.5314025878906,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.0,
+      "name": "International Business Machines Corp"
+    },
+    {
+      "symbol": "CRWD",
+      "last": 253.27000427246094,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.26,
+      "name": "Crowdstrike Holdings Inc"
+    },
+    {
+      "symbol": "ANET",
+      "last": 225.82000732421875,
+      "trend_1m": "down",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 1.14,
+      "name": "Arista Networks Inc"
+    },
+    {
+      "symbol": "LIN",
+      "last": 502.42999267578125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "up",
+      "volume_ratio": 0.79,
+      "name": "Linde PLC"
+    },
+    {
+      "symbol": "GEV",
+      "last": 797.885009765625,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.07,
+      "name": "GE Vernova Inc"
+    },
+    {
+      "symbol": "KLAC",
+      "last": 138.47000122070312,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 0.83,
+      "name": "KLA CORP"
+    },
+    {
+      "symbol": "GILD",
+      "last": 161.60459899902344,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 2.43,
+      "name": "Gilead Sciences Inc"
+    },
+    {
+      "symbol": "PEP",
+      "last": 138.66000366210938,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 1.45,
+      "name": "PepsiCo Inc"
+    }
+  ],
   "equity_curve": [
     {
       "label": "13 Nov 2026, 19:30 GMT",
@@ -534,14 +904,19 @@
       "label": "18 Dec 2026, 18:02 GMT",
       "value": 200.0,
       "ts": "2026-12-18T18:02:05.730383+00:00"
+    },
+    {
+      "label": "22 Dec 2026, 19:51 GMT",
+      "value": 199.96,
+      "ts": "2026-12-22T19:51:59.206249+00:00"
     }
   ],
   "leaderboard": [
     {
       "id": "stocks",
       "name": "Halal stock scanner",
-      "equity": 200.0,
-      "return_pct": 0.0,
+      "equity": 199.96,
+      "return_pct": -0.00018699999999993722,
       "closed_trades": 0,
       "win_rate": null,
       "realized_pnl": 0
@@ -551,8 +926,189 @@
     "closed_trades": 0,
     "win_rate": null,
     "realized_pnl": 0,
-    "unrealized_pnl": 0
+    "unrealized_pnl": -0.04
   },
-  "ticker": [],
-  "screen_note": "Stock universe is the current official holdings of SPUS (SP Funds S&P 500 Sharia Industry Exclusions ETF), downloaded from the fund's public daily holdings file. Holdings date on the file: 12/21/2026. 214 equity names after dropping cash and non-tickers. SPUS applies an AAOIFI-style industry exclusion screen at the fund level; this bot does not re-screen those names and does not issue a fatwa. Scanner keeps a name from the suggested list only when that ticker is in those holdings. SPUS and HLAL stay in as the halal ETFs themselves. Holdings date 12/21/2026."
+  "ticker": [
+    {
+      "symbol": "NVDA",
+      "price": 135.2899932861328,
+      "change": null
+    },
+    {
+      "symbol": "TSLA",
+      "price": 392.18499755859375,
+      "change": null
+    },
+    {
+      "symbol": "AMD",
+      "price": 471.3800048828125,
+      "change": null
+    },
+    {
+      "symbol": "AAPL",
+      "price": 341.7049865722656,
+      "change": null
+    },
+    {
+      "symbol": "MSFT",
+      "price": 457.55499267578125,
+      "change": null
+    },
+    {
+      "symbol": "AVGO",
+      "price": 388.260009765625,
+      "change": null
+    },
+    {
+      "symbol": "CRM",
+      "price": 154.3699951171875,
+      "change": null
+    },
+    {
+      "symbol": "ADBE",
+      "price": 204.77139282226562,
+      "change": null
+    },
+    {
+      "symbol": "ORCL",
+      "price": 117.5250015258789,
+      "change": null
+    },
+    {
+      "symbol": "QCOM",
+      "price": 162.1300048828125,
+      "change": null
+    },
+    {
+      "symbol": "TXN",
+      "price": 290.1499938964844,
+      "change": null
+    },
+    {
+      "symbol": "AMAT",
+      "price": 299.2300109863281,
+      "change": null
+    },
+    {
+      "symbol": "LRCX",
+      "price": 179.91000366210938,
+      "change": null
+    },
+    {
+      "symbol": "MU",
+      "price": 769.1300048828125,
+      "change": null
+    },
+    {
+      "symbol": "JNJ",
+      "price": 254.5800018310547,
+      "change": null
+    },
+    {
+      "symbol": "PG",
+      "price": 174.17999267578125,
+      "change": null
+    },
+    {
+      "symbol": "HD",
+      "price": 329.32000732421875,
+      "change": null
+    },
+    {
+      "symbol": "LLY",
+      "price": 1320.0999755859375,
+      "change": null
+    },
+    {
+      "symbol": "ABBV",
+      "price": 288.2200012207031,
+      "change": null
+    },
+    {
+      "symbol": "NKE",
+      "price": 32.345001220703125,
+      "change": null
+    },
+    {
+      "symbol": "SPUS",
+      "price": 54.399898529052734,
+      "change": null
+    },
+    {
+      "symbol": "HLAL",
+      "price": 67.86000061035156,
+      "change": null
+    },
+    {
+      "symbol": "GOOGL",
+      "price": 289.4200134277344,
+      "change": null
+    },
+    {
+      "symbol": "XOM",
+      "price": 158.8300018310547,
+      "change": null
+    },
+    {
+      "symbol": "CSCO",
+      "price": 129.5399932861328,
+      "change": null
+    },
+    {
+      "symbol": "PANW",
+      "price": 491.510009765625,
+      "change": null
+    },
+    {
+      "symbol": "MRK",
+      "price": 136.72999572753906,
+      "change": null
+    },
+    {
+      "symbol": "TMO",
+      "price": 717.4149780273438,
+      "change": null
+    },
+    {
+      "symbol": "IBM",
+      "price": 280.5314025878906,
+      "change": null
+    },
+    {
+      "symbol": "CRWD",
+      "price": 253.27000427246094,
+      "change": null
+    },
+    {
+      "symbol": "ANET",
+      "price": 225.82000732421875,
+      "change": null
+    },
+    {
+      "symbol": "LIN",
+      "price": 502.42999267578125,
+      "change": null
+    },
+    {
+      "symbol": "GEV",
+      "price": 797.885009765625,
+      "change": null
+    },
+    {
+      "symbol": "KLAC",
+      "price": 138.47000122070312,
+      "change": null
+    },
+    {
+      "symbol": "GILD",
+      "price": 161.60459899902344,
+      "change": null
+    },
+    {
+      "symbol": "PEP",
+      "price": 138.66000366210938,
+      "change": null
+    }
+  ],
+  "screen_note": "Stock universe is the current official holdings of SPUS (SP Funds S&P 500 Sharia Industry Exclusions ETF), downloaded from the fund's public daily holdings file. Holdings date on the file: 12/22/2026. 214 equity names after dropping cash and non-tickers. SPUS applies an AAOIFI-style industry exclusion screen at the fund level; this bot does not re-screen those names and does not issue a fatwa. Scanner keeps a name from the suggested list only when that ticker is in those holdings. SPUS and HLAL stay in as the halal ETFs themselves. Holdings date 12/22/2026."
 }
