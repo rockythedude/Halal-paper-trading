@@ -3,7 +3,36 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "XMAS",
+      "name": "XMAS",
+      "mint": "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump",
+      "pair": "8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH",
+      "link": "https://axiom.trade/meme/8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump?chain=sol",
+      "dex_url": "https://dexscreener.com/solana/8cudayokklv6ggyt6g1j5dpiexhnezytx566wqnntnuh",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "entry_price": 0.000236778,
+      "raw_price": 0.0002356,
+      "entry_fee": 0.0,
+      "cost_basis": 0.0,
+      "opened_at": "2026-12-23T23:09:50.375033+00:00",
+      "opened_at_london": "23 Dec 2026, 23:09 GMT",
+      "high_water": 0.000236778,
+      "trail_armed": false,
+      "last_price": 0.0002356,
+      "last_source": "dexscreener",
+      "reason": "BUY 10% $XMAS @ 0.000236778 \u2014 5m +16.3% vol $58,042 buys 1632/sells 232",
+      "hard_stop": 0.0002249391,
+      "take_profit": 0.00025572024,
+      "trail_activate": 0.00024624912,
+      "market_value": 0.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -339818,12 +339847,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-22T22:26:17.403054+00:00",
-      "label": "22 Dec 2026, 22:26 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-22T22:26:57.419591+00:00",
       "label": "22 Dec 2026, 22:26 GMT",
       "equity": 0.0,
@@ -342822,21 +342845,15 @@
       "label": "23 Dec 2026, 23:09 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-23T23:10:14.259642+00:00",
+      "label": "23 Dec 2026, 23:10 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-23T02:31:29.456845+00:00",
-      "london": "23 Dec 2026, 2:31 GMT",
-      "hhmm": "02:31",
-      "agent": "EXECUTOR",
-      "action": "SELL trail 2.5% $SYRUP",
-      "symbol": null,
-      "reason": "SELL trail 2.5% $SYRUP",
-      "line": "02:31 EXECUTOR: SELL trail 2.5% $SYRUP",
-      "tag": "EXECUTOR",
-      "message": "02:31 EXECUTOR: SELL trail 2.5% $SYRUP"
-    },
     {
       "ts": "2026-12-23T02:32:33.444749+00:00",
       "london": "23 Dec 2026, 2:32 GMT",
@@ -347624,6 +347641,18 @@
       "line": "23:09 RISK: SELL stop \u22125% $PLEDGY",
       "tag": "RISK",
       "message": "23:09 RISK: SELL stop \u22125% $PLEDGY"
+    },
+    {
+      "ts": "2026-12-23T23:09:50.375083+00:00",
+      "london": "23 Dec 2026, 23:09 GMT",
+      "hhmm": "23:09",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $XMAS @ 0.000236778 \u2014 5m +16.3% vol $58,042 buys 1632/sells 232",
+      "symbol": null,
+      "reason": "BUY 10% $XMAS @ 0.000236778 \u2014 5m +16.3% vol $58,042 buys 1632/sells 232",
+      "line": "23:09 EXECUTOR: BUY 10% $XMAS @ 0.000236778 \u2014 5m +16.3% vol $58,042 buys 1632/sells 232",
+      "tag": "EXECUTOR",
+      "message": "23:09 EXECUTOR: BUY 10% $XMAS @ 0.000236778 \u2014 5m +16.3% vol $58,042 buys 1632/sells 232"
     }
   ],
   "agents": {
@@ -347632,8 +347661,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 40 pools",
-      "badge": "78 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "57 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -347648,7 +347677,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "78 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "57 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -347696,8 +347725,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -347725,8 +347754,8 @@
     }
   },
   "ticks": 216325,
-  "last_updated": "2026-12-23T23:09:34.385103+00:00",
-  "last_updated_london": "23 Dec 2026, 23:09 GMT",
+  "last_updated": "2026-12-23T23:10:14.259516+00:00",
+  "last_updated_london": "23 Dec 2026, 23:10 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -982064,43 +982093,37 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f45308"
+    },
+    {
+      "ts": "2026-12-23T23:09:50.375033+00:00",
+      "london": "23 Dec 2026, 23:09 GMT",
+      "side": "buy",
+      "symbol": "XMAS",
+      "name": "XMAS",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.000236778,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f45309"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-23T23:09:34.385103+00:00",
-  "checked_at_london": "23 Dec 2026, 23:09 GMT",
+  "checked_at": "2026-12-23T23:10:14.259516+00:00",
+  "checked_at_london": "23 Dec 2026, 23:10 GMT",
   "near_misses": [
-    {
-      "symbol": "XMAS",
-      "mint": "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump",
-      "link": "https://axiom.trade/meme/8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump?chain=sol",
-      "reason": "5m +58.0% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 57.96,
-      "vol_m5": 49144.0,
-      "score": 278.22
-    },
     {
       "symbol": "DOUGH",
       "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
       "link": "https://axiom.trade/meme/H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ?chain=sol",
-      "reason": "5m volume $2,156 under $5k",
+      "reason": "5m volume $2,528 under $5k",
       "gates": 1,
-      "chg_m5": 15.145,
-      "vol_m5": 2156.0,
-      "score": 19.97
-    },
-    {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $1,600 under $5k",
-      "gates": 1,
-      "chg_m5": 4.72,
-      "vol_m5": 1600.0,
-      "score": 16.52
+      "chg_m5": 11.829,
+      "vol_m5": 2528.0,
+      "score": 15.6
     },
     {
       "symbol": "GRINCH",
@@ -982116,21 +982139,41 @@
       "symbol": "PLEDGY",
       "mint": "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ",
       "link": "https://axiom.trade/meme/E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ?chain=sol",
-      "reason": "buy/sell 67/64 under 1.05",
+      "reason": "buy/sell 69/67 under 1.05",
       "gates": 1,
-      "chg_m5": 4.82,
-      "vol_m5": 8087.0,
-      "score": 1.26
+      "chg_m5": 4.31,
+      "vol_m5": 8159.0,
+      "score": 1.11
     },
     {
       "symbol": "SOLC",
       "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
       "link": "https://axiom.trade/meme/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC?chain=sol",
-      "reason": "5m volume $2,932 under $5k",
+      "reason": "5m volume $3,102 under $5k",
       "gates": 1,
-      "chg_m5": 1.411,
-      "vol_m5": 2932.0,
-      "score": 1.02
+      "chg_m5": 1.742,
+      "vol_m5": 3102.0,
+      "score": 1.0
+    },
+    {
+      "symbol": "Qavvi",
+      "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+      "link": "https://axiom.trade/meme/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump?chain=sol",
+      "reason": "5m volume $525 under $5k",
+      "gates": 1,
+      "chg_m5": 2.217,
+      "vol_m5": 525.0,
+      "score": 0.67
+    },
+    {
+      "symbol": "ZEC",
+      "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "link": "https://axiom.trade/meme/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS?chain=sol",
+      "reason": "5m +0.1% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": 0.104,
+      "vol_m5": 111648.0,
+      "score": 0.33
     }
   ]
 }
