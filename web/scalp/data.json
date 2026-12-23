@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8471734199172708,
-  "wins": 19047,
+  "win_rate": 0.8471802170432308,
+  "wins": 19048,
   "losses": 3436,
-  "closed_trades": 22483,
+  "closed_trades": 22484,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 214585,
-  "open_count": 2,
+  "open_count": 1,
   "last_updated_london": "23 Dec 2026, 2:31 GMT",
-  "last_updated": "2026-12-23T02:31:05.578809+00:00",
+  "last_updated": "2026-12-23T02:31:45.464470+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "22 Dec 2026, 1:46 GMT",
-      "value": 0.0
-    },
     {
       "label": "22 Dec 2026, 1:47 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "23 Dec 2026, 2:31 GMT",
       "value": 0.0
+    },
+    {
+      "label": "23 Dec 2026, 2:31 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "23 Dec 2026, 2:31 GMT",
+      "hhmm": "02:31",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "02:31 EXECUTOR: SELL trail 2.5% $SYRUP",
+      "message": "02:31 EXECUTOR: SELL trail 2.5% $SYRUP",
+      "symbol": null,
+      "action": "SELL trail 2.5% $SYRUP"
+    },
     {
       "ts": "23 Dec 2026, 2:31 GMT",
       "hhmm": "02:31",
@@ -2451,16 +2461,6 @@
       "message": "00:30 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "23 Dec 2026, 0:29 GMT",
-      "hhmm": "00:29",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "00:29 EXECUTOR: BUY 10% $Grinch @ 0.000432049 — 5m +9.2% vol $18,906 buys 181/sells 157",
-      "message": "00:29 EXECUTOR: BUY 10% $Grinch @ 0.000432049 — 5m +9.2% vol $18,906 buys 181/sells 157",
-      "symbol": null,
-      "action": "BUY 10% $Grinch @ 0.000432049 — 5m +9.2% vol $18,906 buys 181/sells 157"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
-      "badge": "78 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
+      "badge": "39 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "78 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "39 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,28 +2575,6 @@
   ],
   "positions": [
     {
-      "symbol": "SYRUP",
-      "name": "SYRUP",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0003783824999999999,
-      "current_price": 0.0003968,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.04867429122647082,
-      "hard_stop": 0.00035946337499999994,
-      "trail_activate": 0.0003935177999999999,
-      "opened_at": "23 Dec 2026, 2:13 GMT",
-      "reason": "BUY 10% $SYRUP @ 0.000378382 — 5m +17.6% vol $30,283 buys 192/sells 173",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp?chain=sol"
-    },
-    {
       "symbol": "GRIFFAIN",
       "name": "GRIFFAIN",
       "asset_class": "crypto",
@@ -2604,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.010418477326210854,
-      "current_price": 0.010159199430840697,
+      "current_price": 0.01014,
       "change_pct": null,
-      "price_source": "geckoterminal",
+      "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.024886352127279188,
+      "unrealized_pct": -0.026729177162027273,
       "hard_stop": 0.00989755345990031,
       "trail_activate": 0.010835216419259289,
       "opened_at": "23 Dec 2026, 2:13 GMT",
@@ -2620,6 +2598,26 @@
     }
   ],
   "fills": [
+    {
+      "id": "f44969",
+      "time": "23 Dec 2026, 2:31 GMT",
+      "ts": "2026-12-23T02:31:29.456796+00:00",
+      "side": "sell",
+      "symbol": "SYRUP",
+      "name": "SYRUP",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00037999050000000003,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f44968",
       "time": "23 Dec 2026, 2:31 GMT",
@@ -901982,11 +901980,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 22483,
-    "win_rate": 0.8471734199172708,
+    "closed_trades": 22484,
+    "win_rate": 0.8471802170432308,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 44968
+    "fills": 44969
   },
   "ok": true,
   "totals_cumulative": {
@@ -902126,18 +902124,11 @@
   },
   "ticker": [
     {
-      "symbol": "SYRUP",
-      "name": "SYRUP",
-      "price": 0.0003968,
-      "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
       "symbol": "GRIFFAIN",
       "name": "GRIFFAIN",
-      "price": 0.010159199430840697,
+      "price": 0.01014,
       "change_pct": null,
-      "source": "geckoterminal"
+      "source": "dexscreener"
     }
   ],
   "desk": "axiom",
@@ -902207,8 +902198,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 22483,
-      "win_rate": 0.8471734199172708,
+      "closed_trades": 22484,
+      "win_rate": 0.8471802170432308,
       "realized_pnl": -100.0
     }
   ],
@@ -902225,61 +902216,61 @@
       "symbol": "zANT",
       "mint": "GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump",
       "link": "https://axiom.trade/meme/GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump?chain=sol",
-      "reason": "5m +136.0% outside +1% to +40%",
+      "reason": "5m +42.2% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 136.0,
-      "vol_m5": 44355.0,
-      "score": 726.84
+      "chg_m5": 42.21,
+      "vol_m5": 41698.0,
+      "score": 207.25
     },
     {
-      "symbol": "Grinch",
-      "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-      "link": "https://axiom.trade/meme/FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler?chain=sol",
-      "reason": "buy/sell 150/248 under 1.05",
+      "symbol": "ZOGE",
+      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
+      "reason": "5m volume $280 under $5k",
       "gates": 1,
-      "chg_m5": 21.992,
-      "vol_m5": 21389.0,
-      "score": 37.14
+      "chg_m5": 1.41,
+      "vol_m5": 280.0,
+      "score": 4.48
     },
     {
-      "symbol": "three",
-      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
-      "reason": "5m volume $21 under $5k",
+      "symbol": "SYRUP",
+      "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+      "link": "https://axiom.trade/meme/R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp?chain=sol",
+      "reason": "5m -3.2% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 1.69,
-      "vol_m5": 21.0,
-      "score": 1.27
-    },
-    {
-      "symbol": "SOLC",
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "link": "https://axiom.trade/meme/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC?chain=sol",
-      "reason": "5m -0.8% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -0.843,
-      "vol_m5": 6040.0,
-      "score": -1.02
+      "chg_m5": -3.25,
+      "vol_m5": 9341.0,
+      "score": -2.13
     },
     {
       "symbol": "ZECC",
       "mint": "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump",
       "link": "https://axiom.trade/meme/HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump?chain=sol",
-      "reason": "5m -20.7% outside +1% to +40%",
+      "reason": "5m -31.2% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -20.7,
-      "vol_m5": 14800.0,
-      "score": -18.14
+      "chg_m5": -31.23,
+      "vol_m5": 11966.0,
+      "score": -22.99
     },
     {
       "symbol": "ZECVIRUS",
       "mint": "7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump",
       "link": "https://axiom.trade/meme/7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump?chain=sol",
-      "reason": "liquidity $0 under $25k · market cap $9,979 outside $100k–$100M",
+      "reason": "liquidity $0 under $25k · market cap $11,429 outside $100k–$100M",
       "gates": 2,
-      "chg_m5": 13.24,
-      "vol_m5": 7965.0,
-      "score": 33.26
+      "chg_m5": 35.06,
+      "vol_m5": 9070.0,
+      "score": 92.97
+    },
+    {
+      "symbol": "SOLG",
+      "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+      "link": "https://axiom.trade/meme/GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump?chain=sol",
+      "reason": "liquidity $19,006 under $25k · market cap $89,678 outside $100k–$100M",
+      "gates": 2,
+      "chg_m5": 14.58,
+      "vol_m5": 18425.0,
+      "score": 13.77
     }
   ],
   "helius_status": "",
@@ -902287,7 +902278,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-23T02:31:05.578809+00:00",
+  "checked_at": "2026-12-23T02:31:45.464470+00:00",
   "checked_at_london": "23 Dec 2026, 2:31 GMT",
   "who_we_copy": null
 }
