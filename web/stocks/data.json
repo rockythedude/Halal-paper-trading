@@ -3,7 +3,7 @@
   "paper_money": true,
   "desk": "stocks",
   "sandbox_note": "Paper money only. Long stocks from the SPUS screen. Not a fatwa.",
-  "lag_note": "NYSE open. London 23 Dec 2026, 19:31 GMT.",
+  "lag_note": "Outside 14:30\u201321:00 London (23 Dec 2026, 23:51 GMT). No new scan.",
   "screening_method": "SPUS official holdings, plus the SPUS and HLAL ETFs",
   "screen_dropped": [
     {
@@ -25,24 +25,24 @@
   ],
   "starting_capital": 200.0,
   "target": 200.0,
-  "cash": 99.92,
+  "cash": 199.77,
   "equity": 199.77,
   "profit": -0.23,
   "equity_multiple": 0.9989,
   "wins": 0,
-  "losses": 1,
+  "losses": 2,
   "win_rate": 0.0,
-  "checked_at": "2026-12-23T19:31:47.886881+00:00",
-  "checked_at_london": "23 Dec 2026, 19:31 GMT",
-  "last_updated": "2026-12-23T19:31:47.886887+00:00",
-  "last_updated_london": "23 Dec 2026, 19:31 GMT",
+  "checked_at": "2026-12-23T23:51:07.647614+00:00",
+  "checked_at_london": "23 Dec 2026, 23:51 GMT",
+  "last_updated": "2026-12-23T23:51:07.647621+00:00",
+  "last_updated_london": "23 Dec 2026, 23:51 GMT",
   "scanned": 36,
   "totals": {
     "scanned": 36,
     "traded": 2
   },
   "totals_cumulative": {
-    "traded": 1
+    "traded": 2
   },
   "risk_rules": {
     "mode": "stocks",
@@ -106,6 +106,36 @@
     }
   ],
   "events": [
+    {
+      "ts": "2026-12-23T23:51:07.647555+00:00",
+      "london": "23 Dec 2026, 23:51 GMT",
+      "hhmm": "23:51",
+      "agent": "LOGGER",
+      "tag": "LOGGER",
+      "action": "equity 199.77 \u00b7 open 0",
+      "symbol": null,
+      "line": "23:51 LOGGER: equity 199.77 \u00b7 open 0"
+    },
+    {
+      "ts": "2026-12-23T23:51:07.637393+00:00",
+      "london": "23 Dec 2026, 23:51 GMT",
+      "hhmm": "23:51",
+      "agent": "RISK",
+      "tag": "RISK",
+      "action": "exit $GOOGL flat 10m before the close pnl -0.07",
+      "symbol": "GOOGL",
+      "line": "23:51 RISK: exit $GOOGL flat 10m before the close pnl -0.07"
+    },
+    {
+      "ts": "2026-12-23T23:51:07.637234+00:00",
+      "london": "23 Dec 2026, 23:51 GMT",
+      "hhmm": "23:51",
+      "agent": "SCOUT",
+      "tag": "SCOUT",
+      "action": "Yahoo 1m bars for 36 of 36 names",
+      "symbol": null,
+      "line": "23:51 SCOUT: Yahoo 1m bars for 36 of 36 names"
+    },
     {
       "ts": "2026-12-23T19:31:47.886820+00:00",
       "london": "23 Dec 2026, 19:31 GMT",
@@ -475,56 +505,24 @@
       "action": "NYSE is holiday (26 Nov 2026, 17:13 EST). No scan.",
       "symbol": null,
       "line": "22:13 LOGGER: NYSE is holiday (26 Nov 2026, 17:13 EST). No scan."
-    },
-    {
-      "ts": "2026-11-25T22:20:21.562984+00:00",
-      "london": "25 Nov 2026, 22:20 GMT",
-      "hhmm": "22:20",
-      "agent": "LOGGER",
-      "tag": "LOGGER",
-      "action": "Outside 14:30\u201321:00 London (25 Nov 2026, 22:20 GMT). No new scan.",
-      "symbol": null,
-      "line": "22:20 LOGGER: Outside 14:30\u201321:00 London (25 Nov 2026, 22:20 GMT). No new scan."
-    },
-    {
-      "ts": "2026-11-24T22:58:34.024101+00:00",
-      "london": "24 Nov 2026, 22:58 GMT",
-      "hhmm": "22:58",
-      "agent": "LOGGER",
-      "tag": "LOGGER",
-      "action": "Outside 14:30\u201321:00 London (24 Nov 2026, 22:58 GMT). No new scan.",
-      "symbol": null,
-      "line": "22:58 LOGGER: Outside 14:30\u201321:00 London (24 Nov 2026, 22:58 GMT). No new scan."
-    },
-    {
-      "ts": "2026-11-24T00:42:26.719826+00:00",
-      "london": "24 Nov 2026, 0:42 GMT",
-      "hhmm": "00:42",
-      "agent": "LOGGER",
-      "tag": "LOGGER",
-      "action": "Outside 14:30\u201321:00 London (24 Nov 2026, 0:42 GMT). No new scan.",
-      "symbol": null,
-      "line": "00:42 LOGGER: Outside 14:30\u201321:00 London (24 Nov 2026, 0:42 GMT). No new scan."
     }
   ],
-  "positions": [
+  "positions": [],
+  "fills": [
     {
+      "time": "23 Dec 2026, 23:51 GMT",
+      "side": "sell",
       "symbol": "GOOGL",
-      "name": "Alphabet Inc",
-      "asset_class": "stock",
-      "agent": "Executor",
+      "name": "in 23 Dec 2026, 19:31 GMT @ 289.3977393493652",
+      "asset_class": "flat 10m before the close",
       "qty": 0.3452713563853178,
       "qty_display": "0.3453",
-      "entry_price": 289.3977393493652,
-      "current_price": 289.2099914550781,
-      "unrealized_pnl": -0.06827668368284724,
-      "unrealized_pct": -0.0006487538386070746,
-      "hard_stop": 285.78026760749816,
-      "trail_activate": 296.63268283309935,
-      "tag": "LONG"
-    }
-  ],
-  "fills": [
+      "price": 289.2153053588867,
+      "value": 99.86,
+      "pnl": -0.0699,
+      "pnl_pct": -0.0006303918990129276,
+      "tag": "flat 10m before the close"
+    },
     {
       "time": "23 Dec 2026, 0:10 GMT",
       "side": "sell",
@@ -541,6 +539,20 @@
     }
   ],
   "closed_log": [
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc",
+      "qty": 0.3452713563853178,
+      "entry_price": 289.3977393493652,
+      "exit_price": 289.2153053588867,
+      "entry_london": "23 Dec 2026, 19:31 GMT",
+      "exit_london": "23 Dec 2026, 23:51 GMT",
+      "opened_at": "2026-12-23T19:31:47.876016+00:00",
+      "closed_at": "2026-12-23T23:51:07.637373+00:00",
+      "pnl": -0.0699,
+      "pnl_pct": -0.0006303918990129276,
+      "reason": "flat 10m before the close"
+    },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences Inc",
@@ -568,191 +580,191 @@
   "watching": [
     {
       "symbol": "NVDA",
-      "last": 138.7449951171875,
-      "trend_1m": "down",
+      "last": 140.72000122070312,
+      "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.56,
+      "volume_ratio": 1.02,
       "name": "NVIDIA Corp"
     },
     {
       "symbol": "TSLA",
-      "last": 394.0199890136719,
-      "trend_1m": "down",
+      "last": 393.9599914550781,
+      "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.96,
+      "volume_ratio": 1.01,
       "name": "Tesla Inc"
     },
     {
       "symbol": "AMD",
-      "last": 478.3349914550781,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "down",
-      "volume_ratio": 0.15,
-      "name": "Advanced Micro Devices Inc"
-    },
-    {
-      "symbol": "AAPL",
-      "last": 342.94000244140625,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "up",
-      "volume_ratio": 0.73,
-      "name": "Apple Inc"
-    },
-    {
-      "symbol": "MSFT",
-      "last": 458.96099853515625,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "up",
-      "volume_ratio": 0.95,
-      "name": "Microsoft Corp"
-    },
-    {
-      "symbol": "AVGO",
-      "last": 395.8599853515625,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "up",
-      "volume_ratio": 0.13,
-      "name": "Broadcom Inc"
-    },
-    {
-      "symbol": "CRM",
-      "last": 154.0399932861328,
-      "trend_1m": "down",
-      "trend_5m": "up",
-      "trend_15m": "down",
-      "volume_ratio": 0.21,
-      "name": "Salesforce Inc"
-    },
-    {
-      "symbol": "ADBE",
-      "last": 204.875,
-      "trend_1m": "down",
-      "trend_5m": "up",
-      "trend_15m": "up",
-      "volume_ratio": 0.54,
-      "name": "Adobe Inc"
-    },
-    {
-      "symbol": "ORCL",
-      "last": 118.2864990234375,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "down",
-      "volume_ratio": 0.17,
-      "name": "Oracle Corp"
-    },
-    {
-      "symbol": "QCOM",
-      "last": 162.22500610351562,
-      "trend_1m": "down",
-      "trend_5m": "down",
-      "trend_15m": "down",
-      "volume_ratio": 1.1,
-      "name": "QUALCOMM Inc"
-    },
-    {
-      "symbol": "TXN",
-      "last": 291.1600036621094,
-      "trend_1m": "down",
-      "trend_5m": "down",
-      "trend_15m": "up",
-      "volume_ratio": 1.63,
-      "name": "Texas Instruments Inc"
-    },
-    {
-      "symbol": "AMAT",
-      "last": 297.9200134277344,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "down",
-      "volume_ratio": 1.03,
-      "name": "Applied Materials Inc"
-    },
-    {
-      "symbol": "LRCX",
-      "last": 179.25999450683594,
+      "last": 487.3699951171875,
       "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "down",
       "volume_ratio": 0.99,
+      "name": "Advanced Micro Devices Inc"
+    },
+    {
+      "symbol": "AAPL",
+      "last": 342.3399963378906,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "up",
+      "volume_ratio": 0.94,
+      "name": "Apple Inc"
+    },
+    {
+      "symbol": "MSFT",
+      "last": 460.1000061035156,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 1.8,
+      "name": "Microsoft Corp"
+    },
+    {
+      "symbol": "AVGO",
+      "last": 399.3599853515625,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 1.86,
+      "name": "Broadcom Inc"
+    },
+    {
+      "symbol": "CRM",
+      "last": 153.77999877929688,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 5.76,
+      "name": "Salesforce Inc"
+    },
+    {
+      "symbol": "ADBE",
+      "last": 205.02999877929688,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 6.63,
+      "name": "Adobe Inc"
+    },
+    {
+      "symbol": "ORCL",
+      "last": 117.83000183105469,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 1.38,
+      "name": "Oracle Corp"
+    },
+    {
+      "symbol": "QCOM",
+      "last": 164.1649932861328,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 11.87,
+      "name": "QUALCOMM Inc"
+    },
+    {
+      "symbol": "TXN",
+      "last": 293.7950134277344,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 19.87,
+      "name": "Texas Instruments Inc"
+    },
+    {
+      "symbol": "AMAT",
+      "last": 302.25,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 12.64,
+      "name": "Applied Materials Inc"
+    },
+    {
+      "symbol": "LRCX",
+      "last": 181.2899932861328,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "down",
+      "volume_ratio": 1.27,
       "name": "Lam Research Corp"
     },
     {
       "symbol": "MU",
-      "last": 769.3599853515625,
+      "last": 770.4099731445312,
       "trend_1m": "down",
       "trend_5m": "up",
       "trend_15m": "down",
-      "volume_ratio": 0.97,
+      "volume_ratio": 1.03,
       "name": "Micron Technology Inc"
     },
     {
       "symbol": "JNJ",
-      "last": 255.66009521484375,
-      "trend_1m": "down",
+      "last": 256.1700134277344,
+      "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.96,
+      "volume_ratio": 1.34,
       "name": "Johnson & Johnson"
     },
     {
       "symbol": "PG",
-      "last": 175.19000244140625,
-      "trend_1m": "down",
+      "last": 175.14999389648438,
+      "trend_1m": "up",
       "trend_5m": "down",
       "trend_15m": "up",
-      "volume_ratio": 1.16,
+      "volume_ratio": 8.25,
       "name": "Procter & Gamble Co/The"
     },
     {
       "symbol": "HD",
-      "last": 330.6300048828125,
-      "trend_1m": "down",
-      "trend_5m": "down",
+      "last": 331.32000732421875,
+      "trend_1m": "up",
+      "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 2.28,
+      "volume_ratio": 10.35,
       "name": "Home Depot Inc/The"
     },
     {
       "symbol": "LLY",
-      "last": 1331.989990234375,
-      "trend_1m": "up",
-      "trend_5m": "up",
-      "trend_15m": "up",
-      "volume_ratio": 0.14,
+      "last": 1329.1300048828125,
+      "trend_1m": "down",
+      "trend_5m": "down",
+      "trend_15m": "down",
+      "volume_ratio": 9.86,
       "name": "Eli Lilly & Co"
     },
     {
       "symbol": "ABBV",
-      "last": 291.0400085449219,
-      "trend_1m": "down",
-      "trend_5m": "up",
+      "last": 290.739990234375,
+      "trend_1m": "up",
+      "trend_5m": "down",
       "trend_15m": "up",
-      "volume_ratio": 0.76,
+      "volume_ratio": 1.29,
       "name": "AbbVie Inc"
     },
     {
       "symbol": "NKE",
-      "last": 32.82500076293945,
+      "last": 32.9900016784668,
       "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.88,
+      "volume_ratio": 5.57,
       "name": "NIKE Inc"
     },
     {
       "symbol": "SPUS",
-      "last": 54.380001068115234,
-      "trend_1m": "down",
-      "trend_5m": "down",
+      "last": 54.95000076293945,
+      "trend_1m": "up",
+      "trend_5m": "up",
       "trend_15m": "\u2014",
-      "volume_ratio": 0.47,
+      "volume_ratio": 1.1,
       "name": "SP Funds S&P 500 Sharia ETF"
     },
     {
@@ -766,128 +778,128 @@
     },
     {
       "symbol": "GOOGL",
-      "last": 289.25311279296875,
+      "last": 289.3599853515625,
       "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 98.23,
+      "volume_ratio": 0.57,
       "name": "Alphabet Inc"
     },
     {
       "symbol": "XOM",
-      "last": 159.41000366210938,
+      "last": 159.22500610351562,
       "trend_1m": "up",
-      "trend_5m": "up",
+      "trend_5m": "down",
       "trend_15m": "up",
-      "volume_ratio": 0.89,
+      "volume_ratio": 4.96,
       "name": "ExxonMobil Holdings Corp"
     },
     {
       "symbol": "CSCO",
-      "last": 131.47999572753906,
+      "last": 131.05999755859375,
       "trend_1m": "down",
       "trend_5m": "down",
-      "trend_15m": "up",
-      "volume_ratio": 0.69,
+      "trend_15m": "down",
+      "volume_ratio": 14.52,
       "name": "Cisco Systems Inc"
     },
     {
       "symbol": "PANW",
-      "last": 495.8349914550781,
+      "last": 496.5899963378906,
       "trend_1m": "down",
       "trend_5m": "down",
-      "trend_15m": "down",
-      "volume_ratio": 0.67,
+      "trend_15m": "up",
+      "volume_ratio": 7.48,
       "name": "Palo Alto Networks Inc"
     },
     {
       "symbol": "MRK",
-      "last": 137.97500610351562,
-      "trend_1m": "up",
+      "last": 137.94000244140625,
+      "trend_1m": "down",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.3,
+      "volume_ratio": 9.77,
       "name": "Merck & Co Inc"
     },
     {
       "symbol": "TMO",
-      "last": 720.3599853515625,
-      "trend_1m": "down",
+      "last": 719.8300170898438,
+      "trend_1m": "up",
       "trend_5m": "down",
       "trend_15m": "up",
-      "volume_ratio": 1.35,
+      "volume_ratio": 9.14,
       "name": "Thermo Fisher Scientific Inc"
     },
     {
       "symbol": "IBM",
-      "last": 279.510009765625,
-      "trend_1m": "down",
+      "last": 280.1000061035156,
+      "trend_1m": "up",
       "trend_5m": "down",
       "trend_15m": "down",
-      "volume_ratio": 1.48,
+      "volume_ratio": 8.26,
       "name": "International Business Machines Corp"
     },
     {
       "symbol": "CRWD",
-      "last": 256.44000244140625,
+      "last": 257.04998779296875,
       "trend_1m": "down",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.24,
+      "volume_ratio": 1.96,
       "name": "Crowdstrike Holdings Inc"
     },
     {
       "symbol": "ANET",
-      "last": 230.5800018310547,
+      "last": 231.83999633789062,
       "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 1.03,
+      "volume_ratio": 6.06,
       "name": "Arista Networks Inc"
     },
     {
       "symbol": "LIN",
-      "last": 503.9800109863281,
-      "trend_1m": "down",
-      "trend_5m": "down",
-      "trend_15m": "down",
-      "volume_ratio": 1.33,
+      "last": 504.8999938964844,
+      "trend_1m": "up",
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 9.03,
       "name": "Linde PLC"
     },
     {
       "symbol": "GEV",
-      "last": 810.7449951171875,
+      "last": 814.5499877929688,
       "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 1.42,
+      "volume_ratio": 5.05,
       "name": "GE Vernova Inc"
     },
     {
       "symbol": "GILD",
-      "last": 162.25999450683594,
-      "trend_1m": "up",
-      "trend_5m": "up",
+      "last": 162.00999450683594,
+      "trend_1m": "down",
+      "trend_5m": "down",
       "trend_15m": "up",
-      "volume_ratio": 0.94,
+      "volume_ratio": 9.65,
       "name": "Gilead Sciences Inc"
     },
     {
       "symbol": "PEP",
-      "last": 139.3699951171875,
+      "last": 139.6699981689453,
       "trend_1m": "down",
-      "trend_5m": "down",
-      "trend_15m": "down",
-      "volume_ratio": 0.81,
+      "trend_5m": "up",
+      "trend_15m": "up",
+      "volume_ratio": 9.26,
       "name": "PepsiCo Inc"
     },
     {
       "symbol": "WELL",
-      "last": 262.0799865722656,
-      "trend_1m": "down",
+      "last": 262.7200012207031,
+      "trend_1m": "up",
       "trend_5m": "up",
       "trend_15m": "up",
-      "volume_ratio": 0.48,
+      "volume_ratio": 2.52,
       "name": "Welltower Inc"
     }
   ],
@@ -941,6 +953,11 @@
       "label": "23 Dec 2026, 19:31 GMT",
       "value": 199.77,
       "ts": "2026-12-23T19:31:42.410205+00:00"
+    },
+    {
+      "label": "23 Dec 2026, 23:51 GMT",
+      "value": 199.77,
+      "ts": "2026-12-23T23:51:01.001268+00:00"
     }
   ],
   "leaderboard": [
@@ -948,122 +965,122 @@
       "id": "stocks",
       "name": "Halal stock scanner",
       "equity": 199.77,
-      "return_pct": -0.0011339999999999684,
-      "closed_trades": 1,
+      "return_pct": -0.0011419999999999764,
+      "closed_trades": 2,
       "win_rate": 0.0,
-      "realized_pnl": -0.16
+      "realized_pnl": -0.23
     }
   ],
   "history_summary": {
-    "closed_trades": 1,
+    "closed_trades": 2,
     "win_rate": 0.0,
-    "realized_pnl": -0.16,
-    "unrealized_pnl": -0.07
+    "realized_pnl": -0.23,
+    "unrealized_pnl": 0
   },
   "ticker": [
     {
       "symbol": "NVDA",
-      "price": 138.7449951171875,
+      "price": 140.72000122070312,
       "change": null
     },
     {
       "symbol": "TSLA",
-      "price": 394.0199890136719,
+      "price": 393.9599914550781,
       "change": null
     },
     {
       "symbol": "AMD",
-      "price": 478.3349914550781,
+      "price": 487.3699951171875,
       "change": null
     },
     {
       "symbol": "AAPL",
-      "price": 342.94000244140625,
+      "price": 342.3399963378906,
       "change": null
     },
     {
       "symbol": "MSFT",
-      "price": 458.96099853515625,
+      "price": 460.1000061035156,
       "change": null
     },
     {
       "symbol": "AVGO",
-      "price": 395.8599853515625,
+      "price": 399.3599853515625,
       "change": null
     },
     {
       "symbol": "CRM",
-      "price": 154.0399932861328,
+      "price": 153.77999877929688,
       "change": null
     },
     {
       "symbol": "ADBE",
-      "price": 204.875,
+      "price": 205.02999877929688,
       "change": null
     },
     {
       "symbol": "ORCL",
-      "price": 118.2864990234375,
+      "price": 117.83000183105469,
       "change": null
     },
     {
       "symbol": "QCOM",
-      "price": 162.22500610351562,
+      "price": 164.1649932861328,
       "change": null
     },
     {
       "symbol": "TXN",
-      "price": 291.1600036621094,
+      "price": 293.7950134277344,
       "change": null
     },
     {
       "symbol": "AMAT",
-      "price": 297.9200134277344,
+      "price": 302.25,
       "change": null
     },
     {
       "symbol": "LRCX",
-      "price": 179.25999450683594,
+      "price": 181.2899932861328,
       "change": null
     },
     {
       "symbol": "MU",
-      "price": 769.3599853515625,
+      "price": 770.4099731445312,
       "change": null
     },
     {
       "symbol": "JNJ",
-      "price": 255.66009521484375,
+      "price": 256.1700134277344,
       "change": null
     },
     {
       "symbol": "PG",
-      "price": 175.19000244140625,
+      "price": 175.14999389648438,
       "change": null
     },
     {
       "symbol": "HD",
-      "price": 330.6300048828125,
+      "price": 331.32000732421875,
       "change": null
     },
     {
       "symbol": "LLY",
-      "price": 1331.989990234375,
+      "price": 1329.1300048828125,
       "change": null
     },
     {
       "symbol": "ABBV",
-      "price": 291.0400085449219,
+      "price": 290.739990234375,
       "change": null
     },
     {
       "symbol": "NKE",
-      "price": 32.82500076293945,
+      "price": 32.9900016784668,
       "change": null
     },
     {
       "symbol": "SPUS",
-      "price": 54.380001068115234,
+      "price": 54.95000076293945,
       "change": null
     },
     {
@@ -1073,72 +1090,72 @@
     },
     {
       "symbol": "GOOGL",
-      "price": 289.25311279296875,
+      "price": 289.3599853515625,
       "change": null
     },
     {
       "symbol": "XOM",
-      "price": 159.41000366210938,
+      "price": 159.22500610351562,
       "change": null
     },
     {
       "symbol": "CSCO",
-      "price": 131.47999572753906,
+      "price": 131.05999755859375,
       "change": null
     },
     {
       "symbol": "PANW",
-      "price": 495.8349914550781,
+      "price": 496.5899963378906,
       "change": null
     },
     {
       "symbol": "MRK",
-      "price": 137.97500610351562,
+      "price": 137.94000244140625,
       "change": null
     },
     {
       "symbol": "TMO",
-      "price": 720.3599853515625,
+      "price": 719.8300170898438,
       "change": null
     },
     {
       "symbol": "IBM",
-      "price": 279.510009765625,
+      "price": 280.1000061035156,
       "change": null
     },
     {
       "symbol": "CRWD",
-      "price": 256.44000244140625,
+      "price": 257.04998779296875,
       "change": null
     },
     {
       "symbol": "ANET",
-      "price": 230.5800018310547,
+      "price": 231.83999633789062,
       "change": null
     },
     {
       "symbol": "LIN",
-      "price": 503.9800109863281,
+      "price": 504.8999938964844,
       "change": null
     },
     {
       "symbol": "GEV",
-      "price": 810.7449951171875,
+      "price": 814.5499877929688,
       "change": null
     },
     {
       "symbol": "GILD",
-      "price": 162.25999450683594,
+      "price": 162.00999450683594,
       "change": null
     },
     {
       "symbol": "PEP",
-      "price": 139.3699951171875,
+      "price": 139.6699981689453,
       "change": null
     },
     {
       "symbol": "WELL",
-      "price": 262.0799865722656,
+      "price": 262.7200012207031,
       "change": null
     }
   ],
