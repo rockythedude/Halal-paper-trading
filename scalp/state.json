@@ -3,7 +3,36 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "ZECT",
+      "name": "ZECT",
+      "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+      "pair": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+      "link": "https://axiom.trade/meme/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump?chain=sol",
+      "dex_url": "https://dexscreener.com/solana/bd78xdvytnxagbcyttgisnmy6pmz5kdmtuzvdlqib5mf",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "entry_price": 0.00028542,
+      "raw_price": 0.000284,
+      "entry_fee": 0.0,
+      "cost_basis": 0.0,
+      "opened_at": "2026-12-24T17:46:58.512806+00:00",
+      "opened_at_london": "24 Dec 2026, 17:46 GMT",
+      "high_water": 0.00028542,
+      "trail_armed": false,
+      "last_price": 0.0002809,
+      "last_source": "dexscreener",
+      "reason": "BUY 10% $ZECT @ 0.00028542 \u2014 5m +15.5% vol $6,483 buys 51/sells 45",
+      "hard_stop": 0.000271149,
+      "take_profit": 0.0003082536,
+      "trail_activate": 0.0002968368,
+      "market_value": 0.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.01583631140074271
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -341843,12 +341872,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-23T17:18:58.305346+00:00",
-      "label": "23 Dec 2026, 17:18 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-23T17:19:38.321580+00:00",
       "label": "23 Dec 2026, 17:19 GMT",
       "equity": 0.0,
@@ -344847,21 +344870,15 @@
       "label": "24 Dec 2026, 17:46 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-24T17:47:22.682030+00:00",
+      "label": "24 Dec 2026, 17:47 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-23T19:46:32.762279+00:00",
-      "london": "23 Dec 2026, 19:46 GMT",
-      "hhmm": "19:46",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 0 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 0 open, equity $0.00",
-      "line": "19:46 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "19:46 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
-    },
     {
       "ts": "2026-12-23T20:03:26.783992+00:00",
       "london": "23 Dec 2026, 20:03 GMT",
@@ -349649,6 +349666,18 @@
       "line": "17:46 RISK: SELL stop \u22125% $ZECT",
       "tag": "RISK",
       "message": "17:46 RISK: SELL stop \u22125% $ZECT"
+    },
+    {
+      "ts": "2026-12-24T17:46:58.512856+00:00",
+      "london": "24 Dec 2026, 17:46 GMT",
+      "hhmm": "17:46",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $ZECT @ 0.00028542 \u2014 5m +15.5% vol $6,483 buys 51/sells 45",
+      "symbol": null,
+      "reason": "BUY 10% $ZECT @ 0.00028542 \u2014 5m +15.5% vol $6,483 buys 51/sells 45",
+      "line": "17:46 EXECUTOR: BUY 10% $ZECT @ 0.00028542 \u2014 5m +15.5% vol $6,483 buys 51/sells 45",
+      "tag": "EXECUTOR",
+      "message": "17:46 EXECUTOR: BUY 10% $ZECT @ 0.00028542 \u2014 5m +15.5% vol $6,483 buys 51/sells 45"
     }
   ],
   "agents": {
@@ -349657,8 +349686,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
-      "badge": "56 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "37 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -349673,7 +349702,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "56 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "37 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -349721,8 +349750,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -349750,8 +349779,8 @@
     }
   },
   "ticks": 217891,
-  "last_updated": "2026-12-24T17:46:42.516468+00:00",
-  "last_updated_london": "24 Dec 2026, 17:46 GMT",
+  "last_updated": "2026-12-24T17:47:22.681935+00:00",
+  "last_updated_london": "24 Dec 2026, 17:47 GMT",
   "screening_method": "",
   "stock_note": "",
   "crypto_note": "",
@@ -987869,73 +987898,87 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f45578"
+    },
+    {
+      "ts": "2026-12-24T17:46:58.512806+00:00",
+      "london": "24 Dec 2026, 17:46 GMT",
+      "side": "buy",
+      "symbol": "ZECT",
+      "name": "ZECT",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00028542,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f45579"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-24T17:46:42.516468+00:00",
-  "checked_at_london": "24 Dec 2026, 17:46 GMT",
+  "checked_at": "2026-12-24T17:47:22.681935+00:00",
+  "checked_at_london": "24 Dec 2026, 17:47 GMT",
   "near_misses": [
     {
       "symbol": "MOOVEON",
       "mint": "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump",
       "link": "https://axiom.trade/meme/JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump?chain=sol",
-      "reason": "5m volume $2,249 under $5k",
+      "reason": "5m volume $1,758 under $5k",
       "gates": 1,
-      "chg_m5": 4.39,
-      "vol_m5": 2249.0,
-      "score": 7.15
-    },
-    {
-      "symbol": "QSOLC",
-      "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
-      "link": "https://axiom.trade/meme/ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump?chain=sol",
-      "reason": "5m volume $3,334 under $5k",
-      "gates": 1,
-      "chg_m5": 6.031,
-      "vol_m5": 3334.0,
-      "score": 4.94
-    },
-    {
-      "symbol": "SKYNET",
-      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-      "link": "https://axiom.trade/meme/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC?chain=sol",
-      "reason": "5m volume $279 under $5k",
-      "gates": 1,
-      "chg_m5": 5.333,
-      "vol_m5": 279.0,
-      "score": 1.67
-    },
-    {
-      "symbol": "testicle",
-      "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-      "link": "https://axiom.trade/meme/4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump?chain=sol",
-      "reason": "5m volume $82 under $5k",
-      "gates": 1,
-      "chg_m5": 2.1,
-      "vol_m5": 82.0,
-      "score": 1.01
-    },
-    {
-      "symbol": "Imagine",
-      "mint": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
-      "link": "https://axiom.trade/meme/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump?chain=sol",
-      "reason": "5m volume $1,530 under $5k",
-      "gates": 1,
-      "chg_m5": 1.975,
-      "vol_m5": 1530.0,
-      "score": 0.74
+      "chg_m5": 3.28,
+      "vol_m5": 1758.0,
+      "score": 4.3
     },
     {
       "symbol": "ANTC",
       "mint": "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump",
       "link": "https://axiom.trade/meme/2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump?chain=sol",
-      "reason": "5m -17.2% outside +1% to +40%",
+      "reason": "5m -31.2% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": -17.25,
-      "vol_m5": 51006.0,
-      "score": -85.47
+      "chg_m5": -31.25,
+      "vol_m5": 47411.0,
+      "score": -140.59
+    },
+    {
+      "symbol": "Jesus",
+      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "link": "https://axiom.trade/meme/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?chain=sol",
+      "reason": "5m volume $3,389 under $5k \u00b7 buy/sell 41/44 under 1.05",
+      "gates": 2,
+      "chg_m5": 12.57,
+      "vol_m5": 3389.0,
+      "score": 35.14
+    },
+    {
+      "symbol": "KEKIUS",
+      "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
+      "link": "https://axiom.trade/meme/FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo?chain=sol",
+      "reason": "5m volume $709 under $5k \u00b7 5m -0.9% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.95,
+      "vol_m5": 709.0,
+      "score": -0.27
+    },
+    {
+      "symbol": "ZOGE",
+      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
+      "reason": "5m volume $549 under $5k \u00b7 5m -2.4% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -2.37,
+      "vol_m5": 549.0,
+      "score": -11.01
+    },
+    {
+      "symbol": "JESUS",
+      "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
+      "link": "https://axiom.trade/meme/5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump?chain=sol",
+      "reason": "liquidity $21,251 under $25k \u00b7 5m -17.3% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -17.29,
+      "vol_m5": 12722.0,
+      "score": -44.67
     }
   ]
 }
