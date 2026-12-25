@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 218558,
-  "open_count": 0,
-  "last_updated_london": "25 Dec 2026, 1:40 GMT",
-  "last_updated": "2026-12-25T01:40:46.168516+00:00",
+  "open_count": 1,
+  "last_updated_london": "25 Dec 2026, 1:41 GMT",
+  "last_updated": "2026-12-25T01:41:26.175396+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "24 Dec 2026, 1:13 GMT",
-      "value": 0.0
-    },
     {
       "label": "24 Dec 2026, 1:13 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "25 Dec 2026, 1:40 GMT",
       "value": 0.0
+    },
+    {
+      "label": "25 Dec 2026, 1:41 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "25 Dec 2026, 1:41 GMT",
+      "hhmm": "01:41",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "01:41 EXECUTOR: BUY 10% $SANTAKEK @ 0.000336775 — 5m +34.5% vol $185,415 buys 2679/sells 1036",
+      "message": "01:41 EXECUTOR: BUY 10% $SANTAKEK @ 0.000336775 — 5m +34.5% vol $185,415 buys 2679/sells 1036",
+      "symbol": null,
+      "action": "BUY 10% $SANTAKEK @ 0.000336775 — 5m +34.5% vol $185,415 buys 2679/sells 1036"
+    },
     {
       "ts": "25 Dec 2026, 1:40 GMT",
       "hhmm": "01:40",
@@ -2451,16 +2461,6 @@
       "message": "22:57 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "24 Dec 2026, 22:55 GMT",
-      "hhmm": "22:55",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "22:55 RISK: SELL stop −5% $QSOLC",
-      "message": "22:55 RISK: SELL stop −5% $QSOLC",
-      "symbol": null,
-      "action": "SELL stop −5% $QSOLC"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "37 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "74 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "37 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "74 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SANTAKEK",
+      "name": "SANTAKEK",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0003367755,
+      "current_price": 0.0003351,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.00031993672499999997,
+      "trail_activate": 0.00035024652,
+      "opened_at": "25 Dec 2026, 1:41 GMT",
+      "reason": "BUY 10% $SANTAKEK @ 0.000336775 — 5m +34.5% vol $185,415 buys 2679/sells 1036",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f45773",
+      "time": "25 Dec 2026, 1:41 GMT",
+      "ts": "2026-12-25T01:41:10.163339+00:00",
+      "side": "buy",
+      "symbol": "SANTAKEK",
+      "name": "SANTAKEK",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0003367755,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f45772",
       "time": "25 Dec 2026, 1:40 GMT",
@@ -918020,8 +918063,8 @@
     "closed_trades": 22886,
     "win_rate": 0.8498645460106615,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 45772
+    "unrealized_pnl": 0.0,
+    "fills": 45773
   },
   "ok": true,
   "totals_cumulative": {
@@ -918159,7 +918202,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "SANTAKEK",
+      "name": "SANTAKEK",
+      "price": 0.0003351,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -918242,64 +918293,64 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "SANTAKEK",
-      "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-      "link": "https://axiom.trade/meme/8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump?chain=sol",
-      "reason": "5m +51.4% outside +1% to +40%",
+      "symbol": "SKYNET",
+      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+      "link": "https://axiom.trade/meme/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC?chain=sol",
+      "reason": "5m volume $1,238 under $5k",
       "gates": 1,
-      "chg_m5": 51.4,
-      "vol_m5": 151261.0,
-      "score": 396.73
-    },
-    {
-      "symbol": "PS5",
-      "mint": "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump",
-      "link": "https://axiom.trade/meme/7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump?chain=sol",
-      "reason": "liquidity $15,434 under $25k · market cap $58,868 outside $100k–$100M",
-      "gates": 2,
-      "chg_m5": 4.18,
-      "vol_m5": 24669.0,
-      "score": 15.74
+      "chg_m5": 5.373,
+      "vol_m5": 1238.0,
+      "score": 14.81
     },
     {
       "symbol": "KEKIUS",
       "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
       "link": "https://axiom.trade/meme/FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo?chain=sol",
-      "reason": "5m volume $741 under $5k · buy/sell 6/6 under 1.05",
-      "gates": 2,
-      "chg_m5": 7.93,
-      "vol_m5": 741.0,
-      "score": 5.32
-    },
-    {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $304 under $5k · 5m +0.4% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.43,
-      "vol_m5": 304.0,
-      "score": 1.16
+      "reason": "5m volume $740 under $5k",
+      "gates": 1,
+      "chg_m5": 7.98,
+      "vol_m5": 740.0,
+      "score": 7.81
     },
     {
       "symbol": "ZECT",
       "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
       "link": "https://axiom.trade/meme/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump?chain=sol",
-      "reason": "5m volume $1,236 under $5k · buy/sell 11/12 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.69,
-      "vol_m5": 1236.0,
-      "score": 0.8
+      "reason": "5m volume $1,425 under $5k",
+      "gates": 1,
+      "chg_m5": 5.532,
+      "vol_m5": 1425.0,
+      "score": 4.19
     },
     {
-      "symbol": "Jesus",
-      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "link": "https://axiom.trade/meme/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump?chain=sol",
-      "reason": "5m volume $523 under $5k · buy/sell 4/10 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.69,
-      "vol_m5": 523.0,
-      "score": 0.74
+      "symbol": "JOB",
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "link": "https://axiom.trade/meme/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump?chain=sol",
+      "reason": "5m +0.7% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": 0.699,
+      "vol_m5": 8838.0,
+      "score": 1.64
+    },
+    {
+      "symbol": "KM",
+      "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+      "link": "https://axiom.trade/meme/FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42?chain=sol",
+      "reason": "5m -14.8% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -14.786,
+      "vol_m5": 17788.0,
+      "score": -18.46
+    },
+    {
+      "symbol": "QSOLC",
+      "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+      "link": "https://axiom.trade/meme/ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump?chain=sol",
+      "reason": "5m -14.2% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -14.164,
+      "vol_m5": 6019.0,
+      "score": -19.61
     }
   ],
   "helius_status": "",
@@ -918307,7 +918358,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-25T01:40:46.168516+00:00",
-  "checked_at_london": "25 Dec 2026, 1:40 GMT",
+  "checked_at": "2026-12-25T01:41:26.175396+00:00",
+  "checked_at_london": "25 Dec 2026, 1:41 GMT",
   "who_we_copy": null
 }
