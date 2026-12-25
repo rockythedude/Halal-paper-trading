@@ -22,15 +22,15 @@
       "opened_at_london": "25 Dec 2026, 1:18 GMT",
       "high_water": 0.0006962,
       "trail_armed": false,
-      "last_price": 0.0006962,
-      "last_source": "dexscreener",
+      "last_price": 0.0006859543621034987,
+      "last_source": "geckoterminal",
       "reason": "BUY 10% $KM @ 0.000688545 \u2014 5m +1.7% vol $7,764 buys 146/sells 77",
       "hard_stop": 0.0006541180245252825,
       "take_profit": 0.0007436289120919001,
       "trail_activate": 0.0007160871005329409,
       "market_value": 0.0,
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.011117222278036243
+      "unrealized_pct": -0.003762899713312562
     }
   ],
   "closed_trades": [
@@ -343252,12 +343252,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-24T00:52:45.504653+00:00",
-      "label": "24 Dec 2026, 0:52 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-24T00:53:25.429974+00:00",
       "label": "24 Dec 2026, 0:53 GMT",
       "equity": 0.0,
@@ -346253,6 +346247,12 @@
     },
     {
       "ts": "2026-12-25T01:20:10.572431+00:00",
+      "label": "25 Dec 2026, 1:20 GMT",
+      "equity": 0.0,
+      "cash": 0.0
+    },
+    {
+      "ts": "2026-12-25T01:20:50.453968+00:00",
       "label": "25 Dec 2026, 1:20 GMT",
       "equity": 0.0,
       "cash": 0.0
@@ -351066,8 +351066,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
-      "badge": "38 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 20 pools",
+      "badge": "54 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -351082,7 +351082,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "38 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "54 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -351159,7 +351159,7 @@
     }
   },
   "ticks": 218529,
-  "last_updated": "2026-12-25T01:20:10.572329+00:00",
+  "last_updated": "2026-12-25T01:20:50.453863+00:00",
   "last_updated_london": "25 Dec 2026, 1:20 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -991873,48 +991873,68 @@
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-25T01:20:10.572329+00:00",
+  "checked_at": "2026-12-25T01:20:50.453863+00:00",
   "checked_at_london": "25 Dec 2026, 1:20 GMT",
   "near_misses": [
+    {
+      "symbol": "DOUGH",
+      "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
+      "link": "https://axiom.trade/meme/H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ?chain=sol",
+      "reason": "5m volume $1,008 under $5k",
+      "gates": 1,
+      "chg_m5": 5.761,
+      "vol_m5": 1008.0,
+      "score": 8.27
+    },
+    {
+      "symbol": "GOAT",
+      "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
+      "link": "https://axiom.trade/meme/6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump?chain=sol",
+      "reason": "liquidity $21,954 under $25k \u00b7 5m volume $420 under $5k",
+      "gates": 2,
+      "chg_m5": 2.586,
+      "vol_m5": 420.0,
+      "score": 1.76
+    },
+    {
+      "symbol": "QSOLC",
+      "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+      "link": "https://axiom.trade/meme/ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump?chain=sol",
+      "reason": "5m volume $4,912 under $5k \u00b7 5m +0.5% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.514,
+      "vol_m5": 4912.0,
+      "score": 0.52
+    },
+    {
+      "symbol": "BIRB",
+      "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+      "link": "https://axiom.trade/meme/G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG?chain=sol",
+      "reason": "buy/sell 87/101 under 1.05 \u00b7 5m +0.5% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.473,
+      "vol_m5": 6846.0,
+      "score": 0.27
+    },
     {
       "symbol": "three",
       "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
       "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
-      "reason": "5m volume $49 under $5k \u00b7 5m -0.1% outside +1% to +40%",
+      "reason": "5m volume $26 under $5k \u00b7 5m -0.2% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.12,
-      "vol_m5": 49.0,
-      "score": -0.08
+      "chg_m5": -0.16,
+      "vol_m5": 26.0,
+      "score": -0.11
     },
     {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $74 under $5k \u00b7 5m -0.4% outside +1% to +40%",
+      "symbol": "AgenC",
+      "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "link": "https://axiom.trade/meme/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump?chain=sol",
+      "reason": "5m volume $137 under $5k \u00b7 5m -0.3% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.43,
-      "vol_m5": 74.0,
-      "score": -0.32
-    },
-    {
-      "symbol": "ZECT",
-      "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
-      "link": "https://axiom.trade/meme/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump?chain=sol",
-      "reason": "5m volume $1,185 under $5k \u00b7 5m -4.7% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -4.65,
-      "vol_m5": 1185.0,
-      "score": -4.58
-    },
-    {
-      "symbol": "KEKIUS",
-      "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
-      "link": "https://axiom.trade/meme/FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo?chain=sol",
-      "reason": "5m volume $1,327 under $5k \u00b7 5m -8.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -8.24,
-      "vol_m5": 1327.0,
-      "score": -19.45
+      "chg_m5": -0.292,
+      "vol_m5": 137.0,
+      "score": -0.22
     }
   ]
 }
