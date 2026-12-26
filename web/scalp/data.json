@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 221371,
-  "open_count": 0,
+  "ticks": 221400,
+  "open_count": 1,
   "last_updated_london": "26 Dec 2026, 11:04 GMT",
-  "last_updated": "2026-12-26T11:04:12.229436+00:00",
+  "last_updated": "2026-12-26T11:04:36.220206+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 23308,
+  "traded": 23309,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 23308,
+    "traded": 23309,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "25 Dec 2026, 10:35 GMT",
-      "value": 0.0
-    },
     {
       "label": "25 Dec 2026, 10:36 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "26 Dec 2026, 11:04 GMT",
       "value": 0.0
+    },
+    {
+      "label": "26 Dec 2026, 11:04 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "26 Dec 2026, 11:04 GMT",
+      "hhmm": "11:04",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "11:04 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "message": "11:04 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 1 open, equity $0.00"
+    },
+    {
+      "ts": "26 Dec 2026, 11:04 GMT",
+      "hhmm": "11:04",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "11:04 EXECUTOR: BUY 10% $Freenet @ 0.000342403 — 5m +14.0% vol $80,888 buys 1017/sells 771",
+      "message": "11:04 EXECUTOR: BUY 10% $Freenet @ 0.000342403 — 5m +14.0% vol $80,888 buys 1017/sells 771",
+      "symbol": null,
+      "action": "BUY 10% $Freenet @ 0.000342403 — 5m +14.0% vol $80,888 buys 1017/sells 771"
+    },
     {
       "ts": "26 Dec 2026, 11:00 GMT",
       "hhmm": "11:00",
@@ -2441,26 +2461,6 @@
       "message": "06:35 RISK: SELL stop −5% $TAPP",
       "symbol": null,
       "action": "SELL stop −5% $TAPP"
-    },
-    {
-      "ts": "26 Dec 2026, 6:32 GMT",
-      "hhmm": "06:32",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "06:32 EXECUTOR: BUY 10% $TAPP @ 0.000688963 — 5m +1.9% vol $6,005 buys 54/sells 37",
-      "message": "06:32 EXECUTOR: BUY 10% $TAPP @ 0.000688963 — 5m +1.9% vol $6,005 buys 54/sells 37",
-      "symbol": null,
-      "action": "BUY 10% $TAPP @ 0.000688963 — 5m +1.9% vol $6,005 buys 54/sells 37"
-    },
-    {
-      "ts": "26 Dec 2026, 6:32 GMT",
-      "hhmm": "06:32",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "06:32 RISK: SELL stop −5% $FMM",
-      "message": "06:32 RISK: SELL stop −5% $FMM",
-      "symbol": null,
-      "action": "SELL stop −5% $FMM"
     }
   ],
   "agents": [
@@ -2488,8 +2488,8 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "35 pairs · 0 passed liquidity, age, and 5m momentum",
-      "badge": "0 passed",
+      "activity": "35 pairs · 1 passed liquidity, age, and 5m momentum",
+      "badge": "1 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "Freenet",
+      "name": "Freenet",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0003424035,
+      "current_price": 0.0003407,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.00032528332499999994,
+      "trail_activate": 0.00035609964,
+      "opened_at": "26 Dec 2026, 11:04 GMT",
+      "reason": "BUY 10% $Freenet @ 0.000342403 — 5m +14.0% vol $80,888 buys 1017/sells 771",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f46617",
+      "time": "26 Dec 2026, 11:04 GMT",
+      "ts": "2026-12-26T11:04:36.220107+00:00",
+      "side": "buy",
+      "symbol": "Freenet",
+      "name": "Freenet",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0003424035,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f46616",
       "time": "26 Dec 2026, 11:00 GMT",
@@ -934900,14 +934943,14 @@
     "closed_trades": 23308,
     "win_rate": 0.8525828041874035,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 46616
+    "unrealized_pnl": 0.0,
+    "fills": 46617
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 221371,
+    "scanned": 221400,
     "killed": 0,
-    "traded": 23308
+    "traded": 23309
   },
   "events": [
     {
@@ -935039,7 +935082,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "Freenet",
+      "name": "Freenet",
+      "price": 0.0003407,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -935122,34 +935173,14 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "Freenet",
-      "mint": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
-      "link": "https://axiom.trade/meme/4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump?chain=sol",
-      "reason": "5m +63.9% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 63.9,
-      "vol_m5": 119899.0,
-      "score": 138.46
-    },
-    {
       "symbol": "ZOGE",
       "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
       "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $5 under $5k · 5m -0.3% outside +1% to +40%",
+      "reason": "5m volume $4 under $5k · 5m -0.0% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.34,
-      "vol_m5": 5.0,
-      "score": -0.26
-    },
-    {
-      "symbol": "PIE",
-      "mint": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
-      "link": "https://axiom.trade/meme/aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory?chain=sol",
-      "reason": "5m volume $3,884 under $5k · 5m -9.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -9.16,
-      "vol_m5": 3884.0,
-      "score": -34.35
+      "chg_m5": -0.04,
+      "vol_m5": 4.0,
+      "score": -0.03
     }
   ],
   "helius_status": "",
@@ -935157,7 +935188,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-26T11:04:12.229436+00:00",
+  "checked_at": "2026-12-26T11:04:36.220206+00:00",
   "checked_at_london": "26 Dec 2026, 11:04 GMT",
   "who_we_copy": null
 }
