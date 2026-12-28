@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 225808,
-  "open_count": 1,
+  "open_count": 2,
   "last_updated_london": "28 Dec 2026, 15:39 GMT",
-  "last_updated": "2026-12-28T15:39:09.933856+00:00",
+  "last_updated": "2026-12-28T15:39:49.848815+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "27 Dec 2026, 15:10 GMT",
-      "value": 0.0
-    },
     {
       "label": "27 Dec 2026, 15:10 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "28 Dec 2026, 15:39 GMT",
       "value": 0.0
+    },
+    {
+      "label": "28 Dec 2026, 15:39 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "28 Dec 2026, 15:39 GMT",
+      "hhmm": "15:39",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "15:39 EXECUTOR: BUY 10% $GOLDPHANT @ 0.000969925 — 5m +10.6% vol $6,297 buys 37/sells 28",
+      "message": "15:39 EXECUTOR: BUY 10% $GOLDPHANT @ 0.000969925 — 5m +10.6% vol $6,297 buys 37/sells 28",
+      "symbol": null,
+      "action": "BUY 10% $GOLDPHANT @ 0.000969925 — 5m +10.6% vol $6,297 buys 37/sells 28"
+    },
     {
       "ts": "28 Dec 2026, 15:38 GMT",
       "hhmm": "15:38",
@@ -2451,16 +2461,6 @@
       "message": "13:11 EXECUTOR: BUY 10% $Hedwig @ 0.000182693 — 5m +7.6% vol $8,515 buys 93/sells 80",
       "symbol": null,
       "action": "BUY 10% $Hedwig @ 0.000182693 — 5m +7.6% vol $8,515 buys 93/sells 80"
-    },
-    {
-      "ts": "28 Dec 2026, 13:11 GMT",
-      "hhmm": "13:11",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "13:11 EXECUTOR: SELL take profit +8% $Hedwig",
-      "message": "13:11 EXECUTOR: SELL take profit +8% $Hedwig",
-      "symbol": null,
-      "action": "SELL take profit +8% $Hedwig"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 34 tokens · GeckoTerminal unreachable",
-      "badge": "33 pairs",
+      "activity": "DexScreener 34 tokens · GeckoTerminal 20 pools",
+      "badge": "50 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "33 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "50 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.0005940555,
-      "current_price": 0.0005968,
+      "current_price": 0.0006308,
       "change_pct": null,
       "price_source": "dexscreener",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.004619938709430338,
+      "unrealized_pct": 0.06185364835440477,
       "hard_stop": 0.000564352725,
       "trail_activate": 0.0006178177199999999,
       "opened_at": "28 Dec 2026, 15:38 GMT",
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump?chain=sol"
+    },
+    {
+      "symbol": "GOLDPHANT",
+      "name": "GOLDPHANT",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0009699254999999999,
+      "current_price": 0.0009651,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.0009214292249999998,
+      "trail_activate": 0.00100872252,
+      "opened_at": "28 Dec 2026, 15:39 GMT",
+      "reason": "BUY 10% $GOLDPHANT @ 0.000969925 — 5m +10.6% vol $6,297 buys 37/sells 28",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f47372",
+      "time": "28 Dec 2026, 15:39 GMT",
+      "ts": "2026-12-28T15:39:41.941661+00:00",
+      "side": "buy",
+      "symbol": "GOLDPHANT",
+      "name": "GOLDPHANT",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0009699254999999999,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f47371",
       "time": "28 Dec 2026, 15:38 GMT",
@@ -950024,7 +950066,7 @@
     "win_rate": 0.8549292801351066,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 47371
+    "fills": 47372
   },
   "ok": true,
   "totals_cumulative": {
@@ -950166,7 +950208,14 @@
     {
       "symbol": "2027",
       "name": "2027",
-      "price": 0.0005968,
+      "price": 0.0006308,
+      "change_pct": null,
+      "source": "dexscreener"
+    },
+    {
+      "symbol": "GOLDPHANT",
+      "name": "GOLDPHANT",
+      "price": 0.0009651,
       "change_pct": null,
       "source": "dexscreener"
     }
@@ -950256,61 +950305,61 @@
       "symbol": "Trumpler",
       "mint": "C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump",
       "link": "https://axiom.trade/meme/C44MhqpiZercrFN5j9KBHHgBwn3W4phgHTM1pvZmpump?chain=sol",
-      "reason": "buy/sell 336/362 under 1.05",
+      "reason": "buy/sell 326/373 under 1.05",
       "gates": 1,
-      "chg_m5": 29.81,
-      "vol_m5": 18510.0,
-      "score": 17.68
+      "chg_m5": 20.09,
+      "vol_m5": 19404.0,
+      "score": 12.88
     },
     {
-      "symbol": "GOLDPHANT",
-      "mint": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
-      "link": "https://axiom.trade/meme/qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump?chain=sol",
-      "reason": "5m volume $3,846 under $5k",
+      "symbol": "three",
+      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
+      "reason": "5m volume $275 under $5k",
       "gates": 1,
-      "chg_m5": 5.15,
-      "vol_m5": 3846.0,
-      "score": 4.63
+      "chg_m5": 2.49,
+      "vol_m5": 275.0,
+      "score": 5.81
     },
     {
-      "symbol": "SWARM",
-      "mint": "3VoWcdBsK8iymPXQ8W9ooTVaPbdKUBqcvtbtYMnapump",
-      "link": "https://axiom.trade/meme/3VoWcdBsK8iymPXQ8W9ooTVaPbdKUBqcvtbtYMnapump?chain=sol",
-      "reason": "liquidity $7,346 under $25k · market cap $14,940 outside $100k–$100M",
-      "gates": 2,
-      "chg_m5": 6.04,
-      "vol_m5": 23067.0,
-      "score": 19.77
+      "symbol": "BONNIE",
+      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
+      "link": "https://axiom.trade/meme/CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump?chain=sol",
+      "reason": "5m -11.7% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -11.713,
+      "vol_m5": 7709.0,
+      "score": -57.57
     },
     {
       "symbol": "NORA",
       "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump",
       "link": "https://axiom.trade/meme/J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump?chain=sol",
-      "reason": "liquidity $17,367 under $25k · market cap $74,451 outside $100k–$100M",
+      "reason": "liquidity $17,693 under $25k · market cap $76,954 outside $100k–$100M",
       "gates": 2,
-      "chg_m5": 22.71,
-      "vol_m5": 6024.0,
-      "score": 19.36
+      "chg_m5": 26.92,
+      "vol_m5": 7293.0,
+      "score": 30.51
     },
     {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $28 under $5k · 5m +0.1% outside +1% to +40%",
+      "symbol": "PCT",
+      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "link": "https://axiom.trade/meme/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump?chain=sol",
+      "reason": "5m volume $3,759 under $5k · buy/sell 17/29 under 1.05",
       "gates": 2,
-      "chg_m5": 0.07,
-      "vol_m5": 28.0,
-      "score": 0.05
+      "chg_m5": 12.76,
+      "vol_m5": 3759.0,
+      "score": 17.6
     },
     {
-      "symbol": "CBUCKS",
-      "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-      "link": "https://axiom.trade/meme/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump?chain=sol",
-      "reason": "5m volume $34 under $5k · 5m +0.1% outside +1% to +40%",
+      "symbol": "TAPP",
+      "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "link": "https://axiom.trade/meme/2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump?chain=sol",
+      "reason": "5m volume $1,109 under $5k · buy/sell 21/21 under 1.05",
       "gates": 2,
-      "chg_m5": 0.06,
-      "vol_m5": 34.0,
-      "score": 0.03
+      "chg_m5": 8.346,
+      "vol_m5": 1109.0,
+      "score": 4.4
     }
   ],
   "helius_status": "",
@@ -950318,7 +950367,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-28T15:39:09.933856+00:00",
+  "checked_at": "2026-12-28T15:39:49.848815+00:00",
   "checked_at_london": "28 Dec 2026, 15:39 GMT",
   "who_we_copy": null
 }
