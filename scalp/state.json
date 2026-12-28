@@ -3,7 +3,36 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "2027",
+      "name": "2027",
+      "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "pair": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
+      "link": "https://axiom.trade/meme/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump?chain=sol",
+      "dex_url": "https://dexscreener.com/solana/rd3cuubavp1v43qhggsqunfbpsdnbu8a7iykyvm5cdn",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "entry_price": 0.00045044099999999994,
+      "raw_price": 0.0004482,
+      "entry_fee": 0.0,
+      "cost_basis": 0.0,
+      "opened_at": "2026-12-28T10:27:24.483928+00:00",
+      "opened_at_london": "28 Dec 2026, 10:27 GMT",
+      "high_water": 0.00045044099999999994,
+      "trail_armed": false,
+      "last_price": 0.0004419,
+      "last_source": "dexscreener",
+      "reason": "BUY 10% $2027 @ 0.000450441 \u2014 5m +7.2% vol $7,785 buys 122/sells 116",
+      "hard_stop": 0.0004279189499999999,
+      "take_profit": 0.00048647628,
+      "trail_activate": 0.00046845863999999993,
+      "market_value": 0.0,
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.0189614178105455
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -354803,12 +354832,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-12-27T09:40:30.319270+00:00",
-      "label": "27 Dec 2026, 9:40 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
-    {
       "ts": "2026-12-27T09:41:10.310131+00:00",
       "label": "27 Dec 2026, 9:41 GMT",
       "equity": 0.0,
@@ -357807,21 +357830,15 @@
       "label": "28 Dec 2026, 10:27 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-28T10:27:56.066211+00:00",
+      "label": "28 Dec 2026, 10:27 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-27T13:08:50.484106+00:00",
-      "london": "27 Dec 2026, 13:08 GMT",
-      "hhmm": "13:08",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 0 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 0 open, equity $0.00",
-      "line": "13:08 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "13:08 LOGGER: run complete \u2014 29 polls, 0 open, equity $0.00"
-    },
     {
       "ts": "2026-12-27T13:25:54.747765+00:00",
       "london": "27 Dec 2026, 13:25 GMT",
@@ -362609,6 +362626,18 @@
       "line": "10:27 EXECUTOR: SELL take profit +8% $2027",
       "tag": "EXECUTOR",
       "message": "10:27 EXECUTOR: SELL take profit +8% $2027"
+    },
+    {
+      "ts": "2026-12-28T10:27:24.483975+00:00",
+      "london": "28 Dec 2026, 10:27 GMT",
+      "hhmm": "10:27",
+      "agent": "EXECUTOR",
+      "action": "BUY 10% $2027 @ 0.000450441 \u2014 5m +7.2% vol $7,785 buys 122/sells 116",
+      "symbol": null,
+      "reason": "BUY 10% $2027 @ 0.000450441 \u2014 5m +7.2% vol $7,785 buys 122/sells 116",
+      "line": "10:27 EXECUTOR: BUY 10% $2027 @ 0.000450441 \u2014 5m +7.2% vol $7,785 buys 122/sells 116",
+      "tag": "EXECUTOR",
+      "message": "10:27 EXECUTOR: BUY 10% $2027 @ 0.000450441 \u2014 5m +7.2% vol $7,785 buys 122/sells 116"
     }
   ],
   "agents": {
@@ -362617,8 +362646,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 40 pools",
-      "badge": "75 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "40 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -362633,7 +362662,7 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "75 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "activity": "40 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -362681,8 +362710,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -362710,7 +362739,7 @@
     }
   },
   "ticks": 225373,
-  "last_updated": "2026-12-28T10:27:16.077124+00:00",
+  "last_updated": "2026-12-28T10:27:56.066091+00:00",
   "last_updated_london": "28 Dec 2026, 10:27 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -1025021,73 +1025050,87 @@
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "id": "f47306"
+    },
+    {
+      "ts": "2026-12-28T10:27:24.483928+00:00",
+      "london": "28 Dec 2026, 10:27 GMT",
+      "side": "buy",
+      "symbol": "2027",
+      "name": "2027",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.00045044099999999994,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "id": "f47307"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-28T10:27:16.077124+00:00",
+  "checked_at": "2026-12-28T10:27:56.066091+00:00",
   "checked_at_london": "28 Dec 2026, 10:27 GMT",
   "near_misses": [
     {
-      "symbol": "RUSH",
-      "mint": "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH",
-      "link": "https://axiom.trade/meme/SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH?chain=sol",
-      "reason": "5m volume $1,578 under $5k",
+      "symbol": "HUSS",
+      "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+      "link": "https://axiom.trade/meme/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump?chain=sol",
+      "reason": "5m volume $21 under $5k",
       "gates": 1,
-      "chg_m5": 3.747,
-      "vol_m5": 1578.0,
-      "score": 23.82
+      "chg_m5": 1.77,
+      "vol_m5": 21.0,
+      "score": 1.7
+    },
+    {
+      "symbol": "RUSHMINE",
+      "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
+      "link": "https://axiom.trade/meme/CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump?chain=sol",
+      "reason": "5m -4.9% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -4.87,
+      "vol_m5": 6685.0,
+      "score": -5.72
+    },
+    {
+      "symbol": "WWIII",
+      "mint": "3nPsAgkaEiGRfrvjGqvnsYLgND93a4un4NE4eQg9pump",
+      "link": "https://axiom.trade/meme/3nPsAgkaEiGRfrvjGqvnsYLgND93a4un4NE4eQg9pump?chain=sol",
+      "reason": "liquidity $7,994 under $25k \u00b7 market cap $19,042 outside $100k\u2013$100M",
+      "gates": 2,
+      "chg_m5": 30.36,
+      "vol_m5": 5713.0,
+      "score": 28.64
     },
     {
       "symbol": "WRAW",
       "mint": "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump",
       "link": "https://axiom.trade/meme/8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump?chain=sol",
-      "reason": "liquidity $15,011 under $25k \u00b7 market cap $59,698 outside $100k\u2013$100M",
+      "reason": "liquidity $14,777 under $25k \u00b7 market cap $57,757 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 28.03,
-      "vol_m5": 8997.0,
-      "score": 35.42
+      "chg_m5": 18.86,
+      "vol_m5": 8778.0,
+      "score": 22.64
     },
     {
-      "symbol": "LOOKSMAX",
-      "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-      "link": "https://axiom.trade/meme/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump?chain=sol",
-      "reason": "5m volume $574 under $5k \u00b7 buy/sell 6/6 under 1.05",
+      "symbol": "PERCPAD",
+      "mint": "BjwJXS9ahXpxqQngFD2eQwPmy4AZXavh52xm3bmkpump",
+      "link": "https://axiom.trade/meme/BjwJXS9ahXpxqQngFD2eQwPmy4AZXavh52xm3bmkpump?chain=sol",
+      "reason": "liquidity $0 under $25k \u00b7 market cap $8,018 outside $100k\u2013$100M",
       "gates": 2,
-      "chg_m5": 1.051,
-      "vol_m5": 574.0,
-      "score": 0.84
+      "chg_m5": 2.48,
+      "vol_m5": 9844.0,
+      "score": 9.29
     },
     {
-      "symbol": "BONNIE",
-      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-      "link": "https://axiom.trade/meme/CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump?chain=sol",
-      "reason": "5m volume $473 under $5k \u00b7 5m +0.4% outside +1% to +40%",
+      "symbol": "three",
+      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
+      "reason": "5m volume $50 under $5k \u00b7 5m -1.9% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.414,
-      "vol_m5": 473.0,
-      "score": 0.31
-    },
-    {
-      "symbol": "SOLC",
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "link": "https://axiom.trade/meme/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC?chain=sol",
-      "reason": "5m volume $31 under $5k \u00b7 5m +0.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.223,
-      "vol_m5": 31.0,
-      "score": 0.17
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
-      "reason": "5m volume $10 under $5k \u00b7 5m +0.0% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.0,
-      "vol_m5": 10.0,
-      "score": 0.0
+      "chg_m5": -1.94,
+      "vol_m5": 50.0,
+      "score": -1.22
     }
   ]
 }
