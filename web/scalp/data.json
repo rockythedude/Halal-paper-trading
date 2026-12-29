@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.8554297976185468,
-  "wins": 20331,
+  "win_rate": 0.8554419622196979,
+  "wins": 20333,
   "losses": 3436,
-  "closed_trades": 23767,
+  "closed_trades": 23769,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 226562,
-  "open_count": 2,
+  "open_count": 1,
   "last_updated_london": "29 Dec 2026, 0:33 GMT",
-  "last_updated": "2026-12-29T00:33:14.780021+00:00",
+  "last_updated": "2026-12-29T00:33:54.755670+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "27 Dec 2026, 23:49 GMT",
-      "value": 0.0
-    },
     {
       "label": "27 Dec 2026, 23:49 GMT",
       "value": 0.0
@@ -2058,10 +2054,44 @@
     {
       "label": "29 Dec 2026, 0:33 GMT",
       "value": 0.0
+    },
+    {
+      "label": "29 Dec 2026, 0:33 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "29 Dec 2026, 0:33 GMT",
+      "hhmm": "00:33",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "00:33 RISK: SELL time stop 20m $2027",
+      "message": "00:33 RISK: SELL time stop 20m $2027",
+      "symbol": null,
+      "action": "SELL time stop 20m $2027"
+    },
+    {
+      "ts": "29 Dec 2026, 0:33 GMT",
+      "hhmm": "00:33",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "00:33 EXECUTOR: BUY 10% $TAPP @ 0.00022661 — 5m +4.4% vol $5,041 buys 71/sells 54",
+      "message": "00:33 EXECUTOR: BUY 10% $TAPP @ 0.00022661 — 5m +4.4% vol $5,041 buys 71/sells 54",
+      "symbol": null,
+      "action": "BUY 10% $TAPP @ 0.00022661 — 5m +4.4% vol $5,041 buys 71/sells 54"
+    },
+    {
+      "ts": "29 Dec 2026, 0:33 GMT",
+      "hhmm": "00:33",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "00:33 EXECUTOR: SELL trail 2.5% $warcoin",
+      "message": "00:33 EXECUTOR: SELL trail 2.5% $warcoin",
+      "symbol": null,
+      "action": "SELL trail 2.5% $warcoin"
+    },
     {
       "ts": "29 Dec 2026, 0:15 GMT",
       "hhmm": "00:15",
@@ -2431,36 +2461,6 @@
       "message": "23:31 EXECUTOR: SELL take profit +8% $warcoin",
       "symbol": null,
       "action": "SELL take profit +8% $warcoin"
-    },
-    {
-      "ts": "28 Dec 2026, 23:30 GMT",
-      "hhmm": "23:30",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "23:30 EXECUTOR: BUY 10% $Max @ 0.000232371 — 5m +1.5% vol $7,020 buys 67/sells 58",
-      "message": "23:30 EXECUTOR: BUY 10% $Max @ 0.000232371 — 5m +1.5% vol $7,020 buys 67/sells 58",
-      "symbol": null,
-      "action": "BUY 10% $Max @ 0.000232371 — 5m +1.5% vol $7,020 buys 67/sells 58"
-    },
-    {
-      "ts": "28 Dec 2026, 23:13 GMT",
-      "hhmm": "23:13",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "23:13 LOGGER: run complete — 29 polls, 3 open, equity $0.00",
-      "message": "23:13 LOGGER: run complete — 29 polls, 3 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 3 open, equity $0.00"
-    },
-    {
-      "ts": "28 Dec 2026, 23:13 GMT",
-      "hhmm": "23:13",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "23:13 EXECUTOR: BUY 10% $CI @ 0.000169443 — 5m +9.1% vol $11,810 buys 655/sells 198",
-      "message": "23:13 EXECUTOR: BUY 10% $CI @ 0.000169443 — 5m +9.1% vol $11,810 buys 655/sells 198",
-      "symbol": null,
-      "action": "BUY 10% $CI @ 0.000169443 — 5m +9.1% vol $11,810 buys 655/sells 198"
     }
   ],
   "agents": [
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "2/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2575,51 +2575,89 @@
   ],
   "positions": [
     {
-      "symbol": "warcoin",
-      "name": "warcoin",
+      "symbol": "TAPP",
+      "name": "TAPP",
       "asset_class": "crypto",
       "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.0011939399999999999,
-      "current_price": 0.001279,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.07124311104410608,
-      "hard_stop": 0.0011342429999999998,
-      "trail_activate": 0.0012416976,
-      "opened_at": "29 Dec 2026, 0:11 GMT",
-      "reason": "BUY 10% $warcoin @ 0.00119394 — 5m +2.9% vol $7,592 buys 1290/sells 428",
-      "score": null,
-      "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump?chain=sol"
-    },
-    {
-      "symbol": "2027",
-      "name": "2027",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "qty_display": "0",
-      "entry_price": 0.0007237259930795795,
-      "current_price": 0.0006994902172280165,
+      "entry_price": 0.00022660970427102714,
+      "current_price": 0.00022548229280699221,
       "change_pct": null,
       "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.033487502291351556,
-      "hard_stop": 0.0006875396934256005,
-      "trail_activate": 0.0007526750328027627,
-      "opened_at": "29 Dec 2026, 0:13 GMT",
-      "reason": "BUY 10% $2027 @ 0.000723726 — 5m +1.3% vol $5,248 buys 89/sells 58",
+      "unrealized_pct": -0.004975124378109319,
+      "hard_stop": 0.00021527921905747577,
+      "trail_activate": 0.00023567409244186824,
+      "opened_at": "29 Dec 2026, 0:33 GMT",
+      "reason": "BUY 10% $TAPP @ 0.00022661 — 5m +4.4% vol $5,041 buys 71/sells 54",
       "score": null,
       "tag": "",
       "venue": "",
-      "link": "https://axiom.trade/meme/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump?chain=sol"
+      "link": "https://axiom.trade/meme/2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f47539",
+      "time": "29 Dec 2026, 0:33 GMT",
+      "ts": "2026-12-29T00:33:46.780237+00:00",
+      "side": "sell",
+      "symbol": "2027",
+      "name": "2027",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0006967984999999999,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f47538",
+      "time": "29 Dec 2026, 0:33 GMT",
+      "ts": "2026-12-29T00:33:38.805940+00:00",
+      "side": "buy",
+      "symbol": "TAPP",
+      "name": "TAPP",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00022660970427102714,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
+    {
+      "id": "f47537",
+      "time": "29 Dec 2026, 0:33 GMT",
+      "ts": "2026-12-29T00:33:30.763452+00:00",
+      "side": "sell",
+      "symbol": "warcoin",
+      "name": "warcoin",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.00122783,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f47536",
       "time": "29 Dec 2026, 0:13 GMT",
@@ -953342,11 +953380,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 23767,
-    "win_rate": 0.8554297976185468,
+    "closed_trades": 23769,
+    "win_rate": 0.8554419622196979,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 47536
+    "fills": 47539
   },
   "ok": true,
   "totals_cumulative": {
@@ -953486,16 +953524,9 @@
   },
   "ticker": [
     {
-      "symbol": "warcoin",
-      "name": "warcoin",
-      "price": 0.001279,
-      "change_pct": null,
-      "source": "dexscreener"
-    },
-    {
-      "symbol": "2027",
-      "name": "2027",
-      "price": 0.0006994902172280165,
+      "symbol": "TAPP",
+      "name": "TAPP",
+      "price": 0.00022548229280699221,
       "change_pct": null,
       "source": "geckoterminal"
     }
@@ -953567,8 +953598,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 23767,
-      "win_rate": 0.8554297976185468,
+      "closed_trades": 23769,
+      "win_rate": 0.8554419622196979,
       "realized_pnl": -100.0
     }
   ],
@@ -953585,51 +953616,31 @@
       "symbol": "XCOL",
       "mint": "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump",
       "link": "https://axiom.trade/meme/6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump?chain=sol",
-      "reason": "5m volume $1,622 under $5k",
+      "reason": "5m volume $1,645 under $5k",
       "gates": 1,
-      "chg_m5": 12.8,
-      "vol_m5": 1622.0,
-      "score": 9.4
+      "chg_m5": 16.03,
+      "vol_m5": 1645.0,
+      "score": 16.31
     },
     {
-      "symbol": "LOOKSMAX",
-      "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-      "link": "https://axiom.trade/meme/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump?chain=sol",
-      "reason": "5m volume $238 under $5k",
+      "symbol": "AGI2027",
+      "mint": "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump",
+      "link": "https://axiom.trade/meme/9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump?chain=sol",
+      "reason": "liquidity $21,749 under $25k",
       "gates": 1,
-      "chg_m5": 2.94,
-      "vol_m5": 238.0,
-      "score": 3.96
+      "chg_m5": 5.22,
+      "vol_m5": 6821.0,
+      "score": 3.92
     },
     {
-      "symbol": "three",
-      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
-      "reason": "5m volume $207 under $5k",
+      "symbol": "PCT",
+      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "link": "https://axiom.trade/meme/5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump?chain=sol",
+      "reason": "5m volume $1,145 under $5k",
       "gates": 1,
-      "chg_m5": 1.26,
-      "vol_m5": 207.0,
-      "score": 3.47
-    },
-    {
-      "symbol": "486",
-      "mint": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
-      "link": "https://axiom.trade/meme/9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump?chain=sol",
-      "reason": "5m volume $259 under $5k",
-      "gates": 1,
-      "chg_m5": 3.5,
-      "vol_m5": 259.0,
-      "score": 1.46
-    },
-    {
-      "symbol": "TAPP",
-      "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-      "link": "https://axiom.trade/meme/2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump?chain=sol",
-      "reason": "5m volume $2,669 under $5k",
-      "gates": 1,
-      "chg_m5": 2.687,
-      "vol_m5": 2669.0,
-      "score": 1.06
+      "chg_m5": 4.281,
+      "vol_m5": 1145.0,
+      "score": 1.77
     },
     {
       "symbol": "CBUCKS",
@@ -953640,6 +953651,26 @@
       "chg_m5": 1.16,
       "vol_m5": 0.0,
       "score": 0.33
+    },
+    {
+      "symbol": "CI",
+      "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+      "link": "https://axiom.trade/meme/5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump?chain=sol",
+      "reason": "5m -19.2% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -19.23,
+      "vol_m5": 9790.0,
+      "score": -56.96
+    },
+    {
+      "symbol": "SUCHIR",
+      "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+      "link": "https://axiom.trade/meme/HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump?chain=sol",
+      "reason": "liquidity $19,199 under $25k · market cap $92,219 outside $100k–$100M",
+      "gates": 2,
+      "chg_m5": 24.99,
+      "vol_m5": 24301.0,
+      "score": 117.71
     }
   ],
   "helius_status": "",
@@ -953647,7 +953678,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-29T00:33:14.780021+00:00",
+  "checked_at": "2026-12-29T00:33:54.755670+00:00",
   "checked_at_london": "29 Dec 2026, 0:33 GMT",
   "who_we_copy": null
 }
