@@ -19,10 +19,10 @@
     "pnl": 3.06,
     "pnl_pct": 0.3587647096277832
   },
-  "ticks": 228128,
-  "open_count": 1,
-  "last_updated_london": "29 Dec 2026, 19:46 GMT",
-  "last_updated": "2026-12-29T19:46:59.111122+00:00",
+  "ticks": 228157,
+  "open_count": 2,
+  "last_updated_london": "29 Dec 2026, 19:47 GMT",
+  "last_updated": "2026-12-29T19:47:23.128023+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -33,12 +33,12 @@
   "data_sources": [],
   "scanned": 29,
   "killed": 0,
-  "traded": 23983,
+  "traded": 23986,
   "why_they_died": [],
   "totals": {
     "scanned": 29,
     "killed": 0,
-    "traded": 23983,
+    "traded": 23986,
     "filter_killed": 0,
     "analyst_killed": 0,
     "passed_filter": 0,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "28 Dec 2026, 18:43 GMT",
-      "value": 0.0
-    },
     {
       "label": "28 Dec 2026, 18:43 GMT",
       "value": 0.0
@@ -2058,10 +2054,34 @@
     {
       "label": "29 Dec 2026, 19:46 GMT",
       "value": 0.0
+    },
+    {
+      "label": "29 Dec 2026, 19:47 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "29 Dec 2026, 19:47 GMT",
+      "hhmm": "19:47",
+      "tag": "LOGGER",
+      "agent": "LOGGER",
+      "line": "19:47 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
+      "message": "19:47 LOGGER: run complete — 29 polls, 2 open, equity $0.00",
+      "symbol": null,
+      "action": "run complete — 29 polls, 2 open, equity $0.00"
+    },
+    {
+      "ts": "29 Dec 2026, 19:47 GMT",
+      "hhmm": "19:47",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "19:47 EXECUTOR: BUY 10% $2027 @ 0.00153643 — 5m +2.9% vol $6,905 buys 109/sells 64",
+      "message": "19:47 EXECUTOR: BUY 10% $2027 @ 0.00153643 — 5m +2.9% vol $6,905 buys 109/sells 64",
+      "symbol": null,
+      "action": "BUY 10% $2027 @ 0.00153643 — 5m +2.9% vol $6,905 buys 109/sells 64"
+    },
     {
       "ts": "29 Dec 2026, 19:46 GMT",
       "hhmm": "19:46",
@@ -2441,26 +2461,6 @@
       "message": "18:01 EXECUTOR: BUY 10% $2028 @ 0.000392352 — 5m +4.6% vol $34,290 buys 569/sells 483",
       "symbol": null,
       "action": "BUY 10% $2028 @ 0.000392352 — 5m +4.6% vol $34,290 buys 569/sells 483"
-    },
-    {
-      "ts": "29 Dec 2026, 18:01 GMT",
-      "hhmm": "18:01",
-      "tag": "RISK",
-      "agent": "RISK",
-      "line": "18:01 RISK: SELL stop −5% $2028",
-      "message": "18:01 RISK: SELL stop −5% $2028",
-      "symbol": null,
-      "action": "SELL stop −5% $2028"
-    },
-    {
-      "ts": "29 Dec 2026, 18:00 GMT",
-      "hhmm": "18:00",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "18:00 EXECUTOR: BUY 10% $Max @ 0.00090169 — 5m +9.5% vol $111,878 buys 1273/sells 930",
-      "message": "18:00 EXECUTOR: BUY 10% $Max @ 0.00090169 — 5m +9.5% vol $111,878 buys 1273/sells 930",
-      "symbol": null,
-      "action": "BUY 10% $Max @ 0.00090169 — 5m +9.5% vol $111,878 buys 1273/sells 930"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "35 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "56 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "35 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "56 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "2 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "2/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2595,9 +2595,51 @@
       "tag": "",
       "venue": "",
       "link": "https://axiom.trade/meme/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh?chain=sol"
+    },
+    {
+      "symbol": "2027",
+      "name": "2027",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.001536434330651536,
+      "current_price": 0.001538,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0010190278342714354,
+      "hard_stop": 0.0014596126141189591,
+      "trail_activate": 0.0015978917038775974,
+      "opened_at": "29 Dec 2026, 19:47 GMT",
+      "reason": "BUY 10% $2027 @ 0.00153643 — 5m +2.9% vol $6,905 buys 109/sells 64",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump?chain=sol"
     }
   ],
   "fills": [
+    {
+      "id": "f47970",
+      "time": "29 Dec 2026, 19:47 GMT",
+      "ts": "2026-12-29T19:47:07.033059+00:00",
+      "side": "buy",
+      "symbol": "2027",
+      "name": "2027",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.001536434330651536,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f47969",
       "time": "29 Dec 2026, 19:46 GMT",
@@ -961984,13 +962026,13 @@
     "win_rate": 0.8567378252168112,
     "realized_pnl": -100.0,
     "unrealized_pnl": 0.0,
-    "fills": 47969
+    "fills": 47970
   },
   "ok": true,
   "totals_cumulative": {
-    "scanned": 228128,
+    "scanned": 228157,
     "killed": 0,
-    "traded": 23983
+    "traded": 23986
   },
   "events": [
     {
@@ -962129,6 +962171,13 @@
       "price": 0.001066,
       "change_pct": null,
       "source": "dexscreener"
+    },
+    {
+      "symbol": "2027",
+      "name": "2027",
+      "price": 0.001538,
+      "change_pct": null,
+      "source": "dexscreener"
     }
   ],
   "desk": "axiom",
@@ -962258,7 +962307,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-29T19:46:59.111122+00:00",
-  "checked_at_london": "29 Dec 2026, 19:46 GMT",
+  "checked_at": "2026-12-29T19:47:23.128023+00:00",
+  "checked_at_london": "29 Dec 2026, 19:47 GMT",
   "who_we_copy": null
 }
