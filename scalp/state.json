@@ -3,36 +3,7 @@
   "target": 6000.0,
   "cash": 4.358534103767438e-07,
   "equity": 0.0,
-  "positions": [
-    {
-      "symbol": "AINN",
-      "name": "AINN",
-      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "pair": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-      "link": "https://axiom.trade/meme/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump?chain=sol",
-      "dex_url": "https://www.geckoterminal.com/solana/pools/8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
-      "asset_class": "crypto",
-      "agent": "MIRAX",
-      "qty": 0.0,
-      "entry_price": 0.0009544968144625365,
-      "raw_price": 0.0009497480740920762,
-      "entry_fee": 0.0,
-      "cost_basis": 0.0,
-      "opened_at": "2026-12-30T16:42:08.298662+00:00",
-      "opened_at_london": "30 Dec 2026, 16:42 GMT",
-      "high_water": 0.0009544968144625365,
-      "trail_armed": false,
-      "last_price": 0.0009497480740920762,
-      "last_source": "geckoterminal",
-      "reason": "BUY 10% $AINN @ 0.000954497 \u2014 5m +1.4% vol $12,614 buys 393/sells 150",
-      "hard_stop": 0.0009067719737394096,
-      "take_profit": 0.0010308565596195394,
-      "trail_activate": 0.000992676687041038,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.00497512437810943
-    }
-  ],
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "NOBUSHIBA",
@@ -363483,15 +363454,24 @@
       "closed_at": "2026-12-30T16:42:08.298112+00:00",
       "closed_at_london": "30 Dec 2026, 16:42 GMT",
       "opened_at": "2026-12-30T16:23:20.394364+00:00"
+    },
+    {
+      "symbol": "AINN",
+      "name": "AINN",
+      "asset_class": "crypto",
+      "side": "sell",
+      "qty": 0.0,
+      "entry_price": 0.0009544968144625365,
+      "exit_price": 0.0008904056920090385,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "reason": "SELL stop \u22125% $AINN",
+      "closed_at": "2026-12-30T16:42:17.964711+00:00",
+      "closed_at_london": "30 Dec 2026, 16:42 GMT",
+      "opened_at": "2026-12-30T16:42:08.298662+00:00"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-29T15:59:15.300108+00:00",
-      "label": "29 Dec 2026, 15:59 GMT",
-      "equity": 0.0,
-      "cash": 0.0
-    },
     {
       "ts": "2026-12-29T15:59:55.311377+00:00",
       "label": "29 Dec 2026, 15:59 GMT",
@@ -366491,21 +366471,15 @@
       "label": "30 Dec 2026, 16:42 GMT",
       "equity": 0.0,
       "cash": 0.0
+    },
+    {
+      "ts": "2026-12-30T16:42:48.272442+00:00",
+      "label": "30 Dec 2026, 16:42 GMT",
+      "equity": 0.0,
+      "cash": 0.0
     }
   ],
   "activity": [
-    {
-      "ts": "2026-12-29T23:54:52.975059+00:00",
-      "london": "29 Dec 2026, 23:54 GMT",
-      "hhmm": "23:54",
-      "agent": "LOGGER",
-      "action": "run complete \u2014 29 polls, 2 open, equity $0.00",
-      "symbol": null,
-      "reason": "run complete \u2014 29 polls, 2 open, equity $0.00",
-      "line": "23:54 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00",
-      "tag": "LOGGER",
-      "message": "23:54 LOGGER: run complete \u2014 29 polls, 2 open, equity $0.00"
-    },
     {
       "ts": "2026-12-30T00:11:46.169529+00:00",
       "london": "30 Dec 2026, 0:11 GMT",
@@ -371293,6 +371267,18 @@
       "line": "16:42 EXECUTOR: BUY 10% $AINN @ 0.000954497 \u2014 5m +1.4% vol $12,614 buys 393/sells 150",
       "tag": "EXECUTOR",
       "message": "16:42 EXECUTOR: BUY 10% $AINN @ 0.000954497 \u2014 5m +1.4% vol $12,614 buys 393/sells 150"
+    },
+    {
+      "ts": "2026-12-30T16:42:17.964764+00:00",
+      "london": "30 Dec 2026, 16:42 GMT",
+      "hhmm": "16:42",
+      "agent": "RISK",
+      "action": "SELL stop \u22125% $AINN",
+      "symbol": null,
+      "reason": "SELL stop \u22125% $AINN",
+      "line": "16:42 RISK: SELL stop \u22125% $AINN",
+      "tag": "RISK",
+      "message": "16:42 RISK: SELL stop \u22125% $AINN"
     }
   ],
   "agents": {
@@ -371301,8 +371287,8 @@
       "role": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal 40 pools",
-      "badge": "76 pairs",
+      "activity": "DexScreener 40 tokens \u00b7 GeckoTerminal unreachable",
+      "badge": "40 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -371317,8 +371303,8 @@
       "role": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "76 pairs \u00b7 1 passed liquidity, age, and 5m momentum",
-      "badge": "1 passed",
+      "activity": "40 pairs \u00b7 0 passed liquidity, age, and 5m momentum",
+      "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -371365,8 +371351,8 @@
       "role": "Risk",
       "blurb": "Fast mode. Hard stop at \u22122%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open \u00b7 TP +8% \u00b7 stop \u22125% \u00b7 trail 2.5% after +4% \u00b7 time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -371394,7 +371380,7 @@
     }
   },
   "ticks": 229897,
-  "last_updated": "2026-12-30T16:42:08.298734+00:00",
+  "last_updated": "2026-12-30T16:42:48.272318+00:00",
   "last_updated_london": "30 Dec 2026, 16:42 GMT",
   "screening_method": "",
   "stock_note": "",
@@ -1049875,12 +1049861,26 @@
       "pnl": null,
       "pnl_pct": null,
       "id": "f48461"
+    },
+    {
+      "ts": "2026-12-30T16:42:17.964711+00:00",
+      "london": "30 Dec 2026, 16:42 GMT",
+      "side": "sell",
+      "symbol": "AINN",
+      "name": "AINN",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "price": 0.0008904056920090385,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
+      "id": "f48462"
     }
   ],
   "desk": "axiom",
   "sandbox_note": "Not halal-screened, speculative, paper only.",
   "signal_mode": "axiom",
-  "checked_at": "2026-12-30T16:42:08.298734+00:00",
+  "checked_at": "2026-12-30T16:42:48.272318+00:00",
   "checked_at_london": "30 Dec 2026, 16:42 GMT",
   "near_misses": [
     {
@@ -1049891,57 +1049891,27 @@
       "gates": 1,
       "chg_m5": 9.12,
       "vol_m5": 682.0,
-      "score": 82.08
-    },
-    {
-      "symbol": "STONK",
-      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-      "link": "https://axiom.trade/meme/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?chain=sol",
-      "reason": "5m +0.2% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": 0.173,
-      "vol_m5": 6875.0,
-      "score": 1.04
-    },
-    {
-      "symbol": "Max",
-      "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-      "link": "https://axiom.trade/meme/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh?chain=sol",
-      "reason": "5m -3.9% outside +1% to +40%",
-      "gates": 1,
-      "chg_m5": -3.94,
-      "vol_m5": 12214.0,
-      "score": -2.15
-    },
-    {
-      "symbol": "NEO",
-      "mint": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
-      "link": "https://axiom.trade/meme/8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump?chain=sol",
-      "reason": "liquidity $8,591 under $25k \u00b7 market cap $20,917 outside $100k\u2013$100M",
-      "gates": 2,
-      "chg_m5": 19.97,
-      "vol_m5": 11722.0,
-      "score": 18.0
-    },
-    {
-      "symbol": "$1",
-      "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-      "link": "https://axiom.trade/meme/GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump?chain=sol",
-      "reason": "5m volume $4,881 under $5k \u00b7 buy/sell 19/24 under 1.05",
-      "gates": 2,
-      "chg_m5": 1.411,
-      "vol_m5": 4881.0,
-      "score": 1.76
+      "score": 63.84
     },
     {
       "symbol": "BABYZOGE",
       "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
       "link": "https://axiom.trade/meme/7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump?chain=sol",
-      "reason": "5m volume $231 under $5k \u00b7 5m +0.7% outside +1% to +40%",
+      "reason": "5m volume $207 under $5k \u00b7 5m -1.0% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.73,
-      "vol_m5": 231.0,
-      "score": 1.44
+      "chg_m5": -0.96,
+      "vol_m5": 207.0,
+      "score": -1.7
+    },
+    {
+      "symbol": "HANDS",
+      "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
+      "link": "https://axiom.trade/meme/13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump?chain=sol",
+      "reason": "liquidity $21,426 under $25k \u00b7 5m -14.6% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -14.6,
+      "vol_m5": 29266.0,
+      "score": -28.91
     }
   ]
 }
