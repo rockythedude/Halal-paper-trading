@@ -21,8 +21,8 @@
   },
   "ticks": 231318,
   "open_count": 2,
-  "last_updated_london": "31 Dec 2026, 9:15 GMT",
-  "last_updated": "2026-12-31T09:15:49.010057+00:00",
+  "last_updated_london": "31 Dec 2026, 9:32 GMT",
+  "last_updated": "2026-12-31T09:32:40.807623+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "30 Dec 2026, 8:49 GMT",
-      "value": 0.0
-    },
     {
       "label": "30 Dec 2026, 8:50 GMT",
       "value": 0.0
@@ -2058,6 +2054,10 @@
     {
       "label": "31 Dec 2026, 9:15 GMT",
       "value": 0.0
+    },
+    {
+      "label": "31 Dec 2026, 9:32 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "41 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 40 pools",
+      "badge": "78 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "41 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "78 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2582,11 +2582,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.00020434351869800643,
-      "current_price": 0.0002098,
+      "current_price": 0.00020599969157752886,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.026702492629862018,
+      "unrealized_pct": 0.008104846633134821,
       "hard_stop": 0.0001941263427631061,
       "trail_activate": 0.0002125172594459267,
       "opened_at": "31 Dec 2026, 9:13 GMT",
@@ -2604,11 +2604,11 @@
       "qty": 0.0,
       "qty_display": "0",
       "entry_price": 0.027257331876328846,
-      "current_price": 0.02709,
+      "current_price": 0.026614621946853143,
       "change_pct": null,
-      "price_source": "dexscreener",
+      "price_source": "geckoterminal",
       "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.0061389675661601695,
+      "unrealized_pct": -0.023579341235297258,
       "hard_stop": 0.0258944652825124,
       "trail_activate": 0.028347625151382002,
       "opened_at": "31 Dec 2026, 9:13 GMT",
@@ -977408,16 +977408,16 @@
     {
       "symbol": "MM",
       "name": "MM",
-      "price": 0.0002098,
+      "price": 0.00020599969157752886,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     },
     {
       "symbol": "POPCAT",
       "name": "POPCAT",
-      "price": 0.02709,
+      "price": 0.026614621946853143,
       "change_pct": null,
-      "source": "dexscreener"
+      "source": "geckoterminal"
     }
   ],
   "desk": "axiom",
@@ -977505,41 +977505,61 @@
       "symbol": "faucet",
       "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
       "link": "https://axiom.trade/meme/6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump?chain=sol",
-      "reason": "buy/sell 241/261 under 1.05",
+      "reason": "5m -5.3% outside +1% to +40%",
       "gates": 1,
-      "chg_m5": 7.72,
-      "vol_m5": 15565.0,
-      "score": 2.51
+      "chg_m5": -5.29,
+      "vol_m5": 16171.0,
+      "score": -3.27
+    },
+    {
+      "symbol": "Max",
+      "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "link": "https://axiom.trade/meme/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh?chain=sol",
+      "reason": "5m -4.1% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -4.055,
+      "vol_m5": 15466.0,
+      "score": -6.21
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "link": "https://axiom.trade/meme/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM?chain=sol",
+      "reason": "5m volume $2,009 under $5k · 5m +0.5% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.511,
+      "vol_m5": 2009.0,
+      "score": 3.29
+    },
+    {
+      "symbol": "2027",
+      "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "link": "https://axiom.trade/meme/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump?chain=sol",
+      "reason": "5m volume $323 under $5k · 5m +0.8% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": 0.788,
+      "vol_m5": 323.0,
+      "score": 0.53
     },
     {
       "symbol": "BABYZOGE",
       "mint": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
       "link": "https://axiom.trade/meme/7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump?chain=sol",
-      "reason": "5m volume $0 under $5k · 5m +0.3% outside +1% to +40%",
+      "reason": "5m volume $75 under $5k · 5m +0.3% outside +1% to +40%",
       "gates": 2,
       "chg_m5": 0.26,
-      "vol_m5": 0.0,
-      "score": 0.2
+      "vol_m5": 75.0,
+      "score": 0.45
     },
     {
-      "symbol": "three",
-      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
-      "reason": "5m volume $343 under $5k · 5m +0.1% outside +1% to +40%",
+      "symbol": "TROLL",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "link": "https://axiom.trade/meme/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2?chain=sol",
+      "reason": "5m volume $11 under $5k · 5m +0.0% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": 0.09,
-      "vol_m5": 343.0,
-      "score": 0.12
-    },
-    {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $520 under $5k · 5m -2.2% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": -2.18,
-      "vol_m5": 520.0,
-      "score": -17.44
+      "chg_m5": 0.044,
+      "vol_m5": 11.0,
+      "score": 0.03
     }
   ],
   "helius_status": "",
@@ -977547,7 +977567,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2026-12-31T09:15:49.010057+00:00",
-  "checked_at_london": "31 Dec 2026, 9:15 GMT",
+  "checked_at": "2026-12-31T09:32:40.807623+00:00",
+  "checked_at_london": "31 Dec 2026, 9:32 GMT",
   "who_we_copy": null
 }
