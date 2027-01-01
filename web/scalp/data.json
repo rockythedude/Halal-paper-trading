@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 232942,
-  "open_count": 0,
-  "last_updated_london": "01 Jan 2027, 4:45 GMT",
-  "last_updated": "2027-01-01T04:45:52.247931+00:00",
+  "open_count": 1,
+  "last_updated_london": "01 Jan 2027, 4:46 GMT",
+  "last_updated": "2027-01-01T04:46:32.191663+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "31 Dec 2026, 4:06 GMT",
-      "value": 0.0
-    },
     {
       "label": "31 Dec 2026, 4:06 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "01 Jan 2027, 4:45 GMT",
       "value": 0.0
+    },
+    {
+      "label": "01 Jan 2027, 4:46 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "01 Jan 2027, 4:46 GMT",
+      "hhmm": "04:46",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "04:46 EXECUTOR: BUY 10% $Mogwarts @ 0.00016492 — 5m +3.3% vol $17,604 buys 374/sells 338",
+      "message": "04:46 EXECUTOR: BUY 10% $Mogwarts @ 0.00016492 — 5m +3.3% vol $17,604 buys 374/sells 338",
+      "symbol": null,
+      "action": "BUY 10% $Mogwarts @ 0.00016492 — 5m +3.3% vol $17,604 buys 374/sells 338"
+    },
     {
       "ts": "01 Jan 2027, 4:28 GMT",
       "hhmm": "04:28",
@@ -2451,16 +2461,6 @@
       "message": "22:14 RISK: SELL stop −5% $Optimi",
       "symbol": null,
       "action": "SELL stop −5% $Optimi"
-    },
-    {
-      "ts": "31 Dec 2026, 22:14 GMT",
-      "hhmm": "22:14",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "22:14 EXECUTOR: BUY 10% $Optimi @ 0.000148941 — 5m +26.9% vol $19,470 buys 252/sells 226",
-      "message": "22:14 EXECUTOR: BUY 10% $Optimi @ 0.000148941 — 5m +26.9% vol $19,470 buys 252/sells 226",
-      "symbol": null,
-      "action": "BUY 10% $Optimi @ 0.000148941 — 5m +26.9% vol $19,470 buys 252/sells 226"
     }
   ],
   "agents": [
@@ -2470,8 +2470,8 @@
       "strategy": "Scout",
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
-      "activity": "DexScreener 40 tokens · GeckoTerminal unreachable",
-      "badge": "39 pairs",
+      "activity": "DexScreener 40 tokens · GeckoTerminal 20 pools",
+      "badge": "57 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "39 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "57 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "Mogwarts",
+      "name": "Mogwarts",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0001649205,
+      "current_price": 0.0001641,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.00497512437810943,
+      "hard_stop": 0.00015667447499999998,
+      "trail_activate": 0.00017151731999999999,
+      "opened_at": "01 Jan 2027, 4:46 GMT",
+      "reason": "BUY 10% $Mogwarts @ 0.00016492 — 5m +3.3% vol $17,604 buys 374/sells 338",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f48875",
+      "time": "01 Jan 2027, 4:46 GMT",
+      "ts": "2027-01-01T04:46:24.217910+00:00",
+      "side": "buy",
+      "symbol": "Mogwarts",
+      "name": "Mogwarts",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0001649205,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f48874",
       "time": "01 Jan 2027, 4:05 GMT",
@@ -980060,8 +980103,8 @@
     "closed_trades": 24437,
     "win_rate": 0.8593935425788763,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 48874
+    "unrealized_pnl": 0.0,
+    "fills": 48875
   },
   "ok": true,
   "totals_cumulative": {
@@ -980199,7 +980242,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "Mogwarts",
+      "name": "Mogwarts",
+      "price": 0.0001641,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -980247,8 +980298,8 @@
     {
       "id": "btc",
       "name": "BTC Scalper",
-      "equity": 47.44,
-      "return_pct": -0.52557406,
+      "equity": 47.43,
+      "return_pct": -0.52566894,
       "closed_trades": 1447,
       "win_rate": 0.35729094678645473,
       "realized_pnl": -52.55
@@ -980282,44 +980333,54 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "Mogwarts",
-      "mint": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
-      "link": "https://axiom.trade/meme/8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump?chain=sol",
-      "reason": "buy/sell 417/424 under 1.05",
+      "symbol": "SAM",
+      "mint": "EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE",
+      "link": "https://axiom.trade/meme/EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE?chain=sol",
+      "reason": "5m volume $1,734 under $5k",
       "gates": 1,
-      "chg_m5": 21.69,
-      "vol_m5": 23105.0,
-      "score": 22.75
+      "chg_m5": 4.744,
+      "vol_m5": 1734.0,
+      "score": 7.04
+    },
+    {
+      "symbol": "Max",
+      "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "link": "https://axiom.trade/meme/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh?chain=sol",
+      "reason": "buy/sell 55/61 under 1.05",
+      "gates": 1,
+      "chg_m5": 2.288,
+      "vol_m5": 11105.0,
+      "score": 5.83
     },
     {
       "symbol": "2027",
       "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
       "link": "https://axiom.trade/meme/8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump?chain=sol",
-      "reason": "5m volume $1,272 under $5k",
+      "reason": "5m volume $521 under $5k",
       "gates": 1,
-      "chg_m5": 4.64,
-      "vol_m5": 1272.0,
-      "score": 8.76
+      "chg_m5": 2.21,
+      "vol_m5": 521.0,
+      "score": 2.0
     },
     {
-      "symbol": "UNRUG",
-      "mint": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
-      "link": "https://axiom.trade/meme/6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump?chain=sol",
-      "reason": "5m volume $503 under $5k",
+      "symbol": "$LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "link": "https://axiom.trade/meme/5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump?chain=sol",
+      "reason": "5m volume $2,612 under $5k",
       "gates": 1,
-      "chg_m5": 1.01,
-      "vol_m5": 503.0,
-      "score": 4.49
+      "chg_m5": 1.618,
+      "vol_m5": 2612.0,
+      "score": 1.37
     },
     {
       "symbol": "free",
       "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
       "link": "https://axiom.trade/meme/no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump?chain=sol",
-      "reason": "5m -15.0% outside +1% to +40%",
+      "reason": "buy/sell 476/467 under 1.05",
       "gates": 1,
-      "chg_m5": -14.96,
-      "vol_m5": 68293.0,
-      "score": -27.39
+      "chg_m5": 1.43,
+      "vol_m5": 33712.0,
+      "score": 1.12
     },
     {
       "symbol": "BABYZOGE",
@@ -980330,16 +980391,6 @@
       "chg_m5": 0.77,
       "vol_m5": 16.0,
       "score": 1.83
-    },
-    {
-      "symbol": "three",
-      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "link": "https://axiom.trade/meme/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump?chain=sol",
-      "reason": "5m volume $12 under $5k · 5m +0.1% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.05,
-      "vol_m5": 12.0,
-      "score": 0.04
     }
   ],
   "helius_status": "",
@@ -980347,7 +980398,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2027-01-01T04:45:52.247931+00:00",
-  "checked_at_london": "01 Jan 2027, 4:45 GMT",
+  "checked_at": "2027-01-01T04:46:32.191663+00:00",
+  "checked_at_london": "01 Jan 2027, 4:46 GMT",
   "who_we_copy": null
 }
