@@ -8,10 +8,10 @@
   "profit": -100.0,
   "goal_pct": -0.016666666666666666,
   "progress": 0.0,
-  "win_rate": 0.859846630771741,
-  "wins": 21080,
+  "win_rate": 0.8598523473508178,
+  "wins": 21081,
   "losses": 3436,
-  "closed_trades": 24516,
+  "closed_trades": 24517,
   "biggest_win": 3.06,
   "biggest_trade": {
     "symbol": "BALLS",
@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 234450,
-  "open_count": 1,
-  "last_updated_london": "01 Jan 2027, 22:34 GMT",
-  "last_updated": "2027-01-01T22:34:38.525806+00:00",
+  "open_count": 0,
+  "last_updated_london": "01 Jan 2027, 22:35 GMT",
+  "last_updated": "2027-01-01T22:35:18.485661+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "31 Dec 2026, 22:14 GMT",
-      "value": 0.0
-    },
     {
       "label": "31 Dec 2026, 22:15 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "01 Jan 2027, 22:34 GMT",
       "value": 0.0
+    },
+    {
+      "label": "01 Jan 2027, 22:35 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "01 Jan 2027, 22:35 GMT",
+      "hhmm": "22:35",
+      "tag": "RISK",
+      "agent": "RISK",
+      "line": "22:35 RISK: SELL stop −5% $LP",
+      "message": "22:35 RISK: SELL stop −5% $LP",
+      "symbol": null,
+      "action": "SELL stop −5% $LP"
+    },
     {
       "ts": "01 Jan 2027, 22:31 GMT",
       "hhmm": "22:31",
@@ -2451,16 +2461,6 @@
       "message": "18:46 RISK: SELL stop −5% $Opium",
       "symbol": null,
       "action": "SELL stop −5% $Opium"
-    },
-    {
-      "ts": "01 Jan 2027, 18:29 GMT",
-      "hhmm": "18:29",
-      "tag": "LOGGER",
-      "agent": "LOGGER",
-      "line": "18:29 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "message": "18:29 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
-      "symbol": null,
-      "action": "run complete — 29 polls, 1 open, equity $0.00"
     }
   ],
   "agents": [
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "1/6",
+      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "0/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,31 +2573,28 @@
       "open_positions": 0
     }
   ],
-  "positions": [
+  "positions": [],
+  "fills": [
     {
+      "id": "f49034",
+      "time": "01 Jan 2027, 22:35 GMT",
+      "ts": "2027-01-01T22:35:10.521444+00:00",
+      "side": "sell",
       "symbol": "LP",
       "name": "LP",
       "asset_class": "crypto",
-      "agent": "MIRAX",
       "qty": 0.0,
       "qty_display": "0",
-      "entry_price": 0.0001884375,
-      "current_price": 0.0001814,
-      "change_pct": null,
-      "price_source": "dexscreener",
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": -0.03734660033167492,
-      "hard_stop": 0.00017901562499999998,
-      "trail_activate": 0.000195975,
-      "opened_at": "01 Jan 2027, 22:31 GMT",
-      "reason": "BUY 10% $LP @ 0.000188437 — 5m +5.5% vol $19,779 buys 183/sells 96",
-      "score": null,
+      "price": 0.0001630805,
+      "value": 0.0,
+      "pnl": 0.0,
+      "pnl_pct": 0.0,
       "tag": "",
-      "venue": "",
-      "link": "https://axiom.trade/meme/BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump?chain=sol"
-    }
-  ],
-  "fills": [
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f49033",
       "time": "01 Jan 2027, 22:31 GMT",
@@ -983260,11 +983257,11 @@
     }
   ],
   "history_summary": {
-    "closed_trades": 24516,
-    "win_rate": 0.859846630771741,
+    "closed_trades": 24517,
+    "win_rate": 0.8598523473508178,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0.0,
-    "fills": 49033
+    "unrealized_pnl": 0,
+    "fills": 49034
   },
   "ok": true,
   "totals_cumulative": {
@@ -983402,15 +983399,7 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [
-    {
-      "symbol": "LP",
-      "name": "LP",
-      "price": 0.0001814,
-      "change_pct": null,
-      "source": "dexscreener"
-    }
-  ],
+  "ticker": [],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -983478,8 +983467,8 @@
       "name": "Axiom scalper",
       "equity": 0.0,
       "return_pct": -1.0,
-      "closed_trades": 24516,
-      "win_rate": 0.859846630771741,
+      "closed_trades": 24517,
+      "win_rate": 0.8598523473508178,
       "realized_pnl": -100.0
     }
   ],
@@ -983533,14 +983522,14 @@
       "score": -8.56
     },
     {
-      "symbol": "RSD",
-      "mint": "6W9VjW84VfS9zmBNwvUUdi27gp4FgbeN9uUBRYJUpump",
-      "link": "https://axiom.trade/meme/6W9VjW84VfS9zmBNwvUUdi27gp4FgbeN9uUBRYJUpump?chain=sol",
-      "reason": "liquidity $18,396 under $25k · market cap $88,450 outside $100k–$100M",
-      "gates": 2,
-      "chg_m5": 2.38,
-      "vol_m5": 15451.0,
-      "score": 11.52
+      "symbol": "LP",
+      "mint": "BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump",
+      "link": "https://axiom.trade/meme/BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump?chain=sol",
+      "reason": "5m -8.3% outside +1% to +40%",
+      "gates": 1,
+      "chg_m5": -8.26,
+      "vol_m5": 21424.0,
+      "score": -12.16
     },
     {
       "symbol": "Fartcoin",
@@ -983558,7 +983547,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2027-01-01T22:34:38.525806+00:00",
-  "checked_at_london": "01 Jan 2027, 22:34 GMT",
+  "checked_at": "2027-01-01T22:35:18.485661+00:00",
+  "checked_at_london": "01 Jan 2027, 22:35 GMT",
   "who_we_copy": null
 }
