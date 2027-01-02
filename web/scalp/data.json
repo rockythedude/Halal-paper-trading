@@ -20,9 +20,9 @@
     "pnl_pct": 0.3587647096277832
   },
   "ticks": 235494,
-  "open_count": 0,
-  "last_updated_london": "02 Jan 2027, 10:49 GMT",
-  "last_updated": "2027-01-02T10:49:54.005721+00:00",
+  "open_count": 1,
+  "last_updated_london": "02 Jan 2027, 10:50 GMT",
+  "last_updated": "2027-01-02T10:50:34.083155+00:00",
   "session_status": "open",
   "session_asof_ny": "12 Nov 2026, 10:56 EST",
   "session_open": true,
@@ -55,10 +55,6 @@
     "killed": 0
   },
   "equity_curve": [
-    {
-      "label": "01 Jan 2027, 10:16 GMT",
-      "value": 0.0
-    },
     {
       "label": "01 Jan 2027, 10:17 GMT",
       "value": 0.0
@@ -2058,10 +2054,24 @@
     {
       "label": "02 Jan 2027, 10:49 GMT",
       "value": 0.0
+    },
+    {
+      "label": "02 Jan 2027, 10:50 GMT",
+      "value": 0.0
     }
   ],
   "annotations": [],
   "activity": [
+    {
+      "ts": "02 Jan 2027, 10:50 GMT",
+      "hhmm": "10:50",
+      "tag": "EXECUTOR",
+      "agent": "EXECUTOR",
+      "line": "10:50 EXECUTOR: BUY 10% $Max @ 0.00207511 — 5m +14.6% vol $41,564 buys 235/sells 210",
+      "message": "10:50 EXECUTOR: BUY 10% $Max @ 0.00207511 — 5m +14.6% vol $41,564 buys 235/sells 210",
+      "symbol": null,
+      "action": "BUY 10% $Max @ 0.00207511 — 5m +14.6% vol $41,564 buys 235/sells 210"
+    },
     {
       "ts": "02 Jan 2027, 10:32 GMT",
       "hhmm": "10:32",
@@ -2451,16 +2461,6 @@
       "message": "04:03 LOGGER: run complete — 29 polls, 1 open, equity $0.00",
       "symbol": null,
       "action": "run complete — 29 polls, 1 open, equity $0.00"
-    },
-    {
-      "ts": "02 Jan 2027, 3:59 GMT",
-      "hhmm": "03:59",
-      "tag": "EXECUTOR",
-      "agent": "EXECUTOR",
-      "line": "03:59 EXECUTOR: BUY 10% $Max @ 0.0019454 — 5m +1.9% vol $7,893 buys 63/sells 50",
-      "message": "03:59 EXECUTOR: BUY 10% $Max @ 0.0019454 — 5m +1.9% vol $7,893 buys 63/sells 50",
-      "symbol": null,
-      "action": "BUY 10% $Max @ 0.0019454 — 5m +1.9% vol $7,893 buys 63/sells 50"
     }
   ],
   "agents": [
@@ -2471,7 +2471,7 @@
       "blurb": "Scans the stock and crypto universe before any filters run.",
       "color": "#2EC4B6",
       "activity": "DexScreener 36 tokens · GeckoTerminal unreachable",
-      "badge": "36 pairs",
+      "badge": "37 pairs",
       "badge_label": "feed",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2488,7 +2488,7 @@
       "strategy": "Filter",
       "blurb": "Kills names that fail hard Shariah, sector, debt, liquidity or token-type rules.",
       "color": "#F5A623",
-      "activity": "36 pairs · 0 passed liquidity, age, and 5m momentum",
+      "activity": "37 pairs · 0 passed liquidity, age, and 5m momentum",
       "badge": "0 passed",
       "badge_label": "filter",
       "realized_pnl": 0.0,
@@ -2542,8 +2542,8 @@
       "strategy": "Risk",
       "blurb": "Fast mode. Hard stop at −2%, trail arms at +3% and sells 1% off the peak, take profit at +5%.",
       "color": "#A78BFA",
-      "activity": "0 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
-      "badge": "0/6",
+      "activity": "1 open · TP +8% · stop −5% · trail 2.5% after +4% · time stop 20m",
+      "badge": "1/6",
       "badge_label": "risk",
       "realized_pnl": 0.0,
       "unrealized_pnl": 0.0,
@@ -2573,8 +2573,51 @@
       "open_positions": 0
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "Max",
+      "name": "Max",
+      "asset_class": "crypto",
+      "agent": "MIRAX",
+      "qty": 0.0,
+      "qty_display": "0",
+      "entry_price": 0.0020751104157589674,
+      "current_price": 0.002015,
+      "change_pct": null,
+      "price_source": "dexscreener",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": -0.028967333642813564,
+      "hard_stop": 0.001971354894971019,
+      "trail_activate": 0.0021581148323893263,
+      "opened_at": "02 Jan 2027, 10:50 GMT",
+      "reason": "BUY 10% $Max @ 0.00207511 — 5m +14.6% vol $41,564 buys 235/sells 210",
+      "score": null,
+      "tag": "",
+      "venue": "",
+      "link": "https://axiom.trade/meme/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh?chain=sol"
+    }
+  ],
   "fills": [
+    {
+      "id": "f49081",
+      "time": "02 Jan 2027, 10:50 GMT",
+      "ts": "2027-01-02T10:50:26.016356+00:00",
+      "side": "buy",
+      "symbol": "Max",
+      "name": "Max",
+      "asset_class": "crypto",
+      "qty": 0.0,
+      "qty_display": "0",
+      "price": 0.0020751104157589674,
+      "value": 0.0,
+      "pnl": null,
+      "pnl_pct": null,
+      "tag": "",
+      "delay_s": null,
+      "notify_lag_s": null,
+      "fetch_s": null,
+      "quote_s": null
+    },
     {
       "id": "f49080",
       "time": "02 Jan 2027, 8:49 GMT",
@@ -984180,8 +984223,8 @@
     "closed_trades": 24540,
     "win_rate": 0.8599837000814996,
     "realized_pnl": -100.0,
-    "unrealized_pnl": 0,
-    "fills": 49080
+    "unrealized_pnl": 0.0,
+    "fills": 49081
   },
   "ok": true,
   "totals_cumulative": {
@@ -984319,7 +984362,15 @@
     "Risk": "#FF4D4D",
     "Logger": "#22D3EE"
   },
-  "ticker": [],
+  "ticker": [
+    {
+      "symbol": "Max",
+      "name": "Max",
+      "price": 0.002015,
+      "change_pct": null,
+      "source": "dexscreener"
+    }
+  ],
   "desk": "axiom",
   "risk_rules": {
     "mode": "axiom",
@@ -984402,24 +984453,24 @@
   "wallet_scoreboard": [],
   "near_misses": [
     {
-      "symbol": "ZOGE",
-      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
-      "reason": "5m volume $34 under $5k · 5m +0.1% outside +1% to +40%",
-      "gates": 2,
-      "chg_m5": 0.13,
-      "vol_m5": 34.0,
-      "score": 0.1
-    },
-    {
       "symbol": "SX3",
       "mint": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
       "link": "https://axiom.trade/meme/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump?chain=sol",
-      "reason": "5m volume $299 under $5k · 5m -0.2% outside +1% to +40%",
+      "reason": "5m volume $269 under $5k · 5m +0.4% outside +1% to +40%",
       "gates": 2,
-      "chg_m5": -0.23,
-      "vol_m5": 299.0,
-      "score": -0.28
+      "chg_m5": 0.38,
+      "vol_m5": 269.0,
+      "score": 0.46
+    },
+    {
+      "symbol": "ZOGE",
+      "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+      "link": "https://axiom.trade/meme/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4?chain=sol",
+      "reason": "5m volume $36 under $5k · 5m -0.2% outside +1% to +40%",
+      "gates": 2,
+      "chg_m5": -0.19,
+      "vol_m5": 36.0,
+      "score": -0.15
     }
   ],
   "helius_status": "",
@@ -984427,7 +984478,7 @@
   "last_copy_delay_s": null,
   "last_event_at": "",
   "last_event_london": "",
-  "checked_at": "2027-01-02T10:49:54.005721+00:00",
-  "checked_at_london": "02 Jan 2027, 10:49 GMT",
+  "checked_at": "2027-01-02T10:50:34.083155+00:00",
+  "checked_at_london": "02 Jan 2027, 10:50 GMT",
   "who_we_copy": null
 }
